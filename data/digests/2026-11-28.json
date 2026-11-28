@@ -1,27 +1,27 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T02:09:50-05:00",
+ "generated_at": "2026-11-28T09:20:12-05:00",
  "must_know": [
   {
-   "zh": "美国拟对进口无人机及零部件征收高达100%关税并对华加征新关税，多方表示反对。",
-   "en": "The US plans tariffs of up to 100% on imported drones and new tariffs on China, drawing widespread opposition.",
+   "zh": "美国拟2027年对华加征新关税，中国对美出口静态新增税负约213亿至233亿美元。",
+   "en": "The US proposed new tariffs on China for 2027, adding an estimated $21.3-23.3 billion in static tax burden on Chinese exports.",
    "topic": "us_china_world",
    "index": 0,
-   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/27/content_30193339.html"
+   "url": "https://www.huxiu.com/article/4909106.html"
   },
   {
-   "zh": "中国国常会通稿首次使用“国家队”、类“平准基金”提法，释放稳股市信号。",
-   "en": "China's State Council used the terms 'national team' and a quasi stabilization fund for the first time, signaling support for the stock market.",
-   "topic": "finance",
-   "index": 0,
-   "url": "https://tv.cctv.com/2026/11/28/VIDE9cRyKdfXbWAjrIujWIMZ261128.shtml"
-  },
-  {
-   "zh": "OpenAI反诉苹果窃取商业机密，AI竞争进一步升温。",
-   "en": "OpenAI countersued Apple over alleged trade secret theft, intensifying the AI race.",
+   "zh": "DeepSeek将多个核心算子优化至华为昇腾950硬件极限，国产算力进入规模化部署周期。",
+   "en": "DeepSeek optimized several core kernels to the hardware limits of Huawei's Ascend 950, as domestic computing power enters a scale deployment phase.",
    "topic": "ai_tech",
    "index": 0,
-   "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+   "url": "https://www.huxiu.com/article/4909136.html"
+  },
+  {
+   "zh": "央行公布大额存单新规，个人认购起点降至不低于10万元，2027年3月起施行。",
+   "en": "The PBOC unveiled new large-denomination CD rules, lowering the individual subscription threshold to 100,000 yuan, effective March 2027.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://finance.eastmoney.com/a/202611283942374247.html"
   }
  ],
  "topics": [
@@ -31,71 +31,89 @@
    "en": "AI & Tech",
    "stories": [
     {
+     "title_zh": "DeepSeek优化昇腾950算子",
+     "title_en": "DeepSeek optimizes Ascend 950 kernels",
+     "summary_zh": "DeepSeek集中更新多个核心算子，将其优化至华为昇腾950硬件极限；阿里腾讯百度华为等将国产AI芯片写入主力排期。",
+     "summary_en": "DeepSeek updated several core kernels optimized to the hardware limits of Huawei's Ascend 950, as Alibaba, Tencent, Baidu and Huawei add domestic AI chips to their main schedules.",
+     "links": [
+      {
+       "url": "https://www.huxiu.com/article/4909136.html",
+       "label_zh": "虎嗅网",
+       "label_en": "虎嗅网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2110027159284863346",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
      "title_zh": "OpenAI反诉苹果窃取商业机密",
      "title_en": "OpenAI countersues Apple over trade secrets",
-     "summary_zh": "OpenAI对苹果提起反诉，指控其窃取商业机密，AI竞争进一步升温。",
-     "summary_en": "OpenAI has countersued Apple, alleging trade secret theft as competition in the AI race intensifies.",
+     "summary_zh": "OpenAI对苹果提起新的法律诉讼，指控其窃取商业机密，AI竞争升温。",
+     "summary_en": "OpenAI has launched a new legal action against Apple, accusing it of stealing trade secrets as the AI race heats up.",
      "links": [
       {
        "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up",
        "label_zh": "Al Jazeera",
        "label_en": "Al Jazeera",
        "side": "us"
-      }
-     ]
-    },
-    {
-     "title_zh": "特斯拉AI5芯片量产或推迟",
-     "title_en": "Tesla AI5 chip mass production may be delayed",
-     "summary_zh": "报道称特斯拉AI5芯片难以在明年量产，在台积电产能争夺中输给谷歌和微软。",
-     "summary_en": "Tesla's AI5 chip may not enter mass production next year, reportedly losing out to Google and Microsoft in the race for TSMC capacity.",
-     "links": [
+      },
       {
-       "url": "https://www.cls.cn/detail/2547172",
-       "label_zh": "财联社",
-       "label_en": "财联社",
-       "side": "cn"
-      }
-     ]
-    },
-    {
-     "title_zh": "谷歌发布新一代TPU",
-     "title_en": "Google unveils new-generation TPU",
-     "summary_zh": "谷歌发布新一代TPU，有开发者认为真正重要的并非芯片本身。",
-     "summary_en": "Google released a new generation of TPUs, with some developers saying the chip itself is not the most important part.",
-     "links": [
-      {
-       "url": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P",
-       "label_zh": "InfoQ.cn",
-       "label_en": "InfoQ.cn",
-       "side": "cn"
-      }
-     ]
-    },
-    {
-     "title_zh": "三星重组芯片部门强化AI",
-     "title_en": "Samsung revamps chip division for AI edge",
-     "summary_zh": "三星电子重组芯片业务部门，以强化其在人工智能领域的竞争力。",
-     "summary_en": "Samsung Electronics has reorganized its chip division to sharpen its competitiveness in artificial intelligence.",
-     "links": [
-      {
-       "url": "https://www.kedglobal.com/corporate-strategy/newsView/ked202611270001",
-       "label_zh": "KED Global",
-       "label_en": "KED Global",
+       "url": "https://www.youtube.com/shorts/xmqTNKoRg_g",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
        "side": "us"
       }
      ]
     },
     {
-     "title_zh": "洛杉矶学区屏蔽谷歌AI功能",
-     "title_en": "LAUSD blocks Google AI features",
-     "summary_zh": "洛杉矶联合学区屏蔽谷歌AI功能，此前谷歌威胁削减学校搜索访问权限。",
-     "summary_en": "The Los Angeles Unified School District blocked Google AI features after the tech giant threatened to cut schools' search access.",
+     "title_zh": "黄仁勋回归英伟达",
+     "title_en": "Jensen Huang reinstated at Nvidia",
+     "summary_zh": "报道称黄仁勋被恢复英伟达CEO职务，同时有三名印度裔科技高管被视为潜在继任者。",
+     "summary_en": "Reports say Jensen Huang has been reinstated as Nvidia CEO, while three Indian-origin tech executives emerge as potential successors.",
      "links": [
       {
-       "url": "https://abc7.com/amp/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/",
-       "label_zh": "ABC7 Los Angeles",
-       "label_en": "ABC7 Los Angeles",
+       "url": "https://indianewengland.com/three-indian-origin-tech-executives-emerge-as-potential-successors-to-nvidia-ceo-jensen-huang/",
+       "label_zh": "INDIA New England News",
+       "label_en": "INDIA New England News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=VZ98OXwJMfI",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "上海“书生”大模型发现密码缺陷",
+     "title_en": "Shanghai model finds crypto flaws",
+     "summary_zh": "上海“书生”大模型揪出多项关键密码缺陷，引发密码学领域关注。",
+     "summary_en": "Shanghai's \"Shusheng\" large model identified multiple key cryptographic flaws, drawing attention in the cryptography field.",
+     "links": [
+      {
+       "url": "https://www.shobserver.com/news/detail?id=1221649",
+       "label_zh": "上观新闻",
+       "label_en": "上观新闻",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "三星重组芯片部门",
+     "title_en": "Samsung revamps chip division",
+     "summary_zh": "三星电子重组芯片部门，以强化其AI领域竞争力。",
+     "summary_en": "Samsung Electronics is revamping its chip division to sharpen its competitive edge in AI.",
+     "links": [
+      {
+       "url": "https://www.kedglobal.com/corporate-strategy/newsView/ked202611270001",
+       "label_zh": "KED Global",
+       "label_en": "KED Global",
        "side": "us"
       }
      ]
@@ -108,83 +126,89 @@
    "en": "Finance & Markets",
    "stories": [
     {
-     "title_zh": "国常会首提“国家队”稳股市",
-     "title_en": "China cabinet signals 'national team' to steady markets",
-     "summary_zh": "国常会通稿首次使用“国家队”、类“平准基金”提法，11月内两场国常会提及资本市场。",
-     "summary_en": "China's State Council used the terms 'national team' and a quasi 'stabilization fund' for the first time, with two meetings in November addressing capital markets.",
+     "title_zh": "大额存单门槛降至10万元",
+     "title_en": "Large-denomination CD threshold cut to 100k yuan",
+     "summary_zh": "央行公布《大额存单管理办法》，个人认购起点降为不低于10万元，新规2027年3月起施行。",
+     "summary_en": "The PBOC published new rules on large-denomination CDs, lowering the individual subscription threshold to 100,000 yuan, effective March 2027.",
      "links": [
       {
-       "url": "https://tv.cctv.com/2026/11/28/VIDE9cRyKdfXbWAjrIujWIMZ261128.shtml",
-       "label_zh": "央视网",
-       "label_en": "央视网",
+       "url": "https://finance.eastmoney.com/a/202611283942374247.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
        "side": "cn"
       },
-      {
-       "url": "https://www.marinelink.com/blogs/blog/china-cabinet-calls-for-greater-role-by-national-team-investors-105626",
-       "label_zh": "Marine News Magazine",
-       "label_en": "Marine News Magazine",
-       "side": "us"
-      },
-      {
-       "url": "https://www.zhihu.com/question/2109697976268321407",
-       "label_zh": "知乎热榜",
-       "label_en": "Zhihu",
-       "side": "cn"
-      }
-     ]
-    },
-    {
-     "title_zh": "日本通胀高企 12月加息预期升温",
-     "title_en": "Japan inflation keeps December rate hike in play",
-     "summary_zh": "日本关键通胀数据居高不下，市场对央行12月加息的预期进一步升温。",
-     "summary_en": "Japan's key inflation data remained elevated, strengthening expectations that the central bank will raise rates in December.",
-     "links": [
-      {
-       "url": "https://www.cls.cn/detail/2546722",
-       "label_zh": "财联社",
-       "label_en": "财联社",
-       "side": "cn"
-      }
-     ]
-    },
-    {
-     "title_zh": "SpaceX首份财报：增收未盈利",
-     "title_en": "SpaceX revenue up but not profitable",
-     "summary_zh": "SpaceX首次公布财报，显示营收增长但尚未实现盈利。",
-     "summary_en": "SpaceX released its first-ever earnings report, showing higher revenue but no profit.",
-     "links": [
-      {
-       "url": "https://abcnews.com/Business/spacex-report-earnings-tuesday-investors-elon-musk/story?id=135326466",
-       "label_zh": "ABC News - Breaking News, Latest News and Videos",
-       "label_en": "ABC News - Breaking News, Latest News and Videos",
-       "side": "us"
-      }
-     ]
-    },
-    {
-     "title_zh": "央行拟降大额存单认购起点",
-     "title_en": "PBOC proposes lower threshold for large CDs",
-     "summary_zh": "央行就大额存单管理办法征求意见，个人投资人认购起点拟降至不低于10万元。",
-     "summary_en": "The People's Bank of China is seeking feedback on new large-denomination CD rules, proposing to lower the individual subscription threshold to 100,000 yuan.",
-     "links": [
       {
        "url": "https://www.zhihu.com/question/2109719982065940065",
        "label_zh": "知乎热榜",
        "label_en": "Zhihu",
        "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E6%96%B0%E8%A7%842027%E5%B9%B43%E6%9C%88%E8%B5%B7%E6%96%BD%E8%A1%8C%23&t=31&band_rank=18&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
       }
      ]
     },
     {
-     "title_zh": "央行完善贷款罚息规则",
-     "title_en": "PBOC revises loan penalty interest rules",
-     "summary_zh": "央行将贷款罚息规则从“加收30%—50%”改为由借贷双方“协商确定”。",
-     "summary_en": "The PBOC changed loan penalty interest rules from a 30%-50% surcharge to being determined through negotiation.",
+     "title_zh": "贵州茅台拟中期分红320亿元",
+     "title_en": "Kweichow Moutai plans 32b yuan interim dividend",
+     "summary_zh": "A股“股王”贵州茅台拟进行中期分红，金额达320亿元。",
+     "summary_en": "Kweichow Moutai, the priciest A-share, plans an interim dividend of 32 billion yuan.",
      "links": [
       {
-       "url": "https://finance.caixin.com/2026-11-28/102509472.html",
-       "label_zh": "财新",
-       "label_en": "财新",
+       "url": "https://www.tmtpost.com/8221527.html",
+       "label_zh": "钛媒体",
+       "label_en": "钛媒体",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "央行发布金融稳定报告",
+     "title_en": "PBOC releases financial stability report",
+     "summary_zh": "央行发布重要报告称，金融机构整体经营稳健。",
+     "summary_en": "The People's Bank of China released a key report saying financial institutions are operating steadily overall.",
+     "links": [
+      {
+       "url": "http://jjckb.xinhuanet.com/20261128/6d8d47cd070742c0ac98500a6392ee99/c.html",
+       "label_zh": "经济参考报",
+       "label_en": "经济参考报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "小型云公司倒闭引金融危机担忧",
+     "title_en": "Small cloud firm collapse sparks crisis fears",
+     "summary_zh": "华尔街见闻称，一家小型新云公司倒闭可能引爆“小型金融危机”，成为美联储转鸽的催化剂。",
+     "summary_en": "A small new cloud company's collapse may trigger a \"mini financial crisis\" and could be a catalyst for the Fed to turn dovish, Wallstreetcn reported.",
+     "links": [
+      {
+       "url": "https://wallstreetcn.com/articles/3786914",
+       "label_zh": "华尔街见闻",
+       "label_en": "华尔街见闻",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "A股解禁与指数样本调整",
+     "title_en": "A-share lockup expiry, index rebalancing",
+     "summary_zh": "下周A股解禁市值逾430亿元；多个指数样本调整将于12月11日收市后生效。",
+     "summary_en": "A-share lockup expiries next week exceed 43 billion yuan, and several index constituent changes take effect after the close on Dec. 11.",
+     "links": [
+      {
+       "url": "https://www.21jingji.com/article/20261128/herald/c69ea0560557ec1b24d3af95f22c65b8.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkahzta9223554.shtml",
+       "label_zh": "新浪财经",
+       "label_en": "新浪财经",
        "side": "cn"
       }
      ]
@@ -197,96 +221,42 @@
    "en": "US-China & World",
    "stories": [
     {
-     "title_zh": "美国新关税措施遭多方反对",
-     "title_en": "New US tariffs draw widespread opposition",
-     "summary_zh": "美国拟对进口无人机及零部件征收高达100%关税，并对华加征新关税，中国商务部及多方表示反对。",
-     "summary_en": "The US plans tariffs of up to 100% on imported drones and components and new tariffs on China, drawing opposition from China's Commerce Ministry and others.",
+     "title_zh": "美国拟2027年对华加征新关税",
+     "title_en": "US proposes new tariffs on China for 2027",
+     "summary_zh": "美国拟议2027年对华新关税，中国对美出口静态新增税负约213亿至233亿美元；中方回应并反对保护主义。",
+     "summary_en": "The US proposed new tariffs on China for 2027, adding an estimated $21.3-23.3 billion in static tax burden on Chinese exports; Beijing pushed back against protectionism.",
      "links": [
       {
-       "url": "http://paper.people.com.cn/rmrb/pc/content/202611/27/content_30193339.html",
-       "label_zh": "人民日报",
-       "label_en": "人民日报",
+       "url": "https://www.huxiu.com/article/4909106.html",
+       "label_zh": "虎嗅网",
+       "label_en": "虎嗅网",
        "side": "cn"
       },
       {
-       "url": "https://www.chinadailyasia.com/article/643373",
-       "label_zh": "chinadailyhk",
-       "label_en": "chinadailyhk",
+       "url": "https://www.bostonherald.com/2026/11/28/china-hits-back-at-new-tariff-plans/",
+       "label_zh": "Boston Herald",
+       "label_en": "Boston Herald",
        "side": "us"
       },
       {
-       "url": "https://www.cls.cn/detail/2454005",
-       "label_zh": "财联社",
-       "label_en": "财联社",
-       "side": "cn"
-      }
-     ]
-    },
-    {
-     "title_zh": "中国暂停部分关键材料对美出口管制",
-     "title_en": "China to suspend some critical-material export curbs",
-     "summary_zh": "据报道，中国将暂停部分关键材料对美出口管制，直至明年1月。",
-     "summary_en": "China will suspend some critical-material export controls on the US until January, according to reports.",
-     "links": [
-      {
-       "url": "https://www.wsj.com/economy/trade/china-to-suspend-some-critical-material-export-curbs-to-u-s-until-january-35bc8dca",
-       "label_zh": "WSJ",
-       "label_en": "WSJ",
+       "url": "https://www.fultonsun.com/news/2026/nov/28/us-targets-china-eu-with-new-tariffs-citing/",
+       "label_zh": "Fulton Sun",
+       "label_en": "Fulton Sun",
        "side": "us"
       }
      ]
     },
     {
-     "title_zh": "泽连斯基不满特朗普称普京“朋友”",
-     "title_en": "Zelenskyy pushes back on Trump's 'friend' remark",
-     "summary_zh": "泽连斯基批评特朗普称普京为“朋友”，并敦促美国对俄施压；特朗普称普京可来美参加G20。",
-     "summary_en": "Zelenskyy criticized Trump for calling Putin a 'friend' and urged US pressure on Russia; Trump said Putin is welcome at the G20 in the US.",
+     "title_zh": "霍尔木兹海峡美伊对峙升级",
+     "title_en": "US-Iran tensions escalate in Hormuz",
+     "summary_zh": "伊朗加大霍尔木兹海峡袭船，美国武力拦截；伊朗海军称目标是将美国逐出西亚。",
+     "summary_en": "Iran ramped up attacks on ships in the Strait of Hormuz and the US intercepted with force; Iran's navy chief said the goal is to push the US out of West Asia.",
      "links": [
       {
-       "url": "https://www.news.cn/world/20261128/673ff76136c04d6daa5be74a8aafa8a5/c.html",
-       "label_zh": "新华网",
-       "label_en": "新华网",
+       "url": "https://wallstreetcn.com/articles/3786912",
+       "label_zh": "华尔街见闻",
+       "label_en": "华尔街见闻",
        "side": "cn"
-      },
-      {
-       "url": "https://www.shobserver.com/news/detail?id=1221602",
-       "label_zh": "上观新闻",
-       "label_en": "上观新闻",
-       "side": "cn"
-      },
-      {
-       "url": "https://www.youtube.com/shorts/LeJsTT2fOxI",
-       "label_zh": "YouTube · ABC News",
-       "label_en": "YouTube · ABC News",
-       "side": "us"
-      }
-     ]
-    },
-    {
-     "title_zh": "特朗普对加拿大50%关税生效",
-     "title_en": "Trump's 50% tariffs on Canada take effect",
-     "summary_zh": "特朗普对加拿大加征的50%关税生效，加拿大总理卡尼誓言报复。",
-     "summary_en": "Trump's 50% tariffs on Canada took effect, with Prime Minister Carney vowing to retaliate.",
-     "links": [
-      {
-       "url": "https://abcnews.com/Business/trumps-proposed-tariffs-canada-hurtle-deadline-amid-trade/story?id=135833861",
-       "label_zh": "ABC News - Breaking News, Latest News and Videos",
-       "label_en": "ABC News - Breaking News, Latest News and Videos",
-       "side": "us"
-      }
-     ]
-    },
-    {
-     "title_zh": "扎波罗热核电站与霍尔木兹局势紧张",
-     "title_en": "Tensions rise over Zaporizhzhia and Hormuz",
-     "summary_zh": "核监督机构就扎波罗热核电站发出新警报；伊朗加大霍尔木兹海峡袭击。",
-     "summary_en": "The nuclear watchdog issued a new alert over the Zaporizhzhia plant, while Iran stepped up attacks in the Strait of Hormuz.",
-     "links": [
-      {
-       "url": "https://understandingwar.org/research/middle-east/iran-update-november-27-2026/",
-       "label_zh": "Institute for the Study of War",
-       "label_en": "Institute for the Study of War",
-       "side": "us"
       },
       {
        "url": "https://www.al-monitor.com/originals/2026/11/iran-ramps-hormuz-attacks-testing-white-house-patience",
@@ -295,9 +265,81 @@
        "side": "us"
       },
       {
-       "url": "https://www.youtube.com/watch?v=447KgpcrLtI",
-       "label_zh": "YouTube · BBC News",
-       "label_en": "YouTube · BBC News",
+       "url": "https://news.ifeng.com/c/8yQQ29hiyWd",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "泽连斯基不满特朗普称普京“朋友”",
+     "title_en": "Zelensky pushes back on Trump's Putin remarks",
+     "summary_zh": "泽连斯基敦促美国对俄施压；特朗普称普京与泽连斯基之间的仇恨是和平最大障碍。",
+     "summary_en": "Zelensky urged the US to pressure Russia, while Trump said the hatred between Putin and Zelensky is the biggest obstacle to peace.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261128/673ff76136c04d6daa5be74a8aafa8a5/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.voachinese.com/amp/8225783.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "台湾九合一选举蒋万安连任台北市长",
+     "title_en": "Taiwan local elections: Chiang Wan-an re-elected",
+     "summary_zh": "台湾11月28日举行九合一地方选举，蒋万安击败沈伯洋连任台北市长；投票之际中国大陆派遣军机活动。",
+     "summary_en": "Taiwan held local elections on Nov. 28; Chiang Wan-an defeated Shen Po-yang to win re-election as Taipei mayor, as China sent military aircraft during voting.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E5%8F%B0%E6%B9%BE%E6%B0%91%E4%BC%97%E6%8A%95%E7%A5%A8%E4%B9%8B%E9%99%85%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%B4%BE%E9%81%A3%E5%86%9B%E6%9C%BA%E6%B4%BB%E5%8A%A8%EF%BC%8C%E4%B8%8D%E6%96%AD%E7%BB%B4%E6%8C%81%E5%86%9B%E4%BA%8B%E5%8E%8B%E5%8A%9B",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=WRpou8sguHs",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "普京出席新核潜艇入役",
+     "title_en": "Putin unveils new nuclear submarine",
+     "summary_zh": "普京出席新核潜艇入役仪式；美中俄正竞相为未来月球基地提供核动力。",
+     "summary_en": "Putin attended the commissioning of a new nuclear submarine, as the US, China and Russia compete to power future moon bases.",
+     "links": [
+      {
+       "url": "https://www.scmp.com/news/china/military/article/3376032/us-navy-pushes-ahead-submarine-launched-nuclear-cruise-missile-programme",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://foxbaltimore.com/news/nation-world/a-new-nuclear-space-race-us-china-and-russia-compete-to-power-future-moon-bases-launch-deployment",
+       "label_zh": "WBFF",
+       "label_en": "WBFF",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/iU0mDDtbDMs",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
        "side": "us"
       }
      ]
@@ -310,75 +352,81 @@
    "en": "China",
    "stories": [
     {
-     "title_zh": "歼35A首次近距离静态展示",
-     "title_en": "J-35A makes first close-up static display",
-     "summary_zh": "歼35A在珠海航展首次进行近距离静态展示，引发关注。",
-     "summary_en": "The J-35A fighter jet was displayed statically up close for the first time at the Zhuhai airshow, drawing attention.",
+     "title_zh": "神舟航天员完成在轨交接",
+     "title_en": "Shenzhou crews complete in-orbit handover",
+     "summary_zh": "神舟二十三号与二十四号航天员完成在轨交接，中国首位太空常住户引发关注。",
+     "summary_en": "Shenzhou-23 and Shenzhou-24 astronauts completed an in-orbit handover, with China's first long-term space resident drawing attention.",
      "links": [
       {
-       "url": "https://www.douyin.com/hot/2768935",
+       "url": "http://www.ce.cn/xwzx/gnsz/szyw/202611/t20261128_3311455.shtml",
+       "label_zh": "中国经济网",
+       "label_en": "中国经济网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2769547",
        "label_zh": "抖音热榜",
        "label_en": "Douyin",
        "side": "cn"
       },
       {
-       "url": "https://search.bilibili.com/all?keyword=%E6%AD%BC35A%E8%90%BD%E5%9C%B0%E7%8F%A0%E6%B5%B7%E5%B0%86%E9%A6%96%E6%AC%A1%E9%9D%99%E6%80%81%E5%B1%95%E7%A4%BA",
-       "label_zh": "B站热搜",
-       "label_en": "Bilibili",
+       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E9%A6%96%E4%BD%8D%E5%A4%AA%E7%A9%BA%E5%B8%B8%E4%BD%8F%E6%88%B7%23&t=31&band_rank=17&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
        "side": "cn"
       }
      ]
     },
     {
-     "title_zh": "八部门印发服务贸易“十五五”规划",
-     "title_en": "Eight departments issue services trade plan",
-     "summary_zh": "八部门联合印发服务贸易发展“十五五”规划。",
-     "summary_en": "Eight Chinese government departments jointly issued the 15th Five-Year Plan for services trade development.",
+     "title_zh": "女子40万黄金放车顶一路忘拿",
+     "title_en": "Woman leaves 400k yuan in gold on car roof",
+     "summary_zh": "一名女子将价值40万元的黄金放在车顶，开车一路忘记拿取，引发热议。",
+     "summary_en": "A woman left 400,000 yuan worth of gold on her car roof and drove off forgetting it, sparking widespread discussion.",
      "links": [
       {
-       "url": "https://www.douyin.com/hot/2768806",
-       "label_zh": "抖音热榜",
-       "label_en": "Douyin",
+       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%B0%8640%E4%B8%87%E9%BB%84%E9%87%91%E6%94%BE%E8%BD%A6%E9%A1%B6%E5%BC%80%E4%B8%80%E8%B7%AF%E5%BF%98%E6%8B%BF%23&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
        "side": "cn"
       }
      ]
     },
     {
-     "title_zh": "国考今日开考",
-     "title_en": "China's national civil service exam begins",
-     "summary_zh": "2027年度中国国家公务员考试今日开考。",
-     "summary_en": "China's national civil service examination for 2027 started today.",
+     "title_zh": "和睦家等被曝让无资质工厂洗医用品",
+     "title_en": "Clinics accused of using unqualified laundry",
+     "summary_zh": "和睦家等医疗机构被曝让无资质工厂清洗医疗用品。",
+     "summary_en": "United Family Healthcare and other medical institutions were reported to have used unqualified factories to wash medical supplies.",
      "links": [
       {
-       "url": "https://www.douyin.com/hot/2768879",
-       "label_zh": "抖音热榜",
-       "label_en": "Douyin",
+       "url": "https://s.weibo.com/weibo?q=%23%E5%92%8C%E7%9D%A6%E5%AE%B6%E7%AD%89%E8%A2%AB%E6%9B%9D%E8%AE%A9%E6%97%A0%E8%B5%84%E8%B4%A8%E5%B7%A5%E5%8E%82%E6%B4%97%E5%8C%BB%E7%94%A8%E5%93%81%23&t=31&band_rank=20&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
        "side": "cn"
       }
      ]
     },
     {
-     "title_zh": "酒店拒40岁以上顾客入住引争议",
-     "title_en": "Hotel's over-40 guest ban sparks debate",
-     "summary_zh": "浙江嘉兴一酒店称40岁以上不能入住是老板规定，预订平台无醒目提示，引发合法性质疑。",
-     "summary_en": "A hotel in Jiaxing, Zhejiang, said its owner set a rule barring guests over 40, with no prominent notice on booking platforms, sparking debate over legality.",
+     "title_zh": "全国电视开机率降至30%",
+     "title_en": "TV usage rate falls to 30% nationwide",
+     "summary_zh": "全国电视开机率已降至30%，引发对电视行业前景的讨论。",
+     "summary_en": "The national TV power-on rate has dropped to 30%, prompting discussion about the industry's future.",
      "links": [
       {
-       "url": "https://www.zhihu.com/question/2109585824480236082",
-       "label_zh": "知乎热榜",
-       "label_en": "Zhihu",
+       "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E7%8E%87%E5%B7%B2%E9%99%8D%E8%87%B330%25%23&t=31&band_rank=6&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
        "side": "cn"
       }
      ]
     },
     {
-     "title_zh": "济南医保直播人员辱骂咨询者",
-     "title_en": "Jinan insurance staff insults caller on livestream",
-     "summary_zh": "济南医保官方视频号工作人员误以为直播结束，骂咨询者“脑子有病”，医保局称已批评教育并要求道歉。",
-     "summary_en": "A staffer on Jinan's medical insurance livestream, thinking it had ended, insulted a caller; the bureau said it criticized and disciplined the employee and demanded an apology.",
+     "title_zh": "多地借助AI抓贪官",
+     "title_en": "AI used to catch corrupt officials",
+     "summary_zh": "安徽、上海等地借助AI比对投标数据等查处受贿干部，其优点与局限引发讨论。",
+     "summary_en": "Anhui, Shanghai and other regions are using AI to compare bidding data and catch bribe-taking officials, sparking debate on its strengths and limits.",
      "links": [
       {
-       "url": "https://www.zhihu.com/question/2109655670127605450",
+       "url": "https://www.zhihu.com/question/2109199188017635797",
        "label_zh": "知乎热榜",
        "label_en": "Zhihu",
        "side": "cn"
@@ -393,67 +441,13 @@
    "en": "United States",
    "stories": [
     {
-     "title_zh": "特朗普官员拟在新国会前开特别会议",
-     "title_en": "Trump officials plan special meeting before new Congress",
-     "summary_zh": "特朗普官员计划在新一届国会就职前召开特别会议，加快推进总统项目。",
-     "summary_en": "Trump officials plan to hold a special meeting before the new Congress is seated to speed up the president's projects.",
+     "title_zh": "特朗普更换白宫幕僚长",
+     "title_en": "Trump replaces chief of staff",
+     "summary_zh": "特朗普称白宫幕僚长苏西·威尔斯离任，由斯蒂芬·米勒接任。",
+     "summary_en": "Trump said chief of staff Susie Wiles is out and Stephen Miller will replace her.",
      "links": [
       {
-       "url": "https://finance.sina.com.cn/world/2026-11-28/doc-inkafyfq5122941.shtml?finpagefr=p_108",
-       "label_zh": "新浪财经",
-       "label_en": "新浪财经",
-       "side": "cn"
-      },
-      {
-       "url": "https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/",
-       "label_zh": "The Washington Post",
-       "label_en": "The Washington Post",
-       "side": "us"
-      },
-      {
-       "url": "https://www.facebook.com/washingtonpost/posts/exclusive-mark-paoletta-a-white-house-official-who-leads-the-national-capital-pl/1523974189594451/",
-       "label_zh": "Facebook",
-       "label_en": "Facebook",
-       "side": "us"
-      }
-     ]
-    },
-    {
-     "title_zh": "白宫为“金穹”寻求50亿美元",
-     "title_en": "White House seeks $5B for Golden Dome",
-     "summary_zh": "白宫在临时拨款法案中为“金穹”导弹防御项目寻求50亿美元资金。",
-     "summary_en": "The White House is seeking $5 billion for the Golden Dome missile defense program in a stopgap spending bill.",
-     "links": [
-      {
-       "url": "https://spacenews.com/white-house-seeks-5-billion-for-golden-dome-in-stopgap-spending-bill/",
-       "label_zh": "SpaceNews",
-       "label_en": "SpaceNews",
-       "side": "us"
-      }
-     ]
-    },
-    {
-     "title_zh": "白宫拟界定超加工食品",
-     "title_en": "White House moves to define ultraprocessed foods",
-     "summary_zh": "白宫在MAHA计划下着手界定超加工食品。",
-     "summary_en": "The White House is moving to define ultraprocessed foods under the MAHA plan.",
-     "links": [
-      {
-       "url": "https://www.foxbusiness.com/video/6408964684112",
-       "label_zh": "Fox Business",
-       "label_en": "Fox Business",
-       "side": "us"
-      }
-     ]
-    },
-    {
-     "title_zh": "特朗普政府抨击白宫UFC赛事诉讼",
-     "title_en": "Trump administration blasts UFC event lawsuit",
-     "summary_zh": "特朗普政府严厉抨击试图阻止白宫UFC赛事的诉讼。",
-     "summary_en": "The Trump administration lambasted a lawsuit seeking to stop a White House UFC event.",
-     "links": [
-      {
-       "url": "https://abcnews.com/Politics/trump-administration-lambastes-lawsuit-seeking-stop-white-house/story?id=133733281",
+       "url": "https://abcnews.com/Politics/trump-chief-staff-susie-wiles-miller-replace/story?id=137921244",
        "label_zh": "ABC News - Breaking News, Latest News and Videos",
        "label_en": "ABC News - Breaking News, Latest News and Videos",
        "side": "us"
@@ -461,15 +455,81 @@
      ]
     },
     {
-     "title_zh": "DHS部长穆林后悔离开参议院",
-     "title_en": "DHS chief Mullin regrets leaving Senate",
-     "summary_zh": "据消息人士，国土安全部长马克韦恩·穆林后悔离开参议院，白宫助手对其不满。",
-     "summary_en": "DHS Secretary Markwayne Mullin regrets leaving the Senate and White House aides have soured on him, sources said.",
+     "title_zh": "白宫更换国家网络总监",
+     "title_en": "White House replaces national cyber director",
+     "summary_zh": "在大范围网络中断之际，白宫更换国家网络总监肖恩·凯恩克罗斯。",
+     "summary_en": "The White House replaced Sean Cairncross as national cyber director amid widespread outages.",
      "links": [
       {
-       "url": "https://nypost.com/2026/11/27/us-news/dhs-chief-markwayne-mullin-expresses-regret-on-leaving-senate-as-white-house-aides-sour-on-him-sources/",
-       "label_zh": "New York Post",
-       "label_en": "New York Post",
+       "url": "https://www.scrippsnews.com/politics/the-president/white-house-replaces-sean-cairncross-as-national-cyber-director-amid-widespread-outages",
+       "label_zh": "Scripps News",
+       "label_en": "Scripps News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "东岸感恩节风暴过后恢复",
+     "title_en": "East Coast recovers from Thanksgiving storm",
+     "summary_zh": "东岸正从感恩节大规模风暴中恢复，风暴造成大范围破坏和断电，美国人迎来不省心的“黑五”。",
+     "summary_en": "The East Coast is recovering from a massive Thanksgiving storm that caused widespread damage and power outages, making for a troubled Black Friday.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261128/0a5db028487140ef8ca3a073a22721d2/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/kvSJxCWohB0",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=qXPFoNcTQ50",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "爱荷华引爆含铅炸药引污染担忧",
+     "title_en": "Iowa lead azide detonation raises concerns",
+     "summary_zh": "美军在爱荷华州引爆近1万磅含铅爆炸物，环保署称附近水体未检出铅，居民仍担忧污染扩散。",
+     "summary_en": "The US military detonated nearly 10,000 pounds of lead-containing explosives in Iowa; the EPA says no lead was detected in nearby water, but residents worry about contamination.",
+     "links": [
+      {
+       "url": "https://finance.yahoo.com/markets/stocks/articles/hinge-health-hnge-stock-trades-051528661.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/2BuUHk5wTVQ",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/1_JyjElweAQ",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫为金穹寻求50亿美元",
+     "title_en": "White House seeks $5B for Golden Dome",
+     "summary_zh": "白宫在临时拨款法案中为“金穹”导弹防御项目寻求50亿美元。",
+     "summary_en": "The White House is seeking $5 billion for the Golden Dome missile defense program in a stopgap spending bill.",
+     "links": [
+      {
+       "url": "https://spacenews.com/white-house-seeks-5-billion-for-golden-dome-in-stopgap-spending-bill/",
+       "label_zh": "SpaceNews",
+       "label_en": "SpaceNews",
        "side": "us"
       }
      ]
@@ -480,94 +540,94 @@
  "hot": {
   "cn": [
    {
-    "zh": "歼35A首次近距离展示",
-    "en": "J-35A close-up display",
+    "zh": "大额存单门槛降至10万元",
+    "en": "Large-denomination CD threshold cut to 100k yuan",
     "note_zh": "",
     "note_en": "",
-    "url": "https://www.douyin.com/hot/2768935",
-    "platforms_zh": "抖音热榜、B站热搜",
-    "platforms_en": "Douyin, Bilibili"
-   },
-   {
-    "zh": "八部门印发服务贸易“十五五”规划",
-    "en": "Services trade 15th Five-Year Plan",
-    "note_zh": "",
-    "note_en": "",
-    "url": "https://www.douyin.com/hot/2768806",
-    "platforms_zh": "抖音热榜",
-    "platforms_en": "Douyin"
-   },
-   {
-    "zh": "国考今日开考",
-    "en": "National civil service exam begins",
-    "note_zh": "",
-    "note_en": "",
-    "url": "https://www.douyin.com/hot/2768879",
-    "platforms_zh": "抖音热榜",
-    "platforms_en": "Douyin"
-   },
-   {
-    "zh": "董明珠直播训员工引争议",
-    "en": "Dong Mingzhu livestream scolding sparks debate",
-    "note_zh": "",
-    "note_en": "",
-    "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%9B%B4%E6%92%AD%E8%AE%AD%E5%91%98%E5%B7%A5%E5%BC%95%E4%BA%89%E8%AE%AE&t=31&band_rank=7&Refer=top",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E6%96%B0%E8%A7%842027%E5%B9%B43%E6%9C%88%E8%B5%B7%E6%96%BD%E8%A1%8C%23&t=31&band_rank=18&Refer=top",
     "platforms_zh": "微博热搜、知乎热榜",
     "platforms_en": "Weibo, Zhihu"
    },
    {
-    "zh": "澳门老人珠海养老每月补5000元",
-    "en": "Macau elderly get 5,000 yuan monthly for Zhuhai care",
+    "zh": "神舟航天员完成在轨交接",
+    "en": "Shenzhou crews complete in-orbit handover",
     "note_zh": "",
     "note_en": "",
-    "url": "https://s.weibo.com/weibo?q=%23%E6%BE%B3%E9%97%A8%E8%80%81%E4%BA%BA%E5%8E%BB%E7%8F%A0%E6%B5%B7%E5%85%BB%E8%80%81%E6%AF%8F%E6%9C%88%E8%A1%A55000%E5%85%83%23&t=31&band_rank=5&Refer=top",
+    "url": "https://www.douyin.com/hot/2769547",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "女子40万黄金放车顶忘拿",
+    "en": "Woman forgets 400k yuan in gold on car roof",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%B0%8640%E4%B8%87%E9%BB%84%E9%87%91%E6%94%BE%E8%BD%A6%E9%A1%B6%E5%BC%80%E4%B8%80%E8%B7%AF%E5%BF%98%E6%8B%BF%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "DeepSeek优化昇腾950算子",
+    "en": "DeepSeek optimizes Ascend 950 kernels",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2110027159284863346",
+    "platforms_zh": "知乎热榜",
+    "platforms_en": "Zhihu"
+   },
+   {
+    "zh": "和睦家等被曝无资质洗医用品",
+    "en": "Clinics accused of using unqualified laundry",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%92%8C%E7%9D%A6%E5%AE%B6%E7%AD%89%E8%A2%AB%E6%9B%9D%E8%AE%A9%E6%97%A0%E8%B5%84%E8%B4%A8%E5%B7%A5%E5%8E%82%E6%B4%97%E5%8C%BB%E7%94%A8%E5%93%81%23&t=31&band_rank=20&Refer=top",
     "platforms_zh": "微博热搜",
     "platforms_en": "Weibo"
    }
   ],
   "us": [
    {
-    "zh": "卢卡·东契奇",
-    "en": "Luka Doncic",
-    "note_zh": "独行侠球星东契奇",
-    "note_en": "Mavericks star Luka Doncic",
-    "url": "https://x.com/search?q=Luka",
+    "zh": "梅西感恩节游行",
+    "en": "Macy's Parade",
+    "note_zh": "纽约梅西感恩节游行",
+    "note_en": "Macy's Thanksgiving Day Parade in New York",
+    "url": "https://x.com/search?q=%23MacysParade",
     "platforms_zh": "X 趋势",
     "platforms_en": "X Trends"
    },
    {
-    "zh": "湖人",
-    "en": "Lakers",
-    "note_zh": "NBA湖人队",
-    "note_en": "NBA Lakers",
-    "url": "https://x.com/search?q=Lakers",
+    "zh": "小企业星期六",
+    "en": "Small Business Saturday",
+    "note_zh": "鼓励光顾本地小商家的购物日",
+    "note_en": "Shopping day promoting local small businesses",
+    "url": "https://x.com/search?q=Small%20Business%20Saturday",
     "platforms_zh": "X 趋势",
     "platforms_en": "X Trends"
    },
    {
-    "zh": "马刺",
-    "en": "Spurs",
-    "note_zh": "NBA马刺队",
-    "note_en": "NBA Spurs",
-    "url": "https://x.com/search?q=Spurs",
+    "zh": "美国国际开发署",
+    "en": "USAID",
+    "note_zh": "美国国际开发署相关讨论",
+    "note_en": "Discussion around the US aid agency",
+    "url": "https://x.com/search?q=USAID",
     "platforms_zh": "X 趋势",
     "platforms_en": "X Trends"
    },
    {
-    "zh": "文班亚马",
-    "en": "Wemby",
-    "note_zh": "马刺球星文班亚马",
-    "note_en": "Spurs star Victor Wembanyama",
-    "url": "https://x.com/search?q=Wemby",
+    "zh": "阿富汗",
+    "en": "Afghanistan",
+    "note_zh": "阿富汗相关话题",
+    "note_en": "Trending topic on Afghanistan",
+    "url": "https://x.com/search?q=Afghanistan",
     "platforms_zh": "X 趋势",
     "platforms_en": "X Trends"
    },
    {
-    "zh": "NBA杯",
-    "en": "NBA Cup",
-    "note_zh": "NBA季中锦标赛",
-    "note_en": "NBA in-season tournament",
-    "url": "https://x.com/search?q=NBA%20Cup",
+    "zh": "塔利班",
+    "en": "Taliban",
+    "note_zh": "塔利班相关话题",
+    "note_en": "Trending topic on the Taliban",
+    "url": "https://x.com/search?q=Taliban",
     "platforms_zh": "X 趋势",
     "platforms_en": "X Trends"
    }
@@ -580,10 +640,10 @@
     "repo": "",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
     "lang": "Python",
-    "desc_zh": "用于漏洞挖掘与红队工作的Claude技能包",
+    "desc_zh": "用于漏洞挖掘和红队工作的Claude技能包",
     "desc_en": "Claude skill bundle for bug hunting and red-team work",
-    "metric_zh": "今天 +1,608 星",
-    "metric_en": "+1,608 stars today"
+    "metric_zh": "今天 +1,372 星",
+    "metric_en": "+1,372 stars today"
    },
    {
     "name": "obra/superpowers",
@@ -592,18 +652,18 @@
     "lang": "Shell",
     "desc_zh": "智能体技能框架与软件开发方法论",
     "desc_en": "Agentic skills framework and software development methodology",
-    "metric_zh": "今天 +922 星",
-    "metric_en": "+922 stars today"
+    "metric_zh": "今天 +809 星",
+    "metric_en": "+809 stars today"
    },
    {
     "name": "HKUDS/CLI-Anything",
     "repo": "",
     "url": "https://github.com/HKUDS/CLI-Anything",
     "lang": "Python",
-    "desc_zh": "让所有软件支持智能体调用的CLI工具",
-    "desc_en": "Makes all software agent-native through a CLI hub",
-    "metric_zh": "今天 +666 星",
-    "metric_en": "+666 stars today"
+    "desc_zh": "让所有软件支持智能体调用的命令行工具",
+    "desc_en": "Makes all software agent-native via command line",
+    "metric_zh": "今天 +561 星",
+    "metric_en": "+561 stars today"
    },
    {
     "name": "jingyaogong/minimind",
@@ -611,29 +671,29 @@
     "url": "https://github.com/jingyaogong/minimind",
     "lang": "Python",
     "desc_zh": "两小时从零训练64M小语言模型",
-    "desc_en": "Train your own 64M LLM from scratch in two hours",
-    "metric_zh": "今天 +660 星",
-    "metric_en": "+660 stars today"
+    "desc_en": "Train your own 64M LLM from scratch in 2 hours",
+    "metric_zh": "今天 +391 星",
+    "metric_en": "+391 stars today"
    },
    {
     "name": "cursor/plugins",
     "repo": "",
     "url": "https://github.com/cursor/plugins",
     "lang": "TypeScript",
-    "desc_zh": "Cursor插件规范与官方插件集合",
+    "desc_zh": "Cursor插件规范与官方插件集",
     "desc_en": "Cursor plugin specification and official plugins",
-    "metric_zh": "今天 +243 星",
-    "metric_en": "+243 stars today"
+    "metric_zh": "今天 +214 星",
+    "metric_en": "+214 stars today"
    },
    {
     "name": "firecrawl/firecrawl",
     "repo": "",
     "url": "https://github.com/firecrawl/firecrawl",
     "lang": "TypeScript",
-    "desc_zh": "为智能体提供搜索与网页抓取的API",
+    "desc_zh": "为智能体提供搜索抓取的数据接口",
     "desc_en": "Search and scrape API giving agents access to data providers",
-    "metric_zh": "今天 +822 星",
-    "metric_en": "+822 stars today"
+    "metric_zh": "今天 +717 星",
+    "metric_en": "+717 stars today"
    },
    {
     "name": "nginx/nginx",
@@ -642,18 +702,18 @@
     "lang": "C",
     "desc_zh": "NGINX开源官方代码仓库",
     "desc_en": "Official NGINX open source repository",
-    "metric_zh": "今天 +146 星",
-    "metric_en": "+146 stars today"
+    "metric_zh": "今天 +131 星",
+    "metric_en": "+131 stars today"
    },
    {
     "name": "openvinotoolkit/openvino",
     "repo": "",
     "url": "https://github.com/openvinotoolkit/openvino",
     "lang": "C++",
-    "desc_zh": "优化与部署AI推理的开源工具包",
+    "desc_zh": "优化和部署AI推理的开源工具包",
     "desc_en": "Open source toolkit for optimizing and deploying AI inference",
-    "metric_zh": "今天 +151 星",
-    "metric_en": "+151 stars today"
+    "metric_zh": "今天 +111 星",
+    "metric_en": "+111 stars today"
    }
   ],
   "new": [
@@ -664,48 +724,48 @@
     "lang": "Rust",
     "desc_zh": "尝试在PC上运行GTA VI",
     "desc_en": "An attempt at running GTA VI on PC",
-    "metric_zh": "13,884 星",
-    "metric_en": "13,884 stars"
+    "metric_zh": "14,013 星",
+    "metric_en": "14,013 stars"
    },
    {
     "name": "trustno1-coder/VIctory-NVIDIA",
     "repo": "",
     "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
     "lang": "Rust",
-    "desc_zh": "面向NVIDIA显卡优化的Xbox兼容层",
-    "desc_en": "Xbox Series compatibility layer tuned for NVIDIA RTX cards",
-    "metric_zh": "4,307 星",
-    "metric_en": "4,307 stars"
+    "desc_zh": "针对NVIDIA显卡优化的Xbox兼容层",
+    "desc_en": "Xbox compatibility layer tuned for NVIDIA RTX cards",
+    "metric_zh": "5,534 星",
+    "metric_en": "5,534 stars"
    },
    {
     "name": "fxceless/victory-fork",
     "repo": "",
     "url": "https://github.com/fxceless/victory-fork",
     "lang": "Rust",
-    "desc_zh": "在Windows PC上运行Xbox游戏的实验分支",
-    "desc_en": "Fork aiming to run an Xbox Series title on Windows PC",
-    "metric_zh": "3,365 星",
-    "metric_en": "3,365 stars"
+    "desc_zh": "让Xbox游戏在Windows PC上运行的实验分支",
+    "desc_en": "Fork getting an Xbox Series title to run on Windows PC",
+    "metric_zh": "3,378 星",
+    "metric_en": "3,378 stars"
    },
    {
     "name": "ProjectLeonida/mandy",
     "repo": "",
     "url": "https://github.com/ProjectLeonida/mandy",
     "lang": "Python",
-    "desc_zh": "GTA VI的Xbox转PC移植接口续作",
-    "desc_en": "Continuation of an Xbox-to-PC port interface for GTA VI",
-    "metric_zh": "3,013 星",
-    "metric_en": "3,013 stars"
+    "desc_zh": "GTA VI的Xbox转PC移植接口",
+    "desc_en": "Xbox to PC port interface for GTA VI",
+    "metric_zh": "3,139 星",
+    "metric_en": "3,139 stars"
    },
    {
     "name": "nexu-io/opengame",
     "repo": "",
     "url": "https://github.com/nexu-io/opengame",
     "lang": "TypeScript",
-    "desc_zh": "把编码智能体变成AI游戏工作室",
+    "desc_zh": "把编程智能体变成AI游戏工作室",
     "desc_en": "Turns coding agents into a full-stack AI game studio",
-    "metric_zh": "2,473 星",
-    "metric_en": "2,473 stars"
+    "metric_zh": "2,746 星",
+    "metric_en": "2,746 stars"
    }
   ],
   "skills": [
@@ -714,20 +774,20 @@
     "repo": "beltsh/superpowers",
     "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
     "lang": "",
-    "desc_zh": "通过CLI调用40多种模型生成AI视频",
-    "desc_en": "Generate AI videos with 40+ models via CLI",
-    "metric_zh": "本周 28,600 次安装",
-    "metric_en": "28,600 installs this week"
+    "desc_zh": "通过命令行调用多个模型生成AI视频",
+    "desc_en": "Generate AI videos with many models via CLI",
+    "metric_zh": "本周 28,500 次安装",
+    "metric_en": "28,500 installs this week"
    },
    {
     "name": "erkamyaman/rust-anything",
     "repo": "",
     "url": "https://github.com/erkamyaman/rust-anything",
     "lang": "Rust",
-    "desc_zh": "逐步将应用重写为Rust并校验",
-    "desc_en": "Rewrite your app in Rust piece by piece, checked against original",
-    "metric_zh": "10,889 星",
-    "metric_en": "10,889 stars"
+    "desc_zh": "逐步将应用重写为Rust并对照原版",
+    "desc_en": "Rewrite your app in Rust piece by piece, checked against the original",
+    "metric_zh": "11,020 星",
+    "metric_en": "11,020 stars"
    },
    {
     "name": "caru-ini/stack-diagram",
@@ -740,14 +800,14 @@
     "metric_en": "2,980 stars"
    },
    {
-    "name": "design-mobile-apps",
-    "repo": "designed-by-ai/skills",
-    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "name": "ui-design",
+    "repo": "uxpilot-ai/frontend-design-skill",
+    "url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
     "lang": "",
-    "desc_zh": "设计移动应用界面并实现为代码",
-    "desc_en": "Design mobile app screens and implement them in code",
-    "metric_zh": "本周 21,200 次安装",
-    "metric_en": "21,200 installs this week"
+    "desc_zh": "先设计界面再在代码中实现",
+    "desc_en": "Design UI screens before building them in the user's code",
+    "metric_zh": "本周 21,600 次安装",
+    "metric_en": "21,600 installs this week"
    },
    {
     "name": "patch-gg/pixelfx",
@@ -756,21 +816,21 @@
     "lang": "JavaScript",
     "desc_zh": "244个像素艺术特效及自制技能",
     "desc_en": "244 pixel art effects plus a skill to make your own",
-    "metric_zh": "9,677 星",
-    "metric_en": "9,677 stars"
+    "metric_zh": "9,720 星",
+    "metric_en": "9,720 stars"
    }
   ]
  },
  "stats": {
   "model": "deepseek-flash",
-  "item_count": 261,
+  "item_count": 294,
   "sources": {
    "douyin": 30,
    "weibo": 30,
    "zhihu": 20,
    "bilibili": 20,
    "x_trends": 30,
-   "youtube": 13,
+   "youtube": 47,
    "news:ai_tech:zh": 12,
    "news:ai_tech:en": 12,
    "news:finance:zh": 12,
