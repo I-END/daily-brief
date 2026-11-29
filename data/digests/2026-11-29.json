@@ -1,0 +1,839 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T07:11:23-05:00",
+ "must_know": [
+  {
+   "zh": "美国公布新一轮301关税方案，拟对日本、韩国等16国扩大征税。",
+   "en": "The US unveiled a new Section 301 tariff plan expanding duties to 16 countries including Japan and South Korea.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.huxiu.com/article/4909237.html"
+  },
+  {
+   "zh": "2027年度国考公共科目笔试开考，行测难度与申论题目引发热议。",
+   "en": "China held the written test for its 2027 national civil service exam, with candidates debating the difficulty.",
+   "topic": "china",
+   "index": 2,
+   "url": "https://www.zhihu.com/question/2110364989173097651"
+  },
+  {
+   "zh": "台湾九合一地方选举落幕，民进党全国范围有斩获，蒋万安连任台北市长。",
+   "en": "Taiwan's local elections ended with DPP gains nationwide and Chiang Wan-an re-elected as Taipei mayor.",
+   "topic": "us_china_world",
+   "index": 1,
+   "url": "https://www.cass.cn/keyandongtai/baokanchuban/202611/t20261129_6081681.shtml"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "张朝阳称庆幸搜狐未做大模型",
+     "title_en": "Zhang Chaoyang glad Sohu skipped big models",
+     "summary_zh": "张朝阳表示庆幸搜狐没有做大模型，相关言论登上微博热搜。",
+     "summary_en": "Sohu founder Zhang Chaoyang said he is glad the company did not build its own large model; the remark trended on Weibo.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2547365",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%9C%9D%E9%98%B3%E5%BA%86%E5%B9%B8%E6%90%9C%E7%8B%90%E6%B2%A1%E5%81%9A%E5%A4%A7%E6%A8%A1%E5%9E%8B%23&t=31&band_rank=18&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "鸿蒙7推出性能AI大模型",
+     "title_en": "HarmonyOS 7 debuts performance AI model",
+     "summary_zh": "鸿蒙7首次推出性能AI大模型，称已训练超30亿个场景。",
+     "summary_en": "HarmonyOS 7 introduced a performance-focused AI model, said to be trained on over 3 billion scenarios.",
+     "links": [
+      {
+       "url": "http://www.zqrb.cn/tmt/tmthangye/2026-11-29/A1795921787967.html",
+       "label_zh": "www.zqrb.cn",
+       "label_en": "www.zqrb.cn",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "小鹏明确人形机器人量产时间表",
+     "title_en": "Xpeng sets humanoid robot mass-production timeline",
+     "summary_zh": "广州车展上，小鹏明确人形机器人量产时间表，车企加速布局物理AI。",
+     "summary_en": "At the Guangzhou auto show, Xpeng gave a timeline for mass-producing humanoid robots as automakers push into physical AI.",
+     "links": [
+      {
+       "url": "http://www.cb.com.cn/index/show/kx/cv/cv135750371557",
+       "label_zh": "中国经营网",
+       "label_en": "中国经营网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI反诉苹果",
+     "title_en": "OpenAI counter-sues Apple",
+     "summary_zh": "OpenAI反诉苹果，指控其不公平竞争和窃取知识产权。",
+     "summary_en": "OpenAI filed a counter-lawsuit against Apple, alleging unfair competition and theft of intellectual property.",
+     "links": [
+      {
+       "url": "https://mashable.com/tech/openai-countersues-apple-alleging-unfair-competition-and-theft-of-intellectual",
+       "label_zh": "Mashable",
+       "label_en": "Mashable",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美方称中国黑客攻击政府机构",
+     "title_en": "FBI says Chinese hackers hit US agencies",
+     "summary_zh": "FBI称中国黑客组织多年针对美国政府机构；美国大学理事会系统也遭网攻致部分用户信息泄露。",
+     "summary_en": "The FBI said a Chinese hacking group targeted US government agencies for years; a separate breach hit the College Board, leaking some user data.",
+     "links": [
+      {
+       "url": "https://cn.chinadaily.com.cn/a/202611/29/WS6b0bb269e4b0e14252fce18c.html",
+       "label_zh": "中国日报网",
+       "label_en": "中国日报网",
+       "side": "cn"
+      },
+      {
+       "url": "https://abcnews.com/Politics/fbi-chinese-hacking-group-targeted-government-agencies-hospitals/story?id=135977942",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bjnews.com.cn/detail/1795936559129178.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "A股重要调整明起实施",
+     "title_en": "Key A-share adjustment takes effect",
+     "summary_zh": "A股重要调整将于明日起实施，市场关注政策三连击后的走势。",
+     "summary_en": "A key A-share adjustment takes effect tomorrow, with markets watching the impact of three recent policy moves.",
+     "links": [
+      {
+       "url": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
+       "label_zh": "经济频道",
+       "label_en": "经济频道",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.10jqka.com.cn/20261129/c682329905.shtml",
+       "label_zh": "同花顺财经",
+       "label_en": "同花顺财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2770462",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国联合忠诚银行被关闭",
+     "title_en": "US bank Union Loyalty shut down",
+     "summary_zh": "美国又一家银行爆雷，联合忠诚银行被关闭。",
+     "summary_en": "Another US bank has failed, with Union Loyalty Bank closed by regulators.",
+     "links": [
+      {
+       "url": "https://news.bjd.com.cn/2026/11/29/12048067.shtml",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "韩国拟启动股市稳定基金",
+     "title_en": "Korea plans stock stabilization fund",
+     "summary_zh": "韩国金融业拟启动10.76万亿韩元的股市稳定基金。",
+     "summary_en": "South Korea's financial sector plans to launch a 10.76 trillion won stock market stabilization fund.",
+     "links": [
+      {
+       "url": "https://finance.ifeng.com/c/8yS6QXDs8ab",
+       "label_zh": "凤凰网财经",
+       "label_en": "凤凰网财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "前10月社会物流总额增4.8%",
+     "title_en": "Logistics total up 4.8% in Jan-Oct",
+     "summary_zh": "中国前10月社会物流总额逾312万亿元人民币，同比增长4.8%。",
+     "summary_en": "China's total social logistics value exceeded 312 trillion yuan in the first 10 months, up 4.8% year on year.",
+     "links": [
+      {
+       "url": "https://www.zaobao.com.sg/news/china/story20261129-10076143",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "机构看好A股反弹",
+     "title_en": "Brokerages see A-share rebound",
+     "summary_zh": "国常会定调资本市场后，广发证券等机构认为下季度A股反弹概率明显上升。",
+     "summary_en": "After the State Council pledged market stability, GF Securities and others see sharply higher odds of an A-share rebound next quarter.",
+     "links": [
+      {
+       "url": "https://finance.sina.cn/2026-11-29/detail-inkakykm0495825.d.html?vt=4",
+       "label_zh": "新浪财经_金融信息服务商",
+       "label_en": "新浪财经_金融信息服务商",
+       "side": "cn"
+      },
+      {
+       "url": "https://finance.biggo.com/news/f4ec86f3-73d5-4070-a086-b1d1977e9894",
+       "label_zh": "BigGo Finance",
+       "label_en": "BigGo Finance",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "美方公布新一轮301关税方案",
+     "title_en": "US unveils new Section 301 tariffs",
+     "summary_zh": "美国USTR公布新301关税方案，拟以产能过剩为由扩大征税，并对日本、韩国等16国加征关税。",
+     "summary_en": "The US Trade Representative unveiled a new Section 301 tariff plan, citing overcapacity and expanding duties to 16 countries including Japan and South Korea.",
+     "links": [
+      {
+       "url": "https://www.huxiu.com/article/4909237.html",
+       "label_zh": "虎嗅网",
+       "label_en": "虎嗅网",
+       "side": "cn"
+      },
+      {
+       "url": "https://paulkrugman.substack.com/p/the-trump-tariffs-round-iv",
+       "label_zh": "Paul Krugman | Substack",
+       "label_en": "Paul Krugman | Substack",
+       "side": "us"
+      },
+      {
+       "url": "https://cnnews.chosun.com/client/news/viw.asp?cate=C01&mcate=M1003&nNewsNumb=20260364426&nidx=64427",
+       "label_zh": "朝鮮日報中文版",
+       "label_en": "朝鮮日報中文版",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "台湾九合一选举落幕",
+     "title_en": "Taiwan local elections conclude",
+     "summary_zh": "台湾九合一地方选举结束，民进党全国范围有斩获，国民党蒋万安连任台北市长；北京重申统一立场。",
+     "summary_en": "Taiwan's local elections ended with the ruling DPP making nationwide gains while the KMT's Chiang Wan-an won re-election as Taipei mayor; Beijing renewed its call for reunification.",
+     "links": [
+      {
+       "url": "https://www.cass.cn/keyandongtai/baokanchuban/202611/t20261129_6081681.shtml",
+       "label_zh": "中国社会科学院",
+       "label_en": "中国社会科学院",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.fool.com/investing/2026/11/29/the-federal-reserve-just-exposed-a-major-problem-with-the-ai-boom-is-this-the-knock-out-punch-wall-street-feared/",
+       "label_zh": "The Motley Fool",
+       "label_en": "The Motley Fool",
+       "side": "us"
+      },
+      {
+       "url": "https://fddi.fudan.edu.cn/3f/a5/c21257a802725/page.htm",
+       "label_zh": "复旦发展研究院",
+       "label_en": "复旦发展研究院",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美伊冲突持续",
+     "title_en": "US-Iran conflict continues",
+     "summary_zh": "特朗普政府对伊朗施压持续，伊朗称处于“无声战争”，并强硬表态要将美国逐出西亚。",
+     "summary_en": "US pressure on Iran continues, with Tehran describing a 'silent war' and vowing to push the US out of West Asia.",
+     "links": [
+      {
+       "url": "https://news.sina.com.cn/zx/2026-11-29/doc-inkamesi0442950.shtml",
+       "label_zh": "新浪新闻",
+       "label_en": "新浪新闻",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nbcnews.com/world/iran/iran-reels-silent-war-trumps-blockade-hits-hard-rcna611423",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://abcnews.com/Politics/trump-appears-downplay-iran-war-deaths-social-posts/story?id=134983380",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "以黎领导人磋商打破僵局",
+     "title_en": "Israeli leaders talk to break deadlock",
+     "summary_zh": "以色列看守总理内塔尼亚胡等政坛对手开始磋商，试图打破选举僵局。",
+     "summary_en": "Caretaker Prime Minister Netanyahu and rival Israeli leaders began talks aimed at breaking the post-election deadlock.",
+     "links": [
+      {
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+       "label_zh": "Tom's Hardware",
+       "label_en": "Tom's Hardware",
+       "side": "us"
+      },
+      {
+       "url": "https://www.reuters.com/world/china/south-koreas-lee-says-north-korea-china-summit-hard-predict-though-desirable-2026-11-29/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.aa.com.tr/en/world/north-korean-leader-may-visit-china-for-early-december-summit-report/4141799",
+       "label_zh": "Anadolu Ajansı",
+       "label_en": "Anadolu Ajansı",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "洛杉矶地区发生5级地震",
+     "title_en": "Magnitude 5 quake hits Los Angeles",
+     "summary_zh": "美国大洛杉矶地区发生5级地震并伴随数十次余震，一度影响航班降落。",
+     "summary_en": "A magnitude 5 earthquake struck the greater Los Angeles area, followed by dozens of aftershocks and briefly disrupting a flight landing.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261129/679c491a24644bcfb2c898ed9d86dea2/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739538.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/s2AtCtwCfN8",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "干部卧底送外卖14天发现145个问题",
+     "title_en": "Official finds 145 issues in 14 days as courier",
+     "summary_zh": "一名干部卧底送外卖14天，发现145个问题，引发热议。",
+     "summary_en": "An official who worked undercover as a food-delivery rider for 14 days identified 145 problems, sparking discussion online.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B2%E9%83%A8%E5%8D%A7%E5%BA%95%E9%80%81%E5%A4%96%E5%8D%9614%E5%A4%A9%E5%8F%91%E7%8E%B0145%E4%B8%AA%E9%97%AE%E9%A2%98%23&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "我国成功发射一箭四星",
+     "title_en": "China launches four satellites on one rocket",
+     "summary_zh": "我国成功实施一箭四星发射。",
+     "summary_en": "China successfully launched four satellites aboard a single rocket.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F%23&t=31&band_rank=3&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "2027年度国考开考",
+     "title_en": "2027 national civil service exam held",
+     "summary_zh": "2027年度国考公共科目笔试开考，行测难度和申论题目引发考生热议，报考年龄放宽至43岁。",
+     "summary_en": "The 2027 national civil service exam's written test was held, with candidates debating the difficulty of the aptitude and essay sections; the age limit was raised to 43.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2110364989173097651",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83&t=31&band_rank=7&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2770246",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "央视曝光丹水河氨氮超标",
+     "title_en": "CCTV reports river ammonia pollution",
+     "summary_zh": "央视曝光丹水河氨氮超标千余倍。",
+     "summary_en": "CCTV reported that ammonia nitrogen levels in the Danshui River exceeded standards by more than a thousand times.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2770597",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "直20F首次公开亮相",
+     "title_en": "Z-20F helicopter makes public debut",
+     "summary_zh": "直20F首次公开亮相。",
+     "summary_en": "The Z-20F helicopter made its first public appearance.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2770800",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "选民发出警告特朗普仍坚持议程",
+     "title_en": "Voters rebuke Trump, who sticks to agenda",
+     "summary_zh": "PBS报道称选民在选举中发出警告，但特朗普仍坚持其政策议程。",
+     "summary_en": "PBS reported that voters delivered a rebuke in elections, but Trump is sticking to his agenda.",
+     "links": [
+      {
+       "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+       "label_zh": "PBS",
+       "label_en": "PBS",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "众院共和党考虑传唤黄仁勋",
+     "title_en": "House GOP weighs subpoena for Jensen Huang",
+     "summary_zh": "美国众议院共和党人考虑向英伟达CEO黄仁勋发出传票。",
+     "summary_en": "House Republicans are considering issuing a subpoena to Nvidia CEO Jensen Huang.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Politics/house-republicans-issuing-subpoena-nvidia-ceo-jensen-huang/story?id=138022782",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "移民收紧冲击白领劳动力",
+     "title_en": "Immigration crackdown hits white-collar pipeline",
+     "summary_zh": "华尔街日报称，移民执法收紧正在阻断白领劳动力的补充渠道。",
+     "summary_en": "The WSJ reported that a tighter immigration crackdown is choking off the pipeline of white-collar workers.",
+     "links": [
+      {
+       "url": "https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "两架美航客机机翼相碰",
+     "title_en": "Two American Airlines jets clip wings",
+     "summary_zh": "两架美国航空客机在里根国家机场机翼相碰，FAA正在调查。",
+     "summary_en": "Two American Airlines planes bumped wings at Reagan National Airport; the FAA is investigating.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/I2WaSZzkSCs",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "黑客入侵美空军云平台",
+     "title_en": "Hackers breach Air Force cloud platform",
+     "summary_zh": "美国官员向PBS证实，黑客入侵了美国空军的云计算平台。",
+     "summary_en": "A US official confirmed to PBS NewsHour that hackers breached the Air Force's cloud computing platform.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/_pdunsHf2gY",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "2027年度国考开考",
+    "en": "2027 national civil service exam",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83&t=31&band_rank=7&Refer=top",
+    "platforms_zh": "微博热搜、抖音热榜、知乎热榜",
+    "platforms_en": "Weibo, Douyin, Zhihu"
+   },
+   {
+    "zh": "我国成功发射一箭四星",
+    "en": "China launches four satellites on one rocket",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜、B站热搜",
+    "platforms_en": "Weibo, Bilibili"
+   },
+   {
+    "zh": "干部卧底送外卖14天发现145个问题",
+    "en": "Official finds 145 issues as undercover courier",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B2%E9%83%A8%E5%8D%A7%E5%BA%95%E9%80%81%E5%A4%96%E5%8D%9614%E5%A4%A9%E5%8F%91%E7%8E%B0145%E4%B8%AA%E9%97%AE%E9%A2%98%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "A股重要调整明起实施",
+    "en": "Key A-share adjustment takes effect",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2770462",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "张朝阳庆幸搜狐没做大模型",
+    "en": "Zhang Chaoyang glad Sohu skipped big models",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%9C%9D%E9%98%B3%E5%BA%86%E5%B9%B8%E6%90%9C%E7%8B%90%E6%B2%A1%E5%81%9A%E5%A4%A7%E6%A8%A1%E5%9E%8B%23&t=31&band_rank=18&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "铁碗赛",
+    "en": "Iron Bowl",
+    "note_zh": "阿拉巴马与奥本大学橄榄球对决",
+    "note_en": "Alabama-Auburn college football rivalry",
+    "url": "https://x.com/search?q=Iron%20Bowl",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "海滩男孩乐队",
+    "en": "Beach Boys",
+    "note_zh": "乐队成员及相关人物",
+    "note_en": "Band members and related figures",
+    "url": "https://x.com/search?q=Beach%20Boys",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "大学橄榄球赛事",
+    "en": "College football",
+    "note_zh": "俄勒冈、华盛顿等队相关",
+    "note_en": "Oregon, Washington and other teams",
+    "url": "https://x.com/search?q=Oregon",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "反对AI与捍卫艺术",
+    "en": "Anti-AI, pro-artist",
+    "note_zh": "反对AI取代艺术创作者的呼声",
+    "note_en": "Backlash against AI replacing artists",
+    "url": "https://x.com/search?q=%23NoPlaceForAi",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Dreamina黑五营销",
+    "en": "Dreamina Black Friday",
+    "note_zh": "AI创作工具的黑五话题",
+    "note_en": "Black Friday topic for an AI creation tool",
+    "url": "https://x.com/search?q=%23DreaminaNailedBlackFriday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "elementalsouls/Claude-BugHunter",
+    "repo": "",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "lang": "Python",
+    "desc_zh": "用于漏洞挖掘与红队工作的Claude技能包",
+    "desc_en": "Claude skill bundle for bug hunting and red-team work",
+    "metric_zh": "今天 +1,219 星",
+    "metric_en": "+1,219 stars today"
+   },
+   {
+    "name": "obra/superpowers",
+    "repo": "",
+    "url": "https://github.com/obra/superpowers",
+    "lang": "Shell",
+    "desc_zh": "可用的智能体技能框架与开发方法论",
+    "desc_en": "Agentic skills framework and software development methodology",
+    "metric_zh": "今天 +825 星",
+    "metric_en": "+825 stars today"
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "lang": "Python",
+    "desc_zh": "让所有软件原生支持智能体命令行",
+    "desc_en": "Making all software agent-native via CLI",
+    "metric_zh": "今天 +617 星",
+    "metric_en": "+617 stars today"
+   },
+   {
+    "name": "jingyaogong/minimind",
+    "repo": "",
+    "url": "https://github.com/jingyaogong/minimind",
+    "lang": "Python",
+    "desc_zh": "两小时从零训练64M大模型",
+    "desc_en": "Train your own 64M LLM from scratch in 2 hours",
+    "metric_zh": "今天 +355 星",
+    "metric_en": "+355 stars today"
+   },
+   {
+    "name": "cursor/plugins",
+    "repo": "",
+    "url": "https://github.com/cursor/plugins",
+    "lang": "TypeScript",
+    "desc_zh": "Cursor插件规范与官方插件",
+    "desc_en": "Cursor plugin specification and official plugins",
+    "metric_zh": "今天 +177 星",
+    "metric_en": "+177 stars today"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "repo": "",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "lang": "TypeScript",
+    "desc_zh": "为智能体提供搜索与抓取的知识基础设施",
+    "desc_en": "Search and scrape knowledge infrastructure for agents",
+    "metric_zh": "今天 +657 星",
+    "metric_en": "+657 stars today"
+   },
+   {
+    "name": "nginx/nginx",
+    "repo": "",
+    "url": "https://github.com/nginx/nginx",
+    "lang": "C",
+    "desc_zh": "NGINX开源官方仓库",
+    "desc_en": "Official NGINX open source repository",
+    "metric_zh": "今天 +96 星",
+    "metric_en": "+96 stars today"
+   },
+   {
+    "name": "openvinotoolkit/openvino",
+    "repo": "",
+    "url": "https://github.com/openvinotoolkit/openvino",
+    "lang": "C++",
+    "desc_zh": "优化与部署AI推理的开源工具包",
+    "desc_en": "Open source toolkit for optimizing and deploying AI inference",
+    "metric_zh": "今天 +100 星",
+    "metric_en": "+100 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "Marvisak/VIctory",
+    "repo": "",
+    "url": "https://github.com/Marvisak/VIctory",
+    "lang": "Rust",
+    "desc_zh": "尝试在PC上运行GTA VI",
+    "desc_en": "An attempt at running GTA VI on PC",
+    "metric_zh": "14,260 星",
+    "metric_en": "14,260 stars"
+   },
+   {
+    "name": "trustno1-coder/VIctory-NVIDIA",
+    "repo": "",
+    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+    "lang": "Rust",
+    "desc_zh": "面向NVIDIA显卡的Xbox兼容层调优版",
+    "desc_en": "Xbox compatibility layer tuned for NVIDIA RTX cards",
+    "metric_zh": "7,986 星",
+    "metric_en": "7,986 stars"
+   },
+   {
+    "name": "ProjectLeonida/mandy",
+    "repo": "",
+    "url": "https://github.com/ProjectLeonida/mandy",
+    "lang": "Python",
+    "desc_zh": "GTA VI的Xbox转PC移植界面",
+    "desc_en": "Xbox to PC port interface for GTA VI",
+    "metric_zh": "3,416 星",
+    "metric_en": "3,416 stars"
+   },
+   {
+    "name": "fxceless/victory-fork",
+    "repo": "",
+    "url": "https://github.com/fxceless/victory-fork",
+    "lang": "Rust",
+    "desc_zh": "在Windows PC上运行Xbox系列游戏的实验分支",
+    "desc_en": "Fork aiming to run an Xbox Series title on Windows PC",
+    "metric_zh": "3,394 星",
+    "metric_en": "3,394 stars"
+   },
+   {
+    "name": "alesha-pro/llm.asm",
+    "repo": "",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "lang": "Assembly",
+    "desc_zh": "纯汇编实现的大模型推理与训练",
+    "desc_en": "LLM inference and trainer written in pure x86-64 assembly",
+    "metric_zh": "3,371 星",
+    "metric_en": "3,371 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ui-design",
+    "repo": "uxpilot-ai/frontend-design-skill",
+    "url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+    "lang": "",
+    "desc_zh": "先设计界面再在代码中实现",
+    "desc_en": "Design UI screens first, then build them in code",
+    "metric_zh": "本周 33,200 次安装",
+    "metric_en": "33,200 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并对照原版验证",
+    "desc_en": "Rewrite your app in Rust piece by piece, verified against original",
+    "metric_zh": "11,340 星",
+    "metric_en": "11,340 stars"
+   },
+   {
+    "name": "caru-ini/stack-diagram",
+    "repo": "",
+    "url": "https://github.com/caru-ini/stack-diagram",
+    "lang": "TypeScript",
+    "desc_zh": "一句话生成带官方图标的架构图",
+    "desc_en": "Turn a one-sentence stack description into an architecture diagram",
+    "metric_zh": "2,995 星",
+    "metric_en": "2,995 stars"
+   },
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过命令行调用多种模型生成AI视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI",
+    "metric_zh": "本周 28,800 次安装",
+    "metric_en": "28,800 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的5%代码移植到Rust",
+    "desc_en": "Port only the slow 5% of your app to Rust",
+    "metric_zh": "4,803 星",
+    "metric_en": "4,803 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 284,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 37,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
