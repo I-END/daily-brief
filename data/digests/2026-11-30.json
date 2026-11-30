@@ -1,0 +1,839 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T08:59:00-05:00",
+ "must_know": [
+  {
+   "zh": "外交部宣布金正恩将再次访华，习近平将接待其国事访问。",
+   "en": "China's Foreign Ministry said Kim Jong Un will make another state visit to China, hosted by Xi Jinping.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.shobserver.com/news/detail?id=1222622"
+  },
+  {
+   "zh": "神舟二十三号返回任务圆满成功，巴基斯坦航天员等3人平安抵京。",
+   "en": "Shenzhou-23 returned successfully, with a Pakistani astronaut and two Chinese crew members safely back in Beijing.",
+   "topic": "us_china_world",
+   "index": 1,
+   "url": "https://www.cnn.com/2026/11/30/china/china-tiangong-space-station-hosts-pakistan-astronaut-intl-hnk"
+  },
+  {
+   "zh": "英伟达CEO黄仁勋本周将就中国芯片问题赴国会作证。",
+   "en": "Nvidia CEO Jensen Huang will testify before Congress this week over China chip questions.",
+   "topic": "ai_tech",
+   "index": 1,
+   "url": "https://mynorthwest.com/national/the-latest-white-house-downplays-jensen-huang-security-risk-as-he-heads-to-capitol-hill/4306152"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "英伟达暂停东南亚供货",
+     "title_en": "Nvidia halts SE Asia shipments",
+     "summary_zh": "财新报道英伟达暂停东南亚AI服务器及数据中心供货；美方芯片管制效果与中方自研加速受关注。",
+     "summary_en": "Caixin reports Nvidia paused AI server and data center shipments in Southeast Asia, as debate grows over whether US chip curbs are backfiring.",
+     "links": [
+      {
+       "url": "https://www.caixin.com/2026-11-30/102510088.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.scmp.com/tech/tech-war/article/3376282/are-us-ai-chip-curbs-backfiring-banks-expect-chinas-self-reliance-push-speed",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "黄仁勋将赴国会作证",
+     "title_en": "Jensen Huang to testify before Congress",
+     "summary_zh": "英伟达CEO黄仁勋本周将就中国芯片等问题出席国会听证，白宫淡化其安全风险争议。",
+     "summary_en": "Nvidia CEO Jensen Huang is set to face Congress this week over China chip questions, with the White House downplaying security concerns.",
+     "links": [
+      {
+       "url": "https://mynorthwest.com/national/the-latest-white-house-downplays-jensen-huang-security-risk-as-he-heads-to-capitol-hill/4306152",
+       "label_zh": "MyNorthwest.com",
+       "label_en": "MyNorthwest.com",
+       "side": "us"
+      },
+      {
+       "url": "https://www.wsj.com/articles/the-white-house-push-to-reinstate-jensen-huang-097e06dd",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/markets/stocks/articles/five-market-events-watch-week-114753282.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "传RSA 2048被AI攻破",
+     "title_en": "Rumors of RSA-2048 broken by AI",
+     "summary_zh": "网上流传OpenAI与Anthropic攻破RSA加密，马斯克称从多人处听闻，可信度仍待证实。",
+     "summary_en": "Rumors that OpenAI and Anthropic broke RSA encryption are circulating; Musk says he heard it from several people, but credibility is unconfirmed.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2109395585832858299",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国移动发布全自研AI模型",
+     "title_en": "China Mobile unveils China-trained AI model",
+     "summary_zh": "中国移动发布完全基于中国技术训练的AI模型。",
+     "summary_en": "China Mobile unveiled an AI model trained entirely on Chinese technology.",
+     "links": [
+      {
+       "url": "https://dataconomy.com/2026/11/30/china-mobile-unveils-ai-model-trained-entirely-on-chinese/",
+       "label_zh": "Dataconomy",
+       "label_en": "Dataconomy",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "百度考虑首次派发现金股息",
+     "title_en": "Baidu weighs first cash dividend",
+     "summary_zh": "在中国科技巨头面临AI回报压力之际，百度考虑首次派发现金股息。",
+     "summary_en": "Baidu is weighing its first cash dividend as China's tech giants face pressure over AI returns.",
+     "links": [
+      {
+       "url": "https://www.scmp.com/tech/article/3376262/baidu-weighs-first-cash-dividend-chinas-tech-giants-face-pressure-ai-returns",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "A股放量上涨创业板涨逾4%",
+     "title_en": "A-shares rally, ChiNext up over 4%",
+     "summary_zh": "A股持续放量上涨，创业板指周一涨逾4%，11月十大牛股最高涨近150%。",
+     "summary_en": "A-shares extended gains on heavy volume, with the ChiNext index up more than 4% Monday; November's top stock rose nearly 150%.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740142.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://m.10jqka.com.cn/20261130/c682376891.shtml",
+       "label_zh": "同花顺",
+       "label_en": "同花顺",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.21jingji.com/article/20261130/herald/fc8c41024f832fa6a50bb03ef5cf0aa6.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国联合忠诚银行倒闭",
+     "title_en": "US bank failure: Republic First",
+     "summary_zh": "美国联合忠诚银行被关闭，为两年多来美国最大银行倒闭案。",
+     "summary_en": "A US bank was shut down in the largest US bank failure in more than two years.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2110363168279220674",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "法国正式陷入经济衰退",
+     "title_en": "France slips into recession",
+     "summary_zh": "法国官方数据显示第三季度GDP下降0.2%，经济正式陷入衰退。",
+     "summary_en": "Official data show France's GDP fell 0.2% in the third quarter, confirming the economy has entered recession.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2110024884151755967",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "绿色经济贡献近两成GDP增量",
+     "title_en": "Green economy drives GDP growth",
+     "summary_zh": "刘世锦表示绿色经济贡献近两成GDP增量，有必要保持较快增速。",
+     "summary_en": "Liu Shijin said the green economy contributes nearly 20% of GDP growth and should keep growing fast.",
+     "links": [
+      {
+       "url": "https://economy.caixin.com/2026-11-30/102510102.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美股波动加剧AI交易受关注",
+     "title_en": "US stocks volatile amid AI trade",
+     "summary_zh": "美股波动加剧，摩根士丹利称回调结束，摩根大通提醒关注AI热潮中的信贷风险。",
+     "summary_en": "US stocks are volatile; Morgan Stanley calls the correction over while JPMorgan warns of credit risk in the AI boom.",
+     "links": [
+      {
+       "url": "https://global.morningstar.com/en-eu/markets/why-has-us-stock-market-gotten-so-volatile",
+       "label_zh": "Morningstar",
+       "label_en": "Morningstar",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.biggo.com/news/08ac860a-d67a-40ab-a9b0-dd325546f25f",
+       "label_zh": "BigGo Finance",
+       "label_en": "BigGo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://thedarksideoftheboom.substack.com/p/wall-streets-most-reluctant-bull",
+       "label_zh": "The Dark Side Of The Boom",
+       "label_en": "The Dark Side Of The Boom",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "金正恩将再次访华",
+     "title_en": "Kim Jong Un to visit China",
+     "summary_zh": "外交部宣布金正恩继10月访问丹东后再次访华，习近平将接待其国事访问。",
+     "summary_en": "China's Foreign Ministry said Kim Jong Un will visit China again after his October trip to Dandong; Xi Jinping will host a state visit.",
+     "links": [
+      {
+       "url": "https://www.shobserver.com/news/detail?id=1222622",
+       "label_zh": "上观新闻",
+       "label_en": "上观新闻",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+       "label_zh": "NPR",
+       "label_en": "NPR",
+       "side": "us"
+      },
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34593927",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "神舟二十三号返回成功",
+     "title_en": "Shenzhou-23 returns safely",
+     "summary_zh": "神舟二十三号返回任务圆满成功，巴基斯坦航天员阿里等3名航天员平安抵京。",
+     "summary_en": "Shenzhou-23 returned successfully, with Pakistani astronaut Ali and two Chinese crew members safely back in Beijing.",
+     "links": [
+      {
+       "url": "https://www.cnn.com/2026/11/30/china/china-tiangong-space-station-hosts-pakistan-astronaut-intl-hnk",
+       "label_zh": "CNN",
+       "label_en": "CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/tb500hBpHUA",
+       "label_zh": "YouTube · CGTN",
+       "label_en": "YouTube · CGTN",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/vyERo6Z8swg",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "西班牙右翼赢得大选",
+     "title_en": "Spain's right wins election",
+     "summary_zh": "西班牙大选投票率近80%，人民党宣布胜选，桑切斯承认败选并辞去社会党领袖职务。",
+     "summary_en": "Spain's conservative PP declared victory with turnout near 80%; PM Sanchez conceded and resigned as Socialist Party leader.",
+     "links": [
+      {
+       "url": "https://www.jfdaily.com/news/detail?id=1222764",
+       "label_zh": "上观新闻",
+       "label_en": "上观新闻",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/jx4DizV0X1w",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/Zd-hoU28lDY",
+       "label_zh": "YouTube · WSJ News",
+       "label_en": "YouTube · WSJ News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "新关税考验中美贸易休战",
+     "title_en": "New tariffs test US-China truce",
+     "summary_zh": "新关税考验中美贸易休战，亚洲市场反应平淡；特朗普对华立场软化引发两党议员不满。",
+     "summary_en": "New tariffs test the US-China trade truce; Asian markets shrugged it off, while Trump's softer China stance draws bipartisan criticism.",
+     "links": [
+      {
+       "url": "https://news.sina.cn/2026-11-30/detail-inkanwzm3335527.d.html?vt=4&pos=108",
+       "label_zh": "新浪新闻_手机新浪网",
+       "label_en": "新浪新闻_手机新浪网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.wsj.com/logistics-report/new-tariffs-test-u-s-china-trade-truce-a3680887",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://fortune.com/2026/11/30/asia-markets-trump-tariffs-vietnam-china/",
+       "label_zh": "Fortune",
+       "label_en": "Fortune",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "伊朗警告美国勿重启战争",
+     "title_en": "Iran warns US against new war",
+     "summary_zh": "伊朗最高安全官员警告，若美国重启战争，伊朗将制造美国“经济危机”。",
+     "summary_en": "Iran's top security official warned that if the US restarts war, Iran will create an American \"economic crisis.\"",
+     "links": [
+      {
+       "url": "https://news.sina.cn/gj/2026-11-30/detail-inkapira7954158.d.html?vt=4&cid=56262&node_id=56262",
+       "label_zh": "新浪新闻_手机新浪网",
+       "label_en": "新浪新闻_手机新浪网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cnn.com/2026/11/30/world/video/iranian-national-security-chief-mohsen-rezaei-exclusive-interview-frederik-pleitgen-hnk-vrtc-digvid",
+       "label_zh": "CNN",
+       "label_en": "CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://k.sina.com.cn/article_7295511718_m1b2d8aca603301og3l.html",
+       "label_zh": "手机新浪网",
+       "label_en": "手机新浪网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "小米入选中国企业500强",
+     "title_en": "Xiaomi joins China 500 list",
+     "summary_zh": "小米集团入选2026中国企业500强。",
+     "summary_en": "Xiaomi Group was named to the 2026 list of China's top 500 enterprises.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E9%9B%86%E5%9B%A2%E5%85%A5%E9%80%892026%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A500%E5%BC%BA%23&t=31&band_rank=2&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "饮水工程完工却没水喝",
+     "title_en": "Water projects built but dry",
+     "summary_zh": "央视曝光河南洛宁、湖南新化等地农村供水工程闲置荒废，两地已成立调查组。",
+     "summary_en": "CCTV exposed idle rural water projects in Henan and Hunan; both localities have set up investigation teams.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2110667449498428765",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "孙志洋任武汉市委书记",
+     "title_en": "Sun Zhiyang named Wuhan party chief",
+     "summary_zh": "孙志洋出任武汉市委书记。",
+     "summary_en": "Sun Zhiyang has been appointed party secretary of Wuhan.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2771998",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "苏州AI专项法规12月施行",
+     "title_en": "Suzhou AI rules take effect",
+     "summary_zh": "全国首部地级市人工智能专项地方性法规将于12月1日起在苏州施行。",
+     "summary_en": "China's first city-level AI regulation takes effect in Suzhou on December 1.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740205.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.suzhou.gov.cn/szsrmzf/xwfbsl/202611/61fb24005bf64fe2b76b1b85314a16ae.shtml",
+       "label_zh": "苏州市人民政府",
+       "label_en": "苏州市人民政府",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "26岁女子赴美失联在法国",
+     "title_en": "Woman missing en route to US",
+     "summary_zh": "一名26岁女子称前往美国，却在法国失联。",
+     "summary_en": "A 26-year-old woman reported missing while traveling to the US was last traced to France.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%2326%E5%B2%81%E5%A5%B3%E5%AD%90%E7%A7%B0%E5%8E%BB%E7%BE%8E%E5%9B%BD%E5%8D%B4%E5%A4%B1%E8%81%94%E5%9C%A8%E6%B3%95%E5%9B%BD%23&t=31&band_rank=22&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "ICE逮捕画面曝光",
+     "title_en": "ICE arrest caught on camera",
+     "summary_zh": "视频显示一名蒙面执法人员疑似将一名男子拖走。",
+     "summary_en": "Video shows a masked agent allegedly dragging a man away during an ICE arrest.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Vb1rqehdJKQ",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "最高法院审理Title IX等案",
+     "title_en": "Supreme Court hears Title IX cases",
+     "summary_zh": "最高法院就学校雇员Title IX适用及庇护寻求者身份案件举行听证。",
+     "summary_en": "The Supreme Court heard cases on Title IX for school employees and asylum seekers' status.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=SSmhWAsvs7s",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "恶劣天气影响感恩节返程航班",
+     "title_en": "Storms disrupt Thanksgiving travel",
+     "summary_zh": "感恩节假期返程遇恶劣天气，美国多地航班受影响。",
+     "summary_en": "Severe weather disrupted Thanksgiving return travel, affecting flights in many parts of the US.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261130/dac52f41d95f4a7db5d647edccbdbdea/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "以色列批准加沙和平部队部署",
+     "title_en": "Israel approves Gaza peace force",
+     "summary_zh": "在美国施压下，以色列批准加沙和平部队部署。",
+     "summary_en": "Under US pressure, Israel approved the deployment of a Gaza peace force.",
+     "links": [
+      {
+       "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+       "label_zh": "Axios",
+       "label_en": "Axios",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普推动影视制作回流",
+     "title_en": "Trump pushes film production back to US",
+     "summary_zh": "特朗普称要立法推动影视制作回流美国。",
+     "summary_en": "Trump said he wants legislation to bring film and TV production back to the US.",
+     "links": [
+      {
+       "url": "https://news.bjd.com.cn/2026/11/30/12049463.shtml",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "金正恩将访华",
+    "en": "Kim Jong Un to visit China",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2771692",
+    "platforms_zh": "抖音热榜、B站热搜",
+    "platforms_en": "Douyin, Bilibili"
+   },
+   {
+    "zh": "巴基斯坦航天员出舱",
+    "en": "Pakistani astronaut returns",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2771608",
+    "platforms_zh": "抖音热榜、知乎热榜",
+    "platforms_en": "Douyin, Zhihu"
+   },
+   {
+    "zh": "神舟二十三号返回",
+    "en": "Shenzhou-23 returns",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2771672",
+    "platforms_zh": "抖音热榜、B站热搜",
+    "platforms_en": "Douyin, Bilibili"
+   },
+   {
+    "zh": "小米入选中国企业500强",
+    "en": "Xiaomi joins China 500",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E9%9B%86%E5%9B%A2%E5%85%A5%E9%80%892026%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A500%E5%BC%BA%23&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "国家队加仓A股",
+    "en": "State funds add A-share holdings",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E9%98%9F%E5%8A%A0%E4%BB%93A%E8%82%A1%E9%83%BD%E4%B9%B0%E4%BA%86%E4%BB%80%E4%B9%88%23&t=31&band_rank=5&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "网络星期一",
+    "en": "Cyber Monday",
+    "note_zh": "感恩节后的网购促销日",
+    "note_en": "Online shopping day after Thanksgiving",
+    "url": "https://x.com/search?q=Cyber%20Monday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "西班牙",
+    "en": "Spain",
+    "note_zh": "西班牙大选右翼获胜",
+    "note_en": "Spain's right wins election",
+    "url": "https://x.com/search?q=Spain",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "桑切斯与工人社会党",
+    "en": "Pedro Sanchez / PSOE",
+    "note_zh": "桑切斯败选后辞去党魁",
+    "note_en": "Sanchez quits as Socialist leader",
+    "url": "https://x.com/search?q=Pedro%20S%C3%83%C2%A1nchez",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "字节跳动Seed音频",
+    "en": "ByteDance Seed audio",
+    "note_zh": "字节AI音频相关话题",
+    "note_en": "ByteDance AI audio topic",
+    "url": "https://x.com/search?q=%23bytedanceSeedaudio",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "SpaceX与特斯拉",
+    "en": "SpaceX and Tesla",
+    "note_zh": "马斯克旗下公司",
+    "note_en": "Musk's companies",
+    "url": "https://x.com/search?q=SpaceX%20and%20Tesla",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "elementalsouls/Claude-BugHunter",
+    "repo": "",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "lang": "Python",
+    "desc_zh": "用于漏洞挖掘的Claude技能包，含85项技能",
+    "desc_en": "Claude skill bundle for bug hunting with 85 skills",
+    "metric_zh": "今天 +1,514 星",
+    "metric_en": "+1,514 stars today"
+   },
+   {
+    "name": "obra/superpowers",
+    "repo": "",
+    "url": "https://github.com/obra/superpowers",
+    "lang": "Shell",
+    "desc_zh": "智能体技能框架与软件开发方法论",
+    "desc_en": "Agentic skills framework and software development methodology",
+    "metric_zh": "今天 +910 星",
+    "metric_en": "+910 stars today"
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "lang": "Python",
+    "desc_zh": "让所有软件支持智能体调用的CLI工具",
+    "desc_en": "Makes all software agent-native via CLI",
+    "metric_zh": "今天 +724 星",
+    "metric_en": "+724 stars today"
+   },
+   {
+    "name": "jingyaogong/minimind",
+    "repo": "",
+    "url": "https://github.com/jingyaogong/minimind",
+    "lang": "Python",
+    "desc_zh": "两小时从零训练64M小模型",
+    "desc_en": "Train a 64M LLM from scratch in two hours",
+    "metric_zh": "今天 +683 星",
+    "metric_en": "+683 stars today"
+   },
+   {
+    "name": "cursor/plugins",
+    "repo": "",
+    "url": "https://github.com/cursor/plugins",
+    "lang": "TypeScript",
+    "desc_zh": "Cursor插件规范与官方插件集",
+    "desc_en": "Cursor plugin spec and official plugins",
+    "metric_zh": "今天 +249 星",
+    "metric_en": "+249 stars today"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "repo": "",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "lang": "TypeScript",
+    "desc_zh": "为智能体提供搜索与抓取的知识基础设施",
+    "desc_en": "Search and scrape knowledge infrastructure for agents",
+    "metric_zh": "今天 +796 星",
+    "metric_en": "+796 stars today"
+   },
+   {
+    "name": "nginx/nginx",
+    "repo": "",
+    "url": "https://github.com/nginx/nginx",
+    "lang": "C",
+    "desc_zh": "NGINX官方开源代码仓库",
+    "desc_en": "Official NGINX open source repository",
+    "metric_zh": "今天 +145 星",
+    "metric_en": "+145 stars today"
+   },
+   {
+    "name": "openvinotoolkit/openvino",
+    "repo": "",
+    "url": "https://github.com/openvinotoolkit/openvino",
+    "lang": "C++",
+    "desc_zh": "优化和部署AI推理的开源工具包",
+    "desc_en": "Open source toolkit for optimizing AI inference",
+    "metric_zh": "今天 +144 星",
+    "metric_en": "+144 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "trustno1-coder/VIctory-NVIDIA",
+    "repo": "",
+    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+    "lang": "Rust",
+    "desc_zh": "面向NVIDIA显卡调优的Xbox兼容层",
+    "desc_en": "Xbox Series compatibility layer tuned for NVIDIA GPUs",
+    "metric_zh": "10,311 星",
+    "metric_en": "10,311 stars"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "用AI智能体开发并发布游戏的工具",
+    "desc_en": "Super game agent for building and shipping games with AI",
+    "metric_zh": "3,995 星",
+    "metric_en": "3,995 stars"
+   },
+   {
+    "name": "alesha-pro/llm.asm",
+    "repo": "",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "lang": "Python",
+    "desc_zh": "纯汇编实现的LLM推理与迷你GPT训练",
+    "desc_en": "LLM inference and mini-GPT trainer in pure assembly",
+    "metric_zh": "3,985 星",
+    "metric_en": "3,985 stars"
+   },
+   {
+    "name": "Reukix/Reloc",
+    "repo": "",
+    "url": "https://github.com/Reukix/Reloc",
+    "lang": "Swift",
+    "desc_zh": "iOS配件级定位模拟器",
+    "desc_en": "iOS accessory-level location simulator",
+    "metric_zh": "3,868 星",
+    "metric_en": "3,868 stars"
+   },
+   {
+    "name": "fxceless/victory-fork",
+    "repo": "",
+    "url": "https://github.com/fxceless/victory-fork",
+    "lang": "Rust",
+    "desc_zh": "在PC上运行Xbox游戏的实验性分支",
+    "desc_en": "Experimental fork to run an Xbox title on PC",
+    "metric_zh": "3,397 星",
+    "metric_en": "3,397 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ui-design",
+    "repo": "uxpilot-ai/frontend-design-skill",
+    "url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+    "lang": "",
+    "desc_zh": "先设计界面再写代码的UI设计技能",
+    "desc_en": "Design UI screens before building them in code",
+    "metric_zh": "本周 41,100 次安装",
+    "metric_en": "41,100 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步将应用重写为Rust并校验",
+    "desc_en": "Rewrite your app in Rust piece by piece, verified",
+    "metric_zh": "11,874 星",
+    "metric_en": "11,874 stars"
+   },
+   {
+    "name": "caru-ini/stack-diagram",
+    "repo": "",
+    "url": "https://github.com/caru-ini/stack-diagram",
+    "lang": "TypeScript",
+    "desc_zh": "一句话生成带官方图标的架构图",
+    "desc_en": "Turn a stack description into an architecture diagram",
+    "metric_zh": "3,004 星",
+    "metric_en": "3,004 stars"
+   },
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI调用40多种模型生成AI视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI",
+    "metric_zh": "本周 30,300 次安装",
+    "metric_en": "30,300 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的5%代码移植为Rust",
+    "desc_en": "Port only the slow 5% of your app to Rust",
+    "metric_zh": "5,049 星",
+    "metric_en": "5,049 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 289,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 43,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
