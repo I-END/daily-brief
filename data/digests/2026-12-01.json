@@ -1,0 +1,935 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T18:59:58-05:00",
+ "must_know": [
+  {
+   "zh": "伯克希尔·哈撒韦前董事长沃伦·巴菲特去世，享年96岁。",
+   "en": "Warren Buffett, former chairman of Berkshire Hathaway, has died at 96.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://www.youtube.com/watch?v=9vfOfu76C_U"
+  },
+  {
+   "zh": "金正恩抵达北京，开始首次对华国事访问并与习近平会谈。",
+   "en": "Kim Jong Un arrived in Beijing for his first state visit to China and held talks with Xi Jinping.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.mfa.gov.cn/zyxw/202612/t20261201_12070971.shtml"
+  },
+  {
+   "zh": "DeepSeek开源华为昇腾平台生产级推理代码，称国产算力可支撑最高标准AI推理。",
+   "en": "DeepSeek open-sourced production-grade inference code for Huawei's Ascend platform, saying domestic compute can support top-standard AI inference.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2111195290569131837"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "DeepSeek开源昇腾推理代码",
+     "title_en": "DeepSeek open-sources Ascend inference code",
+     "summary_zh": "DeepSeek开源DeepInfer在华为昇腾平台的生产级推理代码，称国产算力可按最高标准提供AI推理服务。",
+     "summary_en": "DeepSeek released production-grade inference code for Huawei's Ascend platform, saying domestic compute can now deliver top-standard AI inference.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2111195290569131837",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E6%BA%90%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81%23&t=31&band_rank=26&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%BC%80%E6%BA%90%E7%94%9F%E4%BA%A7%E7%BA%A7%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Anthropic推迟新模型训练",
+     "title_en": "Anthropic delays next AI model",
+     "summary_zh": "Anthropic宣布下一代模型预训练推迟至少六周至明年1月，并调派约百人投入安全研究。",
+     "summary_en": "Anthropic is delaying pretraining of its next model by at least six weeks to January and moving about 100 staff to safety work.",
+     "links": [
+      {
+       "url": "https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.html",
+       "label_zh": "Tech Xplore",
+       "label_en": "Tech Xplore",
+       "side": "us"
+      },
+      {
+       "url": "https://www.business-standard.com/amp/technology/artificial-intelligence/anthropic-pushes-next-ai-model-to-january-moves-100-staff-to-safety-work-126120100161_1.html",
+       "label_zh": "Business Standard",
+       "label_en": "Business Standard",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2111025423232586210",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "黄仁勋赴国会否认泄密",
+     "title_en": "Huang denies sharing secrets with China",
+     "summary_zh": "黄仁勋接受美众议院闭门质询，否认向疑似中国间谍分享机密，称英伟达遵守所有美国法规。",
+     "summary_en": "Nvidia's Jensen Huang, questioned behind closed doors by a House panel, denied sharing secrets with a suspected Chinese spy and said Nvidia follows all US rules.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261201-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9C%A8%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E5%90%A6%E8%AE%A4%E6%B3%84%E5%AF%86-%E7%A7%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%AA%E8%BF%9D%E8%A7%84%E5%94%AE%E8%8A%AF%E7%89%87",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://international.caixin.com/2026-12-02/102510705.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "亚马逊推出Ergo AI推理芯片",
+     "title_en": "Amazon unveils Ergo AI inference chip",
+     "summary_zh": "AWS发布新款AI推理芯片Ergo，自研芯片业务高速增长，下一代Trainium4算力将提升至10倍。",
+     "summary_en": "AWS launched its Ergo AI inference chip, citing fast growth in its custom silicon business and a planned 10x jump in Trainium4 compute.",
+     "links": [
+      {
+       "url": "https://wap.stockstar.com/detail/IG2026120200005947",
+       "label_zh": "证券之星",
+       "label_en": "证券之星",
+       "side": "cn"
+      },
+      {
+       "url": "https://tickernews.co/amazon-launches-open-weight-ai-model-amid-uncertainty-over-chinese-rivals/",
+       "label_zh": "Ticker News",
+       "label_en": "Ticker News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.mk.co.kr/en/stock/12223054",
+       "label_zh": "매일경제",
+       "label_en": "매일경제",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "全球存储芯片市场料近万亿美元",
+     "title_en": "Memory chip market seen near $1 trillion",
+     "summary_zh": "今年全球存储芯片市场料同比暴增330%逼近1万亿美元，美存储芯片股集体大涨。",
+     "summary_en": "The global memory chip market is expected to surge 330% this year to nearly $1 trillion, lifting US memory chip stocks.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2547609",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://economy.ac/news/2026/12/202612300736",
+       "label_zh": "https://economy.ac/",
+       "label_en": "https://economy.ac/",
+       "side": "us"
+      },
+      {
+       "url": "https://www.21jingji.com/article/20261202/herald/cd3806ceea6691adc61f8e46e8ec5773.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "巴菲特去世 享年96岁",
+     "title_en": "Warren Buffett dies at 96",
+     "summary_zh": "伯克希尔·哈撒韦前董事长兼CEO沃伦·巴菲特当地时间12月1日去世，享年96岁，各界悼念。",
+     "summary_en": "Warren Buffett, former chairman and CEO of Berkshire Hathaway, died on December 1 at age 96, drawing tributes worldwide.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=9vfOfu76C_U",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=K8T1k0iWCxU",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2111356537406842306",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Marvell财报后股价下跌",
+     "title_en": "Marvell stock falls after earnings",
+     "summary_zh": "Marvell第三财季业绩略超预期、营收增长52%，但受Lumentum交易影响股价下跌。",
+     "summary_en": "Marvell's Q3 results narrowly beat estimates with 52% revenue growth, but its stock fell amid a pending Lumentum deal.",
+     "links": [
+      {
+       "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948",
+       "label_zh": "MarketWatch",
+       "label_en": "MarketWatch",
+       "side": "us"
+      },
+      {
+       "url": "https://cryptorank.io/news/feed/b524c-marvell-stock-falls-after-q3-earnings-despite-52-revenue-growth",
+       "label_zh": "CryptoRank",
+       "label_en": "CryptoRank",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美联储拟年底敲定银行资本新规",
+     "title_en": "Fed to finalize Basel bank capital rules",
+     "summary_zh": "美联储计划年底前敲定“巴塞尔”银行资本规则，市场同时关注就业数据与收益率走势。",
+     "summary_en": "The Fed is set to finalize the 'Basel' bank capital rules by year-end, as markets watch jobs data and rising yields.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/bowman-fed-set-finalize-basel-bank-capital-rules-by-end-year-2026-12-01/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bloomberg.com/opinion/articles/2026-12-01/federal-reserve-should-raise-interest-rates-despite-drop-in-stocks",
+       "label_zh": "Bloomberg.com",
+       "label_en": "Bloomberg.com",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中长期资金入市再添新工具",
+     "title_en": "New tools for long-term funds entering market",
+     "summary_zh": "中长期资金入市再添新工具，央行新规将影响个人钱袋子；A股多只连板股集体提示风险。",
+     "summary_en": "China rolled out new tools for long-term funds entering the market and central bank rules affecting households, while several surging A-shares flagged risks.",
+     "links": [
+      {
+       "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261202_3316657.shtml",
+       "label_zh": "中国经济网",
+       "label_en": "中国经济网",
+       "side": "cn"
+      },
+      {
+       "url": "https://china.chinadaily.com.cn/a/202612/02/WS6b0f575ee4b0e14252fcec19.html",
+       "label_zh": "China Daily",
+       "label_en": "China Daily",
+       "side": "cn"
+      },
+      {
+       "url": "http://www.21jingji.com/article/20261201/herald/7fb1022612b9cf4332cd673611c0cdd0.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "日央行倾向12月加息",
+     "title_en": "BOJ seen leaning toward December hike",
+     "summary_zh": "市场倾向于日本央行12月加息，行长力保决策自由度；普京称俄经济保持平衡，前9个月GDP增0.8%。",
+     "summary_en": "Markets lean toward a December BOJ rate hike as the governor guards policy independence; Putin said Russia's economy grew 0.8% in the first nine months.",
+     "links": [
+      {
+       "url": "https://china.kyodonews.net/articles/-/19032",
+       "label_zh": "共同网",
+       "label_en": "共同网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.jfdaily.com/news/detail?id=1223647",
+       "label_zh": "上观新闻",
+       "label_en": "上观新闻",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "金正恩首次国事访问中国",
+     "title_en": "Kim Jong Un makes first state visit to China",
+     "summary_zh": "金正恩乘专列抵京，开始首次对华国事访问，习近平为其举行欢迎仪式并会谈。",
+     "summary_en": "Kim Jong Un arrived in Beijing by armored train for his first state visit to China; Xi Jinping held a welcome ceremony and talks with him.",
+     "links": [
+      {
+       "url": "https://www.mfa.gov.cn/zyxw/202612/t20261201_12070971.shtml",
+       "label_zh": "中华人民共和国外交部",
+       "label_en": "中华人民共和国外交部",
+       "side": "cn"
+      },
+      {
+       "url": "https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/",
+       "label_zh": "Foreign Policy",
+       "label_en": "Foreign Policy",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nbcnews.com/now/video/what-the-kim-jong-un-state-visit-to-china-could-mean-for-the-u-s-274453573745",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中方反对美方营商环境警示",
+     "title_en": "China rejects US business warning",
+     "summary_zh": "美国发布中国营商环境警示，中国外交部表示坚决反对，批美方抹黑中国营商环境。",
+     "summary_en": "China's foreign ministry said it firmly opposes a new US warning about business risks in China, calling it a smear.",
+     "links": [
+      {
+       "url": "https://www.21jingji.com/article/20261201/herald/97c0dbe8d96bfa200baa25e771f3db94.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.seattletimes.com/business/china-pushes-back-after-us-warns-of-growing-risks-for-american-firms/",
+       "label_zh": "The Seattle Times",
+       "label_en": "The Seattle Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.livenowfox.com/news/us-issues-warning-american-businesses-china",
+       "label_zh": "LiveNOW from FOX",
+       "label_en": "LiveNOW from FOX",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "五角大楼称中国测试太空武器",
+     "title_en": "Pentagon says China tested space weapon",
+     "summary_zh": "五角大楼称中国近期测试了一种太空武器，特朗普就此宣扬美国的太空试验。",
+     "summary_en": "The Pentagon said China recently tested a space weapon; Trump touted US space tests in response.",
+     "links": [
+      {
+       "url": "https://apnews.com/article/china-space-weapon-test-pentagon-trump-80d82579181b38883e91b1d1ccf3b3fa",
+       "label_zh": "AP News",
+       "label_en": "AP News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄军白天袭击基辅致多人死亡",
+     "title_en": "Russian strikes on Kyiv kill several",
+     "summary_zh": "俄罗斯对基辅发动白天导弹和无人机袭击，至少5人死亡、数十人受伤。",
+     "summary_en": "A daytime Russian missile and drone attack on Kyiv killed at least five people and injured dozens.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=y3QobEjXYAU",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=R_5Q2txTQU8",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "以色列定居者焚烧西岸教堂",
+     "title_en": "Israeli settlers burn West Bank churches",
+     "summary_zh": "以色列定居者在约旦河西岸焚烧两座巴勒斯坦教堂，当地巴勒斯坦裔美国人描述暴力威胁。",
+     "summary_en": "Israeli settlers set fire to two Palestinian churches in the occupied West Bank, as Palestinian Americans described violence and threats.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=cXGAOd7b7Tk",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/hYZWaTdFIcA",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=efU14GNhqhQ",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "“中餐”申遗成功",
+     "title_en": "'Chinese food' wins UNESCO listing",
+     "summary_zh": "12月1日，中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在厦门通过联合国教科文组织非遗评审。",
+     "summary_en": "China's nomination of Chinese food knowledge and practices was approved for UNESCO's intangible heritage list at a meeting in Xiamen on December 1.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34605741",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2111132318865647210",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2774271",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "对日及49国免签延长",
+     "title_en": "China extends visa-free entry",
+     "summary_zh": "中国外交部宣布对日本免签政策延长两年，并将对49国单方面免签延长至2028年底。",
+     "summary_en": "China extended visa-free entry for Japan by two years and extended unilateral visa-free policy for 49 countries through end-2028.",
+     "links": [
+      {
+       "url": "https://china.kyodonews.net/articles/-/19063",
+       "label_zh": "共同网",
+       "label_en": "共同网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740766.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "哈尔滨一初中新生仅3人",
+     "title_en": "Harbin middle school enrolls only 3",
+     "summary_zh": "哈尔滨一所初中2026级新生仅3人，引发对生源减少的关注。",
+     "summary_en": "A Harbin middle school enrolled only three new students for 2026, drawing attention to shrinking student numbers.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%80%E5%88%9D%E4%B8%AD2026%E7%BA%A7%E6%96%B0%E7%94%9F%E4%BB%853%E4%BA%BA%23&t=31&band_rank=2&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "杭州一电车起火193秒7次爆炸",
+     "title_en": "Hangzhou EV fire with 7 blasts",
+     "summary_zh": "杭州一辆电动汽车起火，193秒内发生7次爆炸，引发安全关注。",
+     "summary_en": "An electric car caught fire in Hangzhou and exploded seven times within 193 seconds, raising safety concerns.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%AD%E5%B7%9E%E4%B8%80%E7%94%B5%E8%BD%A6%E8%B5%B7%E7%81%AB193%E7%A7%92%E5%8F%91%E7%94%9F7%E6%AC%A1%E7%88%86%E7%82%B8%23&t=31&band_rank=15&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "外交部批驳长崎改称南京事件",
+     "title_en": "China rebukes Nagasaki over Nanjing rename",
+     "summary_zh": "外交部批驳日本长崎将南京大屠杀改称“南京事件”。",
+     "summary_en": "China's foreign ministry criticized Nagasaki's move to rename the Nanjing Massacre the 'Nanjing Incident'.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261201/f111ad6f38424454a605e32fc02e55e3/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "舒默连任参院民主党领袖",
+     "title_en": "Schumer wins Senate leadership fight",
+     "summary_zh": "舒默击败范霍伦的挑战，连任美国国会参议院民主党领袖。",
+     "summary_en": "Chuck Schumer defeated a leadership challenge from Chris Van Hollen to remain Senate Democratic leader.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741053.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=60qFGzZwPZ8",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      },
+      {
+       "url": "https://x.com/search?q=Schumer",
+       "label_zh": "X 趋势",
+       "label_en": "X Trends",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "强风暴袭击南加州引发洪灾",
+     "title_en": "Storm brings flooding to Southern California",
+     "summary_zh": "强降雨袭击洛杉矶及太平洋帕利塞德，河流暴涨、街道被淹，并发生泥石流。",
+     "summary_en": "Heavy rain hit Los Angeles and Pacific Palisades, swelling rivers, flooding streets and triggering a mudslide.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/LxtVSGMC198",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/XA4JsvjztZo",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/On8erCJkjeE",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "得州两座清真寺疑遭纵火",
+     "title_en": "Two Texas mosques hit by suspected arson",
+     "summary_zh": "得克萨斯州两座清真寺发生火灾，当局正以疑似纵火调查。",
+     "summary_en": "Fires at two Texas mosques are being investigated as suspected arson.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/tGoXAHXT428",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称无意与伊朗达成协议",
+     "title_en": "Trump says no deal with Iran",
+     "summary_zh": "特朗普称美国已无意与伊朗达成协议以结束冲突，伊朗则放话若再开战将瞄准美方经济目标。",
+     "summary_en": "Trump said the US has no intention of reaching a deal with Iran to end the conflict; Iran warned it would target US economic interests if war resumes.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741057.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.ifeng.com/c/8yWAz1gqwQ0",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cztv.com/newsDetail/920590",
+       "label_zh": "新蓝网",
+       "label_en": "新蓝网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国总人口或首次下降",
+     "title_en": "US population may fall for first time",
+     "summary_zh": "有报道称美国总人口今年或迎史上首次下降。",
+     "summary_en": "Reports say the total US population may decline this year for the first time in history.",
+     "links": [
+      {
+       "url": "https://news.ifeng.com/c/8yVyLCLE6fa",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "巴菲特去世",
+    "en": "Warren Buffett dies",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2775338",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜、B站热搜",
+    "platforms_en": "Douyin, Weibo, Zhihu, Bilibili"
+   },
+   {
+    "zh": "金正恩访华",
+    "en": "Kim Jong Un visits China",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BA%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%BE%E8%A1%8C%E6%AC%A2%E8%BF%8E%E4%BB%AA%E5%BC%8F",
+    "platforms_zh": "B站热搜、知乎热榜",
+    "platforms_en": "Bilibili, Zhihu"
+   },
+   {
+    "zh": "中餐申遗成功",
+    "en": "Chinese food UNESCO listing",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2774271",
+    "platforms_zh": "抖音热榜、知乎热榜、B站热搜",
+    "platforms_en": "Douyin, Zhihu, Bilibili"
+   },
+   {
+    "zh": "DeepSeek开源昇腾推理代码",
+    "en": "DeepSeek open-sources Ascend code",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E6%BA%90%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81%23&t=31&band_rank=26&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜、B站热搜",
+    "platforms_en": "Weibo, Zhihu, Bilibili"
+   },
+   {
+    "zh": "哈尔滨一初中新生仅3人",
+    "en": "Harbin school enrolls only 3",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%80%E5%88%9D%E4%B8%AD2026%E7%BA%A7%E6%96%B0%E7%94%9F%E4%BB%853%E4%BA%BA%23&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "沃伦·巴菲特",
+    "en": "Warren Buffett",
+    "note_zh": "投资家巴菲特去世",
+    "note_en": "Investor Warren Buffett has died",
+    "url": "https://x.com/search?q=Warren%20Buffett",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "伯克希尔·哈撒韦",
+    "en": "Berkshire Hathaway",
+    "note_zh": "巴菲特旗下公司",
+    "note_en": "Buffett's company",
+    "url": "https://x.com/search?q=Berkshire%20Hathaway",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "奥马哈先知",
+    "en": "Oracle of Omaha",
+    "note_zh": "巴菲特的绰号",
+    "note_en": "Buffett's nickname",
+    "url": "https://x.com/search?q=Oracle%20of%20Omaha",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "舒默",
+    "en": "Schumer",
+    "note_zh": "连任参院民主党领袖",
+    "note_en": "Won Senate Democratic leadership race",
+    "url": "https://x.com/search?q=Schumer",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "捐赠星期二",
+    "en": "#GivingTuesday",
+    "note_zh": "年度慈善捐赠日",
+    "note_en": "Annual charity giving day",
+    "url": "https://x.com/search?q=%23GivingTuesday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "elementalsouls/Claude-BugHunter",
+    "repo": "",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "lang": "Python",
+    "desc_zh": "用于漏洞挖掘和红队工作的Claude技能包",
+    "desc_en": "Claude skill bundle for bug hunting and red-team work",
+    "metric_zh": "今天 +1,590 星",
+    "metric_en": "+1,590 stars today"
+   },
+   {
+    "name": "obra/superpowers",
+    "repo": "",
+    "url": "https://github.com/obra/superpowers",
+    "lang": "Shell",
+    "desc_zh": "智能体技能框架与软件开发方法论",
+    "desc_en": "Agentic skills framework and software development methodology",
+    "metric_zh": "今天 +1,020 星",
+    "metric_en": "+1,020 stars today"
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "lang": "Python",
+    "desc_zh": "让所有软件支持智能体调用的命令行工具",
+    "desc_en": "Makes all software agent-native via command line",
+    "metric_zh": "今天 +617 星",
+    "metric_en": "+617 stars today"
+   },
+   {
+    "name": "jingyaogong/minimind",
+    "repo": "",
+    "url": "https://github.com/jingyaogong/minimind",
+    "lang": "Python",
+    "desc_zh": "两小时从零训练64M小语言模型",
+    "desc_en": "Train your own 64M LLM from scratch in 2 hours",
+    "metric_zh": "今天 +696 星",
+    "metric_en": "+696 stars today"
+   },
+   {
+    "name": "cursor/plugins",
+    "repo": "",
+    "url": "https://github.com/cursor/plugins",
+    "lang": "TypeScript",
+    "desc_zh": "Cursor插件规范与官方插件集合",
+    "desc_en": "Cursor plugin specification and official plugins",
+    "metric_zh": "今天 +231 星",
+    "metric_en": "+231 stars today"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "repo": "",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "lang": "TypeScript",
+    "desc_zh": "为智能体提供网页与知识库数据接入",
+    "desc_en": "Connects agents to the web and a knowledge library",
+    "metric_zh": "今天 +814 星",
+    "metric_en": "+814 stars today"
+   },
+   {
+    "name": "nginx/nginx",
+    "repo": "",
+    "url": "https://github.com/nginx/nginx",
+    "lang": "C",
+    "desc_zh": "NGINX开源官方代码仓库",
+    "desc_en": "Official NGINX open source repository",
+    "metric_zh": "今天 +145 星",
+    "metric_en": "+145 stars today"
+   },
+   {
+    "name": "openvinotoolkit/openvino",
+    "repo": "",
+    "url": "https://github.com/openvinotoolkit/openvino",
+    "lang": "C++",
+    "desc_zh": "优化和部署AI推理的开源工具包",
+    "desc_en": "Open source toolkit for optimizing and deploying AI inference",
+    "metric_zh": "今天 +165 星",
+    "metric_en": "+165 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "alesha-pro/llm.asm",
+    "repo": "",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "lang": "Assembly",
+    "desc_zh": "纯汇编实现的小模型推理与训练工具",
+    "desc_en": "Pure x86-64 assembly LLM inference, OS, and trainer",
+    "metric_zh": "4,584 星",
+    "metric_en": "4,584 stars"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "用AI智能体开发并发布游戏",
+    "desc_en": "AI agent for building and publishing games",
+    "metric_zh": "4,532 星",
+    "metric_en": "4,532 stars"
+   },
+   {
+    "name": "Reukix/Reloc",
+    "repo": "",
+    "url": "https://github.com/Reukix/Reloc",
+    "lang": "Swift",
+    "desc_zh": "iOS配件级定位模拟器",
+    "desc_en": "iOS accessory-level location simulator",
+    "metric_zh": "4,473 星",
+    "metric_en": "4,473 stars"
+   },
+   {
+    "name": "QuixiAI/nvdriver",
+    "repo": "",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "lang": "Rust",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "4,059 星",
+    "metric_en": "4,059 stars"
+   },
+   {
+    "name": "gary23w/f-ck_data_brokers",
+    "repo": "",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "lang": "Python",
+    "desc_zh": "自动向数据经纪商发送删除请求的脚本",
+    "desc_en": "Script that sends opt-out and deletion requests to data brokers",
+    "metric_zh": "3,654 星",
+    "metric_en": "3,654 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ui-design",
+    "repo": "uxpilot-ai/frontend-design-skill",
+    "url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+    "lang": "",
+    "desc_zh": "先设计界面再在代码中实现",
+    "desc_en": "Design UI screens first, then build them in code",
+    "metric_zh": "本周 56,900 次安装",
+    "metric_en": "56,900 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步将应用重写为Rust并校验",
+    "desc_en": "Rewrite your app in Rust piece by piece, verified",
+    "metric_zh": "12,652 星",
+    "metric_en": "12,652 stars"
+   },
+   {
+    "name": "erkamyaman/unslop-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "lang": "JavaScript",
+    "desc_zh": "发现并修复AI风格的界面设计",
+    "desc_en": "Finds and fixes AI-looking UI and UX",
+    "metric_zh": "1,853 星",
+    "metric_en": "1,853 stars"
+   },
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过命令行调用多种模型生成AI视频",
+    "desc_en": "Generate AI videos with many models via CLI",
+    "metric_zh": "本周 30,000 次安装",
+    "metric_en": "30,000 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把性能热点函数移植为Rust",
+    "desc_en": "Port only the slow hot functions to Rust",
+    "metric_zh": "5,317 星",
+    "metric_en": "5,317 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 294,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 49,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
