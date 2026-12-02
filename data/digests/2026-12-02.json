@@ -1,0 +1,923 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T16:43:47-05:00",
+ "must_know": [
+  {
+   "zh": "英伟达CEO黄仁勋结束美国国会近12小时闭门质询，否认向中国泄露敏感信息。",
+   "en": "Nvidia CEO Jensen Huang finished nearly 12 hours of closed-door congressional questioning, denying he leaked sensitive information to China.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://amp.dw.com/zh/%E7%BE%8E%E8%AE%AE%E5%91%98%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AE%A4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%83%A8%E5%88%86%E8%8A%AF%E7%89%87%E6%B5%81%E5%90%91%E4%B8%AD%E5%9B%BD/a-80120991"
+  },
+  {
+   "zh": "伯克希尔·哈撒韦董事长兼CEO沃伦·巴菲特逝世，享年96岁。",
+   "en": "Berkshire Hathaway chairman and CEO Warren Buffett has died at 96.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://wap.eastmoney.com/a/202612033945824679.html"
+  },
+  {
+   "zh": "朝鲜最高领导人金正恩访华，与习近平茶叙，此访首次冠以“国事访问”之名。",
+   "en": "North Korean leader Kim Jong Un visited China for tea with Xi Jinping, his first trip billed as a state visit.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://milano.china-consulate.gov.cn/zgyw/202612/t20261201_12070971.htm"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "黄仁勋结束国会闭门质询",
+     "title_en": "Jensen Huang questioned by Congress",
+     "summary_zh": "英伟达CEO黄仁勋接受美国众议院近12小时闭门质询，否认向中国泄露敏感信息；有议员称其承认部分芯片流向中国。",
+     "summary_en": "Nvidia CEO Jensen Huang faced nearly 12 hours of closed-door House questioning, denying he leaked sensitive information to China; lawmakers said he acknowledged some chips reached China.",
+     "links": [
+      {
+       "url": "https://amp.dw.com/zh/%E7%BE%8E%E8%AE%AE%E5%91%98%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AE%A4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%83%A8%E5%88%86%E8%8A%AF%E7%89%87%E6%B5%81%E5%90%91%E4%B8%AD%E5%9B%BD/a-80120991",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261202-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%BF%BD%E6%9F%A5%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E4%BA%A4%E6%98%93-%E6%80%BB%E6%B3%95%E5%BE%8B%E9%A1%BE%E9%97%AE%E6%B3%B0%E7%89%B9%E6%88%90%E8%B0%83%E6%9F%A5%E7%84%A6%E7%82%B9",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国科技巨头调整算力预算",
+     "title_en": "Chinese tech giants shift chip budgets",
+     "summary_zh": "路透称受美国新规影响，腾讯、阿里、字节跳动拟重塑2027年算力预算，转向国产芯片。",
+     "summary_en": "Reuters reports Tencent, Alibaba and ByteDance are reshaping 2027 compute budgets and shifting to domestic chips under new US rules.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-20261202/8230407.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "五角大楼称中国测试太空武器",
+     "title_en": "Pentagon: China tested space weapon",
+     "summary_zh": "美国国防部称中国近期在地球轨道测试了一种太空武器；特朗普称美国也在太空测试武器。",
+     "summary_en": "The Pentagon says China recently tested a space weapon in Earth's orbit; Trump said the US is also testing weapons in space.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261202-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E9%98%B2%E9%83%A8%E7%A7%B0%E4%B8%AD%E5%9B%BD%E8%BF%9B%E8%A1%8C%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8%E6%B5%8B%E8%AF%95",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump",
+       "label_zh": "The Guardian",
+       "label_en": "The Guardian",
+       "side": "us"
+      },
+      {
+       "url": "https://www.news.cn/world/20261202/87bb93982f1348da9f4f30d37c6b2e6d/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "英伟达与AI产业动态",
+     "title_en": "Nvidia and AI industry news",
+     "summary_zh": "Meta据报接近与Crux AI达成数十亿美元芯片租赁协议；英伟达长期算力合约面临价格回落。",
+     "summary_en": "Meta is reportedly near a multibillion-dollar chip leasing deal with Crux AI, while Nvidia's long-term compute contracts face falling prices.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612033945823526.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://gizmodo.com/gavin-newsom-wants-dems-to-buddy-up-with-big-tech-now-that-everyone-has-big-regrets-2000848088",
+       "label_zh": "Gizmodo",
+       "label_en": "Gizmodo",
+       "side": "us"
+      },
+      {
+       "url": "https://www.stcn.com/article/detail/4362458.html",
+       "label_zh": "证券时报网",
+       "label_en": "证券时报网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "欧盟AI蓝图与深度伪造监管",
+     "title_en": "EU AI plan and deepfake rules",
+     "summary_zh": "欧盟AI蓝图被批落后中美12至18个月；欧盟同时打击性深度伪造并向科技巨头索要信息。",
+     "summary_en": "The EU's AI blueprint was mocked as 12-18 months behind the US and China, while Brussels targets sexual deepfakes and seeks information from Big Tech.",
+     "links": [
+      {
+       "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_02_910738.shtml",
+       "label_zh": "观察者网",
+       "label_en": "观察者网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.eunews.it/en/2026/12/02/the-eu-cracks-down-on-sexual-deepfakes-and-requests-information-from-big-tech/",
+       "label_zh": "Eunews",
+       "label_en": "Eunews",
+       "side": "us"
+      },
+      {
+       "url": "https://techxplore.com/news/2026-12-technology-experts-replicating-ai-devices.html",
+       "label_zh": "Tech Xplore",
+       "label_en": "Tech Xplore",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "巴菲特逝世享年96岁",
+     "title_en": "Warren Buffett dies at 96",
+     "summary_zh": "伯克希尔·哈撒韦董事长兼CEO沃伦·巴菲特逝世，享年96岁，各界回顾其投资生涯。",
+     "summary_en": "Berkshire Hathaway chairman and CEO Warren Buffett has died at 96, prompting reflections on his investing career.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612033945824679.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=ikQ8n6XBrv8",
+       "label_zh": "YouTube · WSJ News",
+       "label_en": "YouTube · WSJ News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=abJ_y-GZY-8",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "日元跌破160关口",
+     "title_en": "Yen falls below 160",
+     "summary_zh": "日元兑美元跌破160，日本财务大臣称必要时将果断干预汇市；印尼货币汇率也创新低。",
+     "summary_en": "The yen fell past 160 per dollar, with Japan's finance minister vowing decisive action if needed; Indonesia's currency also hit a record low.",
+     "links": [
+      {
+       "url": "https://news.cnr.cn/sq/20261203/t20261203_527890588.shtml",
+       "label_zh": "央广网",
+       "label_en": "央广网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2111395736608847790",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美联储加息预期升温",
+     "title_en": "Fed rate hike expectations rise",
+     "summary_zh": "路透称美联储本月将加息并于明年初再次加息，官员沃勒称或需加息半个百分点。",
+     "summary_en": "Reuters reports the Fed will hike this month and again early next year, with official Waller saying a half-point hike may be needed.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting",
+       "label_zh": "Chase Bank",
+       "label_en": "Chase Bank",
+       "side": "us"
+      },
+      {
+       "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "科技股财报引发波动",
+     "title_en": "Tech earnings move stocks",
+     "summary_zh": "Salesforce因营收展望疲弱股价大跌13%；Snowflake销售预测强劲股价上涨；英伟达下跌拖累纳指。",
+     "summary_en": "Salesforce slid 13% on a weak revenue outlook, Snowflake popped on a strong sales forecast, and Nvidia's drop weighed on the Nasdaq.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612033945832978.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983",
+       "label_zh": "MarketWatch",
+       "label_en": "MarketWatch",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nasdaq.com/articles/marvells-stock-price-staggered-earnings-report-its-competitive-edge-may-be-growing",
+       "label_zh": "Nasdaq",
+       "label_en": "Nasdaq",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "比亚迪11月销量超50万辆",
+     "title_en": "BYD November sales top 500,000",
+     "summary_zh": "比亚迪11月各品牌合计售出500170辆汽车；A股11月新开户数回升至201万户。",
+     "summary_en": "BYD sold 500,170 vehicles across brands in November; new A-share account openings rebounded to 2.01 million.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34610165",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.stcn.com/article/detail/4363924.html",
+       "label_zh": "证券时报网",
+       "label_en": "证券时报网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cls.cn/detail/2550854",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "金正恩访华与习近平茶叙",
+     "title_en": "Kim Jong Un visits China",
+     "summary_zh": "习近平和彭丽媛同金正恩夫妇茶叙，金正恩此次访华首次冠以“国事访问”之名。",
+     "summary_en": "Xi Jinping and Peng Liyuan had tea with Kim Jong Un and his wife; this is Kim's first state visit to China.",
+     "links": [
+      {
+       "url": "https://milano.china-consulate.gov.cn/zgyw/202612/t20261201_12070971.htm",
+       "label_zh": "中国驻米兰总领事馆",
+       "label_en": "中国驻米兰总领事馆",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=JRHJbm5M2jo",
+       "label_zh": "YouTube · DW 中文",
+       "label_en": "YouTube · DW 中文",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "新关税考验中美贸易休战",
+     "title_en": "New tariffs test US-China truce",
+     "summary_zh": "美国对中国商品加征新关税，考验两国贸易休战；加拿大称认真对待特朗普的新关税威胁。",
+     "summary_en": "New US tariffs on Chinese goods test the trade truce, while Canada says it takes Trump's new tariff threat seriously.",
+     "links": [
+      {
+       "url": "https://www.21jingji.com/article/20261202/herald/91427c366b742d8411c421ba9b48327a.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.wsj.com/logistics-report/new-tariffs-test-u-s-china-trade-truce-a3680887",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
+       "label_zh": "FreightWaves",
+       "label_en": "FreightWaves",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄军袭击基辅致德国使馆受损",
+     "title_en": "Russian strike damages German embassy",
+     "summary_zh": "俄罗斯无人机和导弹袭击基辅，德国大使馆受损，泽连斯基称至少八人受伤；美方警告战火可能外溢。",
+     "summary_en": "Russian drones and missiles hit Kyiv, damaging the German embassy; Zelensky said at least eight were hurt, and the US warned the war could spread.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/amp/pub-rubio-nato-20261202/8230392.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+       "label_zh": "The Guardian",
+       "label_en": "The Guardian",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=ahlME7ZgV5M",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "爱沙尼亚无限期关闭对俄口岸",
+     "title_en": "Estonia closes Russia border",
+     "summary_zh": "爱沙尼亚无限期关闭与俄罗斯的边境口岸；西班牙政坛右转引发对华政策走向讨论。",
+     "summary_en": "Estonia has closed its border crossings with Russia indefinitely; Spain's rightward shift raises questions about its China policy.",
+     "links": [
+      {
+       "url": "https://www.dw.com/zh/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%80%89%E5%8F%98%E5%A4%A9%E5%AF%B9%E5%8D%8E%E6%94%BF%E7%AD%96%E5%B0%86%E6%9B%B4%E5%BC%BA%E7%A1%AC%E8%BF%98%E6%98%AF%E5%BB%B6%E7%BB%AD%E5%8A%A1%E5%AE%9E%E8%B7%AF%E7%BA%BF/a-80108129",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/5w4jFxErSuo",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "卢比奥称对伊朗经济施压有效",
+     "title_en": "Rubio: Iran pressure working",
+     "summary_zh": "美国国务卿卢比奥称对伊朗的经济压力正在发挥作用，目前无需采取军事行动。",
+     "summary_en": "Secretary of State Marco Rubio said economic pressure on Iran is working and military action is not needed for now.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/secretary-rubio-says-us-economic-pressure-against-iran-working-no-need-for-military-action-at-present-20261202/8230388.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://arabcenterdc.org/resource/the-risks-of-no-war-no-peace-between-washington-and-tehran/",
+       "label_zh": "Arab Center Washington DC",
+       "label_en": "Arab Center Washington DC",
+       "side": "us"
+      },
+      {
+       "url": "https://wap.eastmoney.com/a/202612033945824679.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "湖南省委原书记沈晓明被查",
+     "title_en": "Former Hunan party chief under probe",
+     "summary_zh": "湖南省委原书记沈晓明被查，相关消息登上多个平台热搜。",
+     "summary_en": "Shen Xiaoming, former Hunan provincial party secretary, is under investigation, topping hot lists across platforms.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2777048",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5%23&t=31&band_rank=2&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国首次迈入极高人类发展水平",
+     "title_en": "China reaches very high human development",
+     "summary_zh": "中国首次迈入极高人类发展水平行列。",
+     "summary_en": "China has entered the very high human development category for the first time.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2776211",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "东部战区就东海战备巡航发声",
+     "title_en": "Eastern Theater Command on East China Sea patrol",
+     "summary_zh": "解放军东部战区就东海战备巡航发表声明。",
+     "summary_en": "The PLA Eastern Theater Command issued a statement on its combat readiness patrol in the East China Sea.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2776774",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "王莉霞一审被判无期",
+     "title_en": "Wang Lixia sentenced to life",
+     "summary_zh": "王莉霞一审被判处无期徒刑。",
+     "summary_en": "Wang Lixia was sentenced to life in prison in a first-instance ruling.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2776578",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "广电总局治理微短剧",
+     "title_en": "China tightens micro-drama rules",
+     "summary_zh": "广电总局部署微短剧专项治理，降低“霸总”“重生”等内容占比；多地禁止校园周边售卖槟榔。",
+     "summary_en": "China's film and TV regulator launched a campaign to curb micro-dramas, cutting 'boss' and 'rebirth' plots;多地 also banned betel nut sales near schools.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2111419011351237014",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E5%BE%AE%E7%9F%AD%E5%89%A7%E6%B2%BB%E7%90%86%E5%88%92%E5%AE%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E7%BA%A2%E7%BA%BF",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "最高法院审理AR-15禁令案",
+     "title_en": "Supreme Court hears AR-15 ban case",
+     "summary_zh": "最高法院就AR-15式步枪禁令进行口头辩论，第二修正案成为X平台热议话题。",
+     "summary_en": "The Supreme Court heard oral arguments on AR-15 style rifle bans, with the Second Amendment trending on X.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=ytGruly5Dv0",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://x.com/search?q=Supreme%20Court",
+       "label_zh": "X 趋势",
+       "label_en": "X Trends",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "南加州风暴引发洪水和泥石流",
+     "title_en": "California storms bring flooding",
+     "summary_zh": "强风暴席卷南加州，造成大范围洪水和泥石流。",
+     "summary_en": "Severe storms swept across Southern California, causing widespread flooding and mudslides.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/2JS7Zxhy-84",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "国会通过爱泼斯坦文件法案",
+     "title_en": "Congress passes Epstein files bill",
+     "summary_zh": "众议院和参议院通过爱泼斯坦文件法案，共和党人拒绝按白宫要求阻拦。",
+     "summary_en": "The House and Senate passed the Epstein files bill, with Republicans refusing the White House's request to block it.",
+     "links": [
+      {
+       "url": "https://www.semafor.com/article/12/02/2026/republicans-refuse-to-block-epstein-files-bill-after-white-house-asks",
+       "label_zh": "Semafor",
+       "label_en": "Semafor",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=dKnwvX3Oy54",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "众议员普雷斯利送医后出院",
+     "title_en": "Rep. Pressley released from hospital",
+     "summary_zh": "民主党众议员阿亚娜·普雷斯利在众议院投票期间因头痛送医，现已出院。",
+     "summary_en": "Democratic Rep. Ayanna Pressley was hospitalized for head pain during House votes and has been released.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/GTdp9qIIQ7w",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "小肯尼迪与罗林斯公布食品政策",
+     "title_en": "RFK Jr., Rollins unveil food policy",
+     "summary_zh": "美国卫生部长小肯尼迪与农业部长罗林斯宣布新的食品政策。",
+     "summary_en": "US Health Secretary RFK Jr. and Agriculture Secretary Rollins announced new food policies.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=StjPoPmc_jQ",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=r8NfTy925eM",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "湖南省委原书记沈晓明被查",
+    "en": "Former Hunan party chief Shen Xiaoming under probe",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5%23&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜、抖音热榜、B站热搜",
+    "platforms_en": "Weibo, Douyin, Bilibili"
+   },
+   {
+    "zh": "华为为鸿蒙团队6万员工加薪",
+    "en": "Huawei raises pay for 60,000 HarmonyOS staff",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜",
+    "platforms_en": "Weibo, Zhihu"
+   },
+   {
+    "zh": "巴菲特逝世",
+    "en": "Warren Buffett dies at 96",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2775338",
+    "platforms_zh": "抖音热榜、B站热搜",
+    "platforms_en": "Douyin, Bilibili"
+   },
+   {
+    "zh": "中国首次迈入极高人类发展水平",
+    "en": "China enters very high human development tier",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2776211",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "东部战区就东海战备巡航发声",
+    "en": "Eastern Theater Command on East China Sea patrol",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2776774",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   }
+  ],
+  "us": [
+   {
+    "zh": "最高法院",
+    "en": "Supreme Court",
+    "note_zh": "审理AR-15禁令案",
+    "note_en": "Hearing AR-15 ban case",
+    "url": "https://x.com/search?q=Supreme%20Court",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "第二修正案",
+    "en": "Second Amendment",
+    "note_zh": "围绕枪支禁令的宪法辩论",
+    "note_en": "Gun rights debate over rifle bans",
+    "url": "https://x.com/search?q=AR-15",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Spotify",
+    "en": "Spotify",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Spotify",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Apple Music",
+    "en": "Apple Music",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Apple%20Music",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "万斯",
+    "en": "Vance",
+    "note_zh": "美国副总统万斯",
+    "note_en": "US Vice President JD Vance",
+    "url": "https://x.com/search?q=Vance",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "elementalsouls/Claude-BugHunter",
+    "repo": "",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "lang": "Python",
+    "desc_zh": "用于漏洞挖掘和红队工作的Claude技能包",
+    "desc_en": "Claude Code skill bundle for bug hunting and red-team work",
+    "metric_zh": "今天 +1,593 星",
+    "metric_en": "+1,593 stars today"
+   },
+   {
+    "name": "obra/superpowers",
+    "repo": "",
+    "url": "https://github.com/obra/superpowers",
+    "lang": "Shell",
+    "desc_zh": "智能体技能框架与软件开发方法论",
+    "desc_en": "Agentic skills framework and software development methodology",
+    "metric_zh": "今天 +975 星",
+    "metric_en": "+975 stars today"
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "lang": "Python",
+    "desc_zh": "让所有软件支持智能体调用的命令行工具",
+    "desc_en": "Makes software agent-native through command-line interfaces",
+    "metric_zh": "今天 +578 星",
+    "metric_en": "+578 stars today"
+   },
+   {
+    "name": "jingyaogong/minimind",
+    "repo": "",
+    "url": "https://github.com/jingyaogong/minimind",
+    "lang": "Python",
+    "desc_zh": "两小时从零训练64M小语言模型",
+    "desc_en": "Train your own 64M LLM from scratch in two hours",
+    "metric_zh": "今天 +557 星",
+    "metric_en": "+557 stars today"
+   },
+   {
+    "name": "cursor/plugins",
+    "repo": "",
+    "url": "https://github.com/cursor/plugins",
+    "lang": "TypeScript",
+    "desc_zh": "Cursor插件规范与官方插件集合",
+    "desc_en": "Cursor plugin specification and official plugins",
+    "metric_zh": "今天 +232 星",
+    "metric_en": "+232 stars today"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "repo": "",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "lang": "TypeScript",
+    "desc_zh": "为智能体提供网页抓取与知识数据",
+    "desc_en": "Web scraping and knowledge infrastructure for AI agents",
+    "metric_zh": "今天 +842 星",
+    "metric_en": "+842 stars today"
+   },
+   {
+    "name": "nginx/nginx",
+    "repo": "",
+    "url": "https://github.com/nginx/nginx",
+    "lang": "C",
+    "desc_zh": "NGINX开源官方代码仓库",
+    "desc_en": "Official NGINX open source repository",
+    "metric_zh": "今天 +130 星",
+    "metric_en": "+130 stars today"
+   },
+   {
+    "name": "openvinotoolkit/openvino",
+    "repo": "",
+    "url": "https://github.com/openvinotoolkit/openvino",
+    "lang": "C++",
+    "desc_zh": "优化和部署AI推理的开源工具包",
+    "desc_en": "Open source toolkit for optimizing and deploying AI inference",
+    "metric_zh": "今天 +157 星",
+    "metric_en": "+157 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "QuixiAI/nvdriver",
+    "repo": "",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "lang": "Rust",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "5,549 星",
+    "metric_en": "5,549 stars"
+   },
+   {
+    "name": "gary23w/f-ck_data_brokers",
+    "repo": "",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "lang": "Python",
+    "desc_zh": "向数据经纪商发送退出和删除请求",
+    "desc_en": "Sends opt-out and deletion requests to data brokers",
+    "metric_zh": "4,048 星",
+    "metric_en": "4,048 stars"
+   },
+   {
+    "name": "readmet3xt-lab/foxhound",
+    "repo": "",
+    "url": "https://github.com/readmet3xt-lab/foxhound",
+    "lang": "Rust",
+    "desc_zh": "在Windows上运行Xbox Series游戏程序",
+    "desc_en": "Runs Xbox Series GDK executables on Windows",
+    "metric_zh": "3,234 星",
+    "metric_en": "3,234 stars"
+   },
+   {
+    "name": "sol1560/Captae",
+    "repo": "",
+    "url": "https://github.com/sol1560/Captae",
+    "lang": "Rust",
+    "desc_zh": "本地媒体下载与媒体库管理工具",
+    "desc_en": "Local media downloader and library manager",
+    "metric_zh": "1,767 星",
+    "metric_en": "1,767 stars"
+   },
+   {
+    "name": "Nwflower/Reims-Go",
+    "repo": "",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "lang": "Go",
+    "desc_zh": "在Windows上运行GPU加速的macOS虚拟机",
+    "desc_en": "GPU-accelerated macOS VM launcher for Windows",
+    "metric_zh": "1,754 星",
+    "metric_en": "1,754 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ui-design",
+    "repo": "uxpilot-ai/frontend-design-skill",
+    "url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+    "lang": "",
+    "desc_zh": "先设计界面再按用户代码实现",
+    "desc_en": "Designs UI screens before building them in code",
+    "metric_zh": "本周 34,700 次安装",
+    "metric_en": "34,700 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并逐步校验",
+    "desc_en": "Rewrites apps in Rust piece by piece with checks",
+    "metric_zh": "13,072 星",
+    "metric_en": "13,072 stars"
+   },
+   {
+    "name": "erkamyaman/unslop-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "lang": "JavaScript",
+    "desc_zh": "发现并修复AI风格的界面设计",
+    "desc_en": "Finds and fixes AI-looking UI and UX",
+    "metric_zh": "2,368 星",
+    "metric_en": "2,368 stars"
+   },
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过命令行调用多种模型生成AI视频",
+    "desc_en": "Generates AI videos with many models via CLI",
+    "metric_zh": "本周 29,400 次安装",
+    "metric_en": "29,400 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把性能热点函数移植到Rust",
+    "desc_en": "Ports only slow hot functions to Rust",
+    "metric_zh": "5,534 星",
+    "metric_en": "5,534 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 297,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 50,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
