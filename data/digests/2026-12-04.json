@@ -1,0 +1,831 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T14:47:35-05:00",
+ "must_know": [
+  {
+   "zh": "英伟达CEO黄仁勋在参议院听证会上遭两党议员严厉质询。",
+   "en": "Nvidia CEO Jensen Huang faced tough bipartisan questioning at a Senate hearing.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://amp.dw.com/zh/%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%91%E8%81%9E%E5%90%8E%E9%A6%96%E5%85%AC%E5%BC%80%E5%90%AC%E8%AF%81-%E5%9B%9E%E5%BA%94%E8%8A%AF%E7%89%87%E8%B5%B0%E7%A7%81%E4%B8%AD%E5%9B%BD%E7%96%91%E4%BA%91/a-80137713"
+  },
+  {
+   "zh": "特朗普前顾问博尔顿因机密文件案被判六个月监禁。",
+   "en": "Former Trump adviser John Bolton was sentenced to six months in prison in the classified documents case.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.reuters.com/legal/government/trump-adviser-turned-critic-john-bolton-faces-possible-prison-sentence-2026-12-04/"
+  },
+  {
+   "zh": "美国11月非农就业人数意外减少0.6万人，远低于预期。",
+   "en": "US November nonfarm payrolls unexpectedly fell by 6,000, far below expectations.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://www.cls.cn/detail/2553576"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "黄仁勋国会听证遭两党质询",
+     "title_en": "Jensen Huang grilled by senators",
+     "summary_zh": "英伟达CEO黄仁勋出席参议院银行委员会听证会，两党议员就其与中国的关系及芯片出口问题严厉质询。",
+     "summary_en": "Nvidia CEO Jensen Huang faced bipartisan questioning at a Senate Banking Committee hearing over his China ties and chip exports.",
+     "links": [
+      {
+       "url": "https://amp.dw.com/zh/%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%91%E8%81%9E%E5%90%8E%E9%A6%96%E5%85%AC%E5%BC%80%E5%90%AC%E8%AF%81-%E5%9B%9E%E5%BA%94%E8%8A%AF%E7%89%87%E8%B5%B0%E7%A7%81%E4%B8%AD%E5%9B%BD%E7%96%91%E4%BA%91/a-80137713",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "us"
+      },
+      {
+       "url": "https://xinwen.bjd.com.cn/content/s6b12e512e4b0e42f8f03bc71.html",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "MiniMax新模型发布股价大涨",
+     "title_en": "MiniMax shares soar on new AI model",
+     "summary_zh": "MiniMax发布面向华为等中国芯片的AI模型M4，称其前端能力比肩Opus5.5，公司股价上市首日大涨。",
+     "summary_en": "MiniMax released its M4 AI model built for Huawei and other Chinese chips, claiming front-end capability on par with Opus 5.5, as shares soared on debut.",
+     "links": [
+      {
+       "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2112081389369806955",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "5页AI论文攻克百年数学难题",
+     "title_en": "5-page AI paper solves century-old math problem",
+     "summary_zh": "B站热传一篇仅5页的AI论文攻克了百年数学难题。",
+     "summary_en": "A five-page AI paper is said to have cracked a century-old math problem, trending on Bilibili.",
+     "links": [
+      {
+       "url": "https://search.bilibili.com/all?keyword=5%E9%A1%B5AI%E8%AE%BA%E6%96%87%E6%94%BB%E5%85%8B%E7%99%BE%E5%B9%B4%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "科技巨头与英王商定AI十原则",
+     "title_en": "Tech giants agree 10 AI principles with King",
+     "summary_zh": "科技巨头与英国国王查尔斯会面后同意AI发展十项原则，并警告保护人类免受AI威胁时间紧迫。",
+     "summary_en": "Tech giants agreed on 10 principles for AI development after meeting King Charles, who warned there is little time to protect humanity from AI threats.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/news/articles/cq4gnw481y3mo",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/",
+       "label_zh": "POLITICO.eu",
+       "label_en": "POLITICO.eu",
+       "side": "us"
+      },
+      {
+       "url": "https://www.independent.co.uk/news/uk/politics/king-ai-principles-andy-burnham-security-b3096808.html",
+       "label_zh": "The Independent",
+       "label_en": "The Independent",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国收紧AI芯片出口管制",
+     "title_en": "US tightens AI chip export controls",
+     "summary_zh": "美国收紧AI算力出口管制，同时瑞萨据传考虑买下夏普旧厂扩大AI芯片自产。",
+     "summary_en": "The US tightened AI computing export controls, while Renesas reportedly weighs buying Sharp's old plant to expand AI chip production.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/amp/us-tightens-ai-controls-is-southeast-asia-still-china-s-gateway-20261204/8231177.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cls.cn/detail/2553501",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.rfi.fr/cn/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E5%A6%82%E4%BD%95%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美国11月非农意外减少",
+     "title_en": "US November payrolls unexpectedly fall",
+     "summary_zh": "美国11月非农就业人数意外减少0.6万人，远低于市场预期，市场对美联储加息担忧略有缓解。",
+     "summary_en": "US November nonfarm payrolls unexpectedly fell by 6,000, far below expectations, slightly easing fears of a Fed rate hike.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2553576",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.investors.com/news/jobs-report-nov-federal-reserve-dollar-sp-500/",
+       "label_zh": "Investor's Business Daily",
+       "label_en": "Investor's Business Daily",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.sina.cn/forex/whzx/2026-12-04/detail-inkaxtcq9642513.d.html?vt=4&cid=76601&node_id=76601",
+       "label_zh": "新浪财经",
+       "label_en": "新浪财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "市场预计美联储下周加息",
+     "title_en": "Fed rate hike seen next week",
+     "summary_zh": "市场预计美联储下周将加息，并可能在2027年再加息两次。",
+     "summary_en": "Markets expect the Fed to hike rates next week, with two more hikes possible in 2027.",
+     "links": [
+      {
+       "url": "https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-seen-next-160753717.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.fool.com/investing/2026/12/04/the-federal-reserve-hike-interest-rates-next-week-means-stock-market-not-good-news/",
+       "label_zh": "The Motley Fool",
+       "label_en": "The Motley Fool",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "比特币持有者损失创纪录",
+     "title_en": "Bitcoin holders lose record amounts",
+     "summary_zh": "比特币开发者发表联合声明之际，比特币持有者损失创下历史纪录，量子计算担忧冲击加密市场。",
+     "summary_en": "Bitcoin holders lost more money than ever before as quantum computing fears hit crypto, while nine Bitcoin developers issued a joint statement.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=QYKqZQXTaOA",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "全球贸易总额预计创新高",
+     "title_en": "Global trade to hit record high",
+     "summary_zh": "联合国称2026年全球贸易总额预计再创历史新高，但增长集中在特定经济体和行业。",
+     "summary_en": "UN says global trade is expected to hit a record high in 2026, but growth is concentrated in specific economies and sectors.",
+     "links": [
+      {
+       "url": "https://news.un.org/zh/story/2026/12/1143306",
+       "label_zh": "UN News",
+       "label_en": "UN News",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "博尔顿被判六个月监禁",
+     "title_en": "Bolton sentenced to six months",
+     "summary_zh": "特朗普前国家安全顾问博尔顿因保留机密文件被判处六个月监禁，并处罚金225万美元。",
+     "summary_en": "Former Trump national security adviser John Bolton was sentenced to six months in prison and fined $2.25 million in the classified documents case.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/legal/government/trump-adviser-turned-critic-john-bolton-faces-possible-prison-sentence-2026-12-04/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.pbs.org/newshour/amp/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
+       "label_zh": "PBS",
+       "label_en": "PBS",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=wyLbt57-bcc",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄核中心发生严重意外致5死",
+     "title_en": "Russia nuclear center accident kills 5",
+     "summary_zh": "俄罗斯下诺夫哥罗德州萨罗夫联邦核中心发生“严重意外”，造成5名工作人员死亡。",
+     "summary_en": "A \"serious accident\" at Russia's Sarov federal nuclear center in Nizhny Novgorod region killed five workers.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112217130133409806",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2780566",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "金正恩访华并参观天津",
+     "title_en": "Kim Jong Un visits China, tours Tianjin",
+     "summary_zh": "金正恩首次对华国事访问期间参观天津企业，品尝麻花和牛奶，随后乘专列离开。",
+     "summary_en": "Kim Jong Un toured Tianjin enterprises during his first state visit to China, sampling local snacks and milk, then departed by train.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2111901218402591505",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国新关税攻势引关注",
+     "title_en": "New US tariff push draws scrutiny",
+     "summary_zh": "华盛顿新一轮贸易攻势撼动全球秩序，加拿大高官称美国关税影响将持续存在。",
+     "summary_en": "Washington's new trade offensive is shaking the global order, with Canada's top official saying US tariff impacts are here to stay.",
+     "links": [
+      {
+       "url": "https://cn.chinausfocus.com/m/44520.html",
+       "label_zh": "中美聚焦",
+       "label_en": "中美聚焦",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.foodbusinessnews.net/articles/31443-the-ripple-effect-of-us-tariffs",
+       "label_zh": "Food Business News",
+       "label_en": "Food Business News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.uschina.org/articles/china-business-warning-lawmakers-push-chip-controls-and-ustr-charts-tariff-course/",
+       "label_zh": "The US-China Business Council",
+       "label_en": "The US-China Business Council",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国进行反卫星武器试验",
+     "title_en": "China tests satellite weapon",
+     "summary_zh": "路透社独家报道称，中国在一次前所未有的太空试验中向导弹发射卫星武器。",
+     "summary_en": "Reuters exclusively reported that China fired a satellite weapon at a missile in an unprecedented space test.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "特斯拉FSD在中国大陆开放",
+     "title_en": "Tesla FSD opens in mainland China",
+     "summary_zh": "特斯拉FSD面向中国大陆开放，推出6.4万元买断和付费租赁体验两种方式。",
+     "summary_en": "Tesla FSD is now available in mainland China, offered via a 64,000 yuan purchase or paid rental trial.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2781419",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C&t=31&band_rank=7&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "小林制药毒保健品致数百人死亡",
+     "title_en": "Kobayashi supplement deaths in hundreds",
+     "summary_zh": "小林制药问题保健品已致数百人死亡，公司收到430件死亡相关通报。",
+     "summary_en": "Kobayashi's tainted health supplements have been linked to hundreds of deaths, with the company receiving 430 death-related reports.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23&t=31&band_rank=2&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "蔡天凤案三人被判终身监禁",
+     "title_en": "Three get life in Abby Choi case",
+     "summary_zh": "蔡天凤案三名被告被判处终身监禁。",
+     "summary_en": "Three defendants in the Abby Choi case were sentenced to life imprisonment.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2779955",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "妻子转卖亡夫止痛药获刑",
+     "title_en": "Wife jailed for reselling painkillers",
+     "summary_zh": "一名妻子因转卖亡夫留下的4盒止痛药被判处6个月有期徒刑。",
+     "summary_en": "A woman was sentenced to six months in prison for reselling four boxes of painkillers left by her late husband.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E5%A6%BB%E5%AD%90%E8%BD%AC%E5%8D%96%E4%BA%A1%E5%A4%AB4%E7%9B%92%E6%AD%A2%E7%97%9B%E8%8D%AF%E8%8E%B7%E5%88%916%E4%B8%AA%E6%9C%88&t=31&band_rank=14&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国乘客遭美联航强行换座",
+     "title_en": "Chinese passenger forced to change seat",
+     "summary_zh": "一名中国乘客称遭美联航强行要求换座，引发热议。",
+     "summary_en": "A Chinese passenger's claim of being forced to change seats on United Airlines sparked heated discussion.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%B9%98%E5%AE%A2%E9%81%AD%E7%BE%8E%E8%81%94%E8%88%AA%E5%BC%BA%E8%A1%8C%E8%A6%81%E6%B1%82%E6%8D%A2%E5%BA%A7&t=31&band_rank=12&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "特朗普出席台积电凤凰城动工",
+     "title_en": "Trump attends TSMC Phoenix groundbreaking",
+     "summary_zh": "特朗普赴亚利桑那州出席台积电芯片厂动工仪式，并对比中美基建速度。",
+     "summary_en": "Trump traveled to Arizona for the groundbreaking of TSMC's chip factory and compared US and Chinese infrastructure speed.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742942.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://mil.news.sina.com.cn/2026-12-04/doc-inkayyxf5017082.shtml",
+       "label_zh": "新浪网",
+       "label_en": "新浪网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=SQS8VxN6oVY",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "共和党对特朗普弹劾态度松动",
+     "title_en": "GOP impeachment stance softens",
+     "summary_zh": "Axios报道称部分共和党人支持弹劾特朗普“不再不可想象”，同时白宫与国会就政府停摆谈判。",
+     "summary_en": "Axios reported that some Republicans supporting Trump's impeachment is \"no longer unimaginable,\" as the White House and Congress negotiate a shutdown deal.",
+     "links": [
+      {
+       "url": "https://www.abc10.com/video/news/politics/national-politics/congress-white-house-negotiate-shutdown-deal-with-possible-iran-war-limits/103-3255f156-6f45-42f6-8e46-c39cdde26934",
+       "label_zh": "ABC10",
+       "label_en": "ABC10",
+       "side": "us"
+      },
+      {
+       "url": "https://abcnews.com/Politics/white-house-orders-800m-funds-rescinded-collins-calls/story?id=136772703",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.washingtonpost.com/politics/2026/12/04/democrats-accuse-white-house-witness-intimidation-congressional-investigations/",
+       "label_zh": "The Washington Post",
+       "label_en": "The Washington Post",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "胡德堡枪手上诉法院批准死刑",
+     "title_en": "Appeals court clears Fort Hood shooter execution",
+     "summary_zh": "美国陆军称上诉法院已批准对胡德堡枪击案凶手尼达尔·哈桑执行死刑。",
+     "summary_en": "The US Army said an appeals court cleared the execution of Fort Hood shooter Nidal Hasan.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/b-l3qZOkSmw",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普赦免或减刑63人",
+     "title_en": "Trump grants clemency to 63",
+     "summary_zh": "特朗普总统给予63人赦免或减刑。",
+     "summary_en": "President Trump granted pardons or commutations to 63 people.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/president-trump-grants-clemency-to-63-people-20261204/8231225.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "加州全球最大野生动物通道开放",
+     "title_en": "World's largest wildlife crossing opens",
+     "summary_zh": "全球最大的野生动物通道在加利福尼亚州开放。",
+     "summary_en": "The world's largest wildlife crossing opened in California.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/_wlIrXGsr-4",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "特斯拉FSD面向中国大陆开放",
+    "en": "Tesla FSD opens in mainland China",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2781419",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "俄罗斯核中心发生严重意外",
+    "en": "Serious accident at Russian nuclear center",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2780566",
+    "platforms_zh": "抖音热榜、知乎热榜",
+    "platforms_en": "Douyin, Zhihu"
+   },
+   {
+    "zh": "美国11月非农数据远低于预期",
+    "en": "US November jobs data far below expectations",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2781594",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "黄仁勋国会听证会",
+    "en": "Jensen Huang Senate hearing",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2780357",
+    "platforms_zh": "抖音热榜、微博热搜、B站热搜",
+    "platforms_en": "Douyin, Weibo, Bilibili"
+   },
+   {
+    "zh": "小林制药毒保健品致数百人死亡",
+    "en": "Kobayashi supplement deaths",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "约翰·博尔顿",
+    "en": "John Bolton",
+    "note_zh": "前特朗普顾问被判监禁",
+    "note_en": "Ex-Trump adviser sentenced to prison",
+    "url": "https://x.com/search?q=John%20Bolton",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "光明节快乐",
+    "en": "Happy Hanukkah",
+    "note_zh": "犹太教节日祝福",
+    "note_en": "Jewish holiday greeting",
+    "url": "https://x.com/search?q=Happy%20Hanukkah",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Teamily AI",
+    "en": "Teamily AI",
+    "note_zh": "AI产品推广话题",
+    "note_en": "AI product promotion",
+    "url": "https://x.com/search?q=Teamily%20AI%20700K",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "肯尼迪中心",
+    "en": "Kennedy Center",
+    "note_zh": "华盛顿艺术机构",
+    "note_en": "Washington arts venue",
+    "url": "https://x.com/search?q=Kennedy%20Center",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "评论家选择奖",
+    "en": "Critics Choice Awards",
+    "note_zh": "影视奖项",
+    "note_en": "Film and TV awards",
+    "url": "https://x.com/search?q=Critics%20Choice%20Awards",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "工程师实用技能集合，来自作者配置目录",
+    "desc_en": "Practical skills for engineers, taken from the author's config directory",
+    "metric_zh": "今天 +743 星",
+    "metric_en": "+743 stars today"
+   },
+   {
+    "name": "bitcoin/bitcoin",
+    "repo": "",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "lang": "C++",
+    "desc_zh": "比特币核心客户端集成与开发代码库",
+    "desc_en": "Bitcoin Core client integration and staging codebase",
+    "metric_zh": "今天 +47 星",
+    "metric_en": "+47 stars today"
+   },
+   {
+    "name": "thesysdev/openui",
+    "repo": "",
+    "url": "https://github.com/thesysdev/openui",
+    "lang": "TypeScript",
+    "desc_zh": "生成式UI的开放标准",
+    "desc_en": "Open standard for generative UI",
+    "metric_zh": "今天 +222 星",
+    "metric_en": "+222 stars today"
+   },
+   {
+    "name": "andrewyng/openworker",
+    "repo": "",
+    "url": "https://github.com/andrewyng/openworker",
+    "lang": "Python",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "今天 +291 星",
+    "metric_en": "+291 stars today"
+   },
+   {
+    "name": "Universidade-Livre/ciencia-da-computacao",
+    "repo": "",
+    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+    "lang": "",
+    "desc_zh": "计算机科学自学路线指南",
+    "desc_en": "Self-study roadmap for computer science",
+    "metric_zh": "今天 +58 星",
+    "metric_en": "+58 stars today"
+   },
+   {
+    "name": "ravindu644/Droidspaces-OSS",
+    "repo": "",
+    "url": "https://github.com/ravindu644/Droidspaces-OSS",
+    "lang": "Kotlin",
+    "desc_zh": "安卓和Linux上的轻量容器运行时",
+    "desc_en": "Lightweight LXC-like container runtime for Android and Linux",
+    "metric_zh": "今天 +134 星",
+    "metric_en": "+134 stars today"
+   },
+   {
+    "name": "Infisical/infisical",
+    "repo": "",
+    "url": "https://github.com/Infisical/infisical",
+    "lang": "TypeScript",
+    "desc_zh": "开源密钥、证书与访问管理平台",
+    "desc_en": "Open-source platform for secrets, certificates, and access",
+    "metric_zh": "今天 +102 星",
+    "metric_en": "+102 stars today"
+   },
+   {
+    "name": "cursor/plugins",
+    "repo": "",
+    "url": "https://github.com/cursor/plugins",
+    "lang": "TypeScript",
+    "desc_zh": "Cursor插件规范与官方插件",
+    "desc_en": "Cursor plugin spec and official plugins",
+    "metric_zh": "今天 +279 星",
+    "metric_en": "+279 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "wrong-nebula/forma",
+    "repo": "",
+    "url": "https://github.com/wrong-nebula/forma",
+    "lang": "Rust",
+    "desc_zh": "纯Rust重写的无头Blender建模引擎",
+    "desc_en": "Pure-Rust headless Blender rewrite with 3D modeling engine and MCP server",
+    "metric_zh": "7,416 星",
+    "metric_en": "7,416 stars"
+   },
+   {
+    "name": "mxhm11cr/WSM",
+    "repo": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "lang": "C++",
+    "desc_zh": "在Windows桌面运行macOS应用",
+    "desc_en": "Run macOS apps on the Windows desktop",
+    "metric_zh": "3,069 星",
+    "metric_en": "3,069 stars"
+   },
+   {
+    "name": "Nwflower/Reims-Go",
+    "repo": "",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "lang": "Go",
+    "desc_zh": "Windows上带GPU加速的macOS虚拟机启动器",
+    "desc_en": "GPU-accelerated macOS VM launcher for Windows",
+    "metric_zh": "2,275 星",
+    "metric_en": "2,275 stars"
+   },
+   {
+    "name": "lobomfz/VIctory-xmem",
+    "repo": "",
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "lang": "Rust",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "2,054 星",
+    "metric_en": "2,054 stars"
+   },
+   {
+    "name": "luka0x12/Lyra",
+    "repo": "",
+    "url": "https://github.com/luka0x12/Lyra",
+    "lang": "Python",
+    "desc_zh": "单张显卡从零训练的小型语言模型",
+    "desc_en": "Small Transformer trained from scratch on one consumer GPU",
+    "metric_zh": "1,322 星",
+    "metric_en": "1,322 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "用CLI调用40多种模型生成AI视频",
+    "desc_en": "Generate AI videos via CLI with 40+ models",
+    "metric_zh": "本周 29,600 次安装",
+    "metric_en": "29,600 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步将应用重写为Rust并校验",
+    "desc_en": "Rewrite your app in Rust piece by piece with checks",
+    "metric_zh": "13,904 星",
+    "metric_en": "13,904 stars"
+   },
+   {
+    "name": "erkamyaman/unslop-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "lang": "JavaScript",
+    "desc_zh": "查找并修复AI感UI的代理技能",
+    "desc_en": "Agent skill that finds and fixes AI-looking UI",
+    "metric_zh": "2,861 星",
+    "metric_en": "2,861 stars"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "lang": "",
+    "desc_zh": "设计移动应用界面并实现为代码",
+    "desc_en": "Design mobile app screens and implement them in code",
+    "metric_zh": "本周 22,400 次安装",
+    "metric_en": "22,400 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的5%代码移植到Rust",
+    "desc_en": "Port only the slow 5% of your app to Rust",
+    "metric_zh": "6,415 星",
+    "metric_en": "6,415 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 302,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 52,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
