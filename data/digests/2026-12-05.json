@@ -1,0 +1,857 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T07:15:01-05:00",
+ "must_know": [
+  {
+   "zh": "沈海高速隧道货车起火致26人死亡，5人被控制。",
+   "en": "A truck fire in a Shenhai expressway tunnel killed 26 people, with five detained.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
+  },
+  {
+   "zh": "美军一架F-16在霍尔木兹海峡坠毁，飞行员获救。",
+   "en": "A US F-16 crashed over the Strait of Hormuz and its pilot was rescued.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.news.cn/world/20261205/5fda83d2e862436492b6568a99d9deb5/c.html"
+  },
+  {
+   "zh": "比特币两年来首次跌破5万美元，市场担忧AI破解加密。",
+   "en": "Bitcoin fell below $50,000 for the first time in two years on fears AI could crack encryption.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://www.unionesarda.it/en/ai-threatens-cryptography-bitcoin-is-shaking-banks-and-big-tech-are-scrambling-for-protection-ilbl8khr"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "查尔斯国王与科技巨头发布AI十原则",
+     "title_en": "King Charles, Big Tech agree on 10 AI principles",
+     "summary_zh": "英国国王查尔斯三世与多家科技巨头会面，共同发布十项人工智能发展原则，并警告保护人类免受AI威胁“时间无多”。",
+     "summary_en": "King Charles III met with major tech firms to launch 10 voluntary principles for AI development, warning there is 'little time to lose' to protect humanity from AI threats.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/news/articles/cq4gnw481y3mo",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.independent.co.uk/news/uk/politics/king-ai-principles-andy-burnham-security-b3096808.html",
+       "label_zh": "The Independent",
+       "label_en": "The Independent",
+       "side": "us"
+      },
+      {
+       "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/",
+       "label_zh": "POLITICO.eu",
+       "label_en": "POLITICO.eu",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "黄仁勋国会听证 芯片转运中国受追问",
+     "title_en": "Jensen Huang grilled in Congress over chip diversions",
+     "summary_zh": "英伟达CEO黄仁勋出席参议院听证会，两党议员追问先进芯片是否被转运至中国；众议院随后公布闭门问询记录。",
+     "summary_en": "Nvidia CEO Jensen Huang faced bipartisan questioning in Senate hearings over whether advanced chips were diverted to China; the House later released records of a closed-door interview.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/amp/house-panels-release-transcript-of-nvidia-ceo-questioning-on-chip-diversion-to-china-20261204/8231443.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.eastmoney.com/a/202612043947713186.html",
+       "label_zh": "东方财富网",
+       "label_en": "东方财富网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI收入停滞引发AI股下跌",
+     "title_en": "OpenAI revenue stalls, AI stocks fall",
+     "summary_zh": "OpenAI收入增长陷入停滞的消息令市场对AI交易的信心受挫，AI相关股票下跌，新兴市场股市也走低。",
+     "summary_en": "News that OpenAI's revenue growth has flattened rattled confidence in the AI trade, sending AI-linked stocks and emerging-market shares lower.",
+     "links": [
+      {
+       "url": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/",
+       "label_zh": "Investor's Business Daily",
+       "label_en": "Investor's Business Daily",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+       "label_zh": "Bloomberg.com",
+       "label_en": "Bloomberg.com",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=jkCMJzIKaPE",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI宣称否定四维光滑庞加莱猜想",
+     "title_en": "OpenAI claims counterexample to 4D Poincaré conjecture",
+     "summary_zh": "OpenAI在其数学开源仓库中更新成果，指向拓扑学著名开放问题四维光滑庞加莱猜想的否定。",
+     "summary_en": "OpenAI updated its open-source math repository with a result pointing to a counterexample to the four-dimensional smooth Poincaré conjecture.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112495874643342726",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "腾讯致歉并取消外部模型额度限制",
+     "title_en": "Tencent apologizes, lifts external model quota",
+     "summary_zh": "腾讯在内部平台发帖致歉，承认前期调研不充分，取消此前的Token额度试点通知及对外部模型额度的比例限制。",
+     "summary_en": "Tencent apologized on its internal forum for insufficient research and canceled its token-quota pilot and limits on external model usage.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112311755045070718",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "比特币跌破5万美元 市场忧AI破解加密",
+     "title_en": "Bitcoin falls below $50,000 on AI encryption fears",
+     "summary_zh": "比特币两年来首次跌破5万美元，市场担忧AI可能破解其加密算法，银行与科技巨头正加紧寻求防护。",
+     "summary_en": "Bitcoin dropped below $50,000 for the first time in two years on fears AI could crack its encryption, with banks and tech giants scrambling for protection.",
+     "links": [
+      {
+       "url": "https://www.unionesarda.it/en/ai-threatens-cryptography-bitcoin-is-shaking-banks-and-big-tech-are-scrambling-for-protection-ilbl8khr",
+       "label_zh": "L'Unione Sarda",
+       "label_en": "L'Unione Sarda",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/CE8EhXPVu7w",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=b1yUOIkcQQE",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "调查预计美联储下周加息",
+     "title_en": "Survey expects Fed rate hike next week",
+     "summary_zh": "调查显示逾八成经济学家预计美联储本周加息，并可能在2027年3月底前再次出手；市场关注下周议息与通胀数据。",
+     "summary_en": "Over 80% of economists surveyed expect the Fed to hike rates this week, with another move possible by end-March 2027, as markets watch the meeting and inflation data.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2483155",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "豪威集团拟84亿元收购光芯片厂商",
+     "title_en": "OmniVision plans $8.4bn optical chip acquisition",
+     "summary_zh": "豪威集团拟以84亿元收购一家光芯片厂商，国内外半导体企业正竞购光互连资产。",
+     "summary_en": "OmniVision plans to acquire an optical chip maker for 8.4 billion yuan as semiconductor firms at home and abroad compete for optical interconnect assets.",
+     "links": [
+      {
+       "url": "https://companies.caixin.com/2026-12-05/102512170.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "摩根士丹利：A股筑底基本完成",
+     "title_en": "Morgan Stanley: A-share bottoming largely done",
+     "summary_zh": "摩根士丹利认为A股筑底基本完成，建议2027年将股票配置比例提高至70%。",
+     "summary_en": "Morgan Stanley says A-shares have largely finished bottoming and recommends raising equity allocation to 70% in 2027.",
+     "links": [
+      {
+       "url": "https://fund.eastmoney.com/a/202612053948373512.html",
+       "label_zh": "天天基金",
+       "label_en": "天天基金",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "拉加德将出任世界经济论坛主席",
+     "title_en": "Lagarde to chair World Economic Forum",
+     "summary_zh": "据新华网报道，拉加德将出任世界经济论坛主席。",
+     "summary_en": "Christine Lagarde will become chair of the World Economic Forum, Xinhua reported.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261205/92f6e27daa934c33aca03bf8f664d901/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "美军F-16在霍尔木兹海峡坠毁",
+     "title_en": "US F-16 crashes over Strait of Hormuz",
+     "summary_zh": "美军一架F-16在霍尔木兹海峡上空坠毁，飞行员获救；特朗普称坠机原因不明，并坚称对伊战争代价可控。",
+     "summary_en": "A US F-16 went down over the Strait of Hormuz and its pilot was rescued; Trump said the cause is unknown and defended the war with Iran despite midterm losses.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261205/5fda83d2e862436492b6568a99d9deb5/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://eaworldview.com/2026/12/us-war-on-iran-american-pilot-rescued-as-f-16-fighter-jet-crashes/",
+       "label_zh": "EA WorldView",
+       "label_en": "EA WorldView",
+       "side": "us"
+      },
+      {
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+       "label_zh": "The Guardian",
+       "label_en": "The Guardian",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普下周访华 将会晤普京与习近平",
+     "title_en": "Trump to visit China, meet Putin and Xi",
+     "summary_zh": "美国官员称，特朗普下周将访问中国，并与普京和习近平会晤；此访期间美国对台政策将受密切关注。",
+     "summary_en": "US officials say Trump will visit China next week and meet with Putin and Xi, with Washington's Taiwan policy closely watched during the trip.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Politics/trump-meet-putin-xi-china-week-us-officials/story?id=138128914",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄称美太空武器测试暴露霸权图谋",
+     "title_en": "Russia says US space test exposes hegemony bid",
+     "summary_zh": "俄外交部称美国在太空测试武器暴露其谋求太空霸权；美媒报道中国测试天基拦截器，令“金穹”计划受关注。",
+     "summary_en": "Russia's foreign ministry said a US space weapons test exposes ambitions for space hegemony, while reports of a Chinese space-based interceptor test spotlight Trump's Golden Dome.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743178.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+       "label_zh": "Axios",
+       "label_en": "Axios",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bjnews.com.cn/detail/1796428041129366.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国提交决议高票通过 外交部回应",
+     "title_en": "China's UN resolution passes by large margin",
+     "summary_zh": "中国提交的决议再获高票通过，外交部表示构筑“科技铁幕”不得人心，促进科技和平利用是人心所向。",
+     "summary_en": "A China-submitted resolution passed by a wide margin; the foreign ministry said building a 'tech iron curtain' is unpopular and peaceful use of technology is widely supported.",
+     "links": [
+      {
+       "url": "https://finance.eastmoney.com/a/202612043947649353.html",
+       "label_zh": "东方财富网",
+       "label_en": "东方财富网",
+       "side": "cn"
+      },
+      {
+       "url": "http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194814.html",
+       "label_zh": "人民日报",
+       "label_en": "人民日报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "韩国四名高官同时换人",
+     "title_en": "South Korea replaces four top officials at once",
+     "summary_zh": "韩国外交部长官、统一部长官、国情院院长、行政安全部长官同时换人，被媒体称为罕见。",
+     "summary_en": "South Korea replaced its foreign minister, unification minister, spy agency chief and administrative safety minister simultaneously, a move media called rare.",
+     "links": [
+      {
+       "url": "https://news.ifeng.com/c/8yc6OOHG2x3",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "沈海高速隧道火灾致26人死亡",
+     "title_en": "Tunnel fire on Shenhai expressway kills 26",
+     "summary_zh": "沈海高速一隧道内货车起火，造成26人死亡，5人被控制；遇难者家属讲述了事故细节。",
+     "summary_en": "A truck fire in a tunnel on the Shenhai expressway killed 26 people; five people have been detained and victims' families described the incident.",
+     "links": [
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bbc.com/news/articles/cmg46g5657e6o",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "us"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%855%E4%BA%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23&t=31&band_rank=4&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "我国构建时速400公里高铁技术体系",
+     "title_en": "China builds 400 km/h high-speed rail tech system",
+     "summary_zh": "我国已构建起时速400公里高速列车技术体系，世界最快高铁列车完成设计定型。",
+     "summary_en": "China has built a technical system for 400 km/h high-speed trains, and the world's fastest high-speed train has completed design finalization.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%9E%84%E5%BB%BA%E8%B5%B7%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E9%AB%98%E9%80%9F%E5%88%97%E8%BD%A6%E6%8A%80%E6%9C%AF%E4%BD%93%E7%B3%BB%23&t=31&band_rank=3&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2782507",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "南京博物院院长王奇志被免职",
+     "title_en": "Nanjing Museum director Wang Qizhi removed",
+     "summary_zh": "南京博物院院长王奇志被免职，相关消息登上微博热搜。",
+     "summary_en": "Wang Qizhi, director of the Nanjing Museum, has been removed from his post, trending on Weibo.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E9%99%A2%E9%95%BF%E7%8E%8B%E5%A5%87%E5%BF%97%E8%A2%AB%E5%85%8D%E8%81%8C%23&t=31&band_rank=8&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "高铁商务座短途起步价改为100公里",
+     "title_en": "Business-class rail minimum raised to 100 km",
+     "summary_zh": "国铁集团12月28日施行新规，高铁商务座起步价按100公里计算，部分短途车次票价将明显上涨。",
+     "summary_en": "China Railway's new rule effective Dec 28 sets a 100-km minimum for business-class fares, raising prices sharply on some short trips.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112157116400247163",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国整治50万部有害微短剧",
+     "title_en": "China cracks down on 500,000 microdramas",
+     "summary_zh": "据《好莱坞报道》，中国在蓬勃发展的微短剧行业整治50万部“有害、低俗”作品。",
+     "summary_en": "China has cracked down on 500,000 'harmful, vulgar' microdramas in its booming short-drama sector, The Hollywood Reporter said.",
+     "links": [
+      {
+       "url": "https://www.hollywoodreporter.com/tv/tv-news/china-cracks-down-microdramas-1236769836/",
+       "label_zh": "The Hollywood Reporter",
+       "label_en": "The Hollywood Reporter",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "特朗普任命华尔兹为白宫新闻秘书",
+     "title_en": "Trump names Mike Waltz White House press secretary",
+     "summary_zh": "特朗普宣布任命美国常驻联合国代表迈克尔·华尔兹为白宫新闻秘书，该职位已空缺50天；华尔兹曾卷入“群聊泄密门”。",
+     "summary_en": "Trump named UN Ambassador Michael Waltz as White House press secretary, filling a post vacant for 50 days; Waltz had earlier left a role over a chat leak scandal.",
+     "links": [
+      {
+       "url": "http://www.xinhuanet.com/20261205/e25a5b0c18c54e028ecc4b60102fbbbc/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/",
+       "label_zh": "The Hill",
+       "label_en": "The Hill",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "纽约地铁被打华人男子身亡",
+     "title_en": "Chinese man beaten on NYC subway dies",
+     "summary_zh": "在纽约地铁遭殴打的中国乘客梁杰才（音译）因伤重不治身亡，马斯克就此作出回应。",
+     "summary_en": "Jie Cai Liang, a subway passenger beaten in New York City, has died of his injuries; Elon Musk responded to the case.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=jxlSI38YP60",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E8%A2%AB%E6%89%93%E6%AD%BB&t=31&band_rank=21&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "圣安东尼奥ICE执法人员开枪致一人受伤",
+     "title_en": "ICE officer shoots man after San Antonio traffic stop",
+     "summary_zh": "美国圣安东尼奥一次交通拦截后，一名男子被ICE执法人员开枪击中。",
+     "summary_en": "A man was shot by an ICE officer after a traffic stop in San Antonio.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/27w1BBqNlJQ",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫记者晚宴安检处发生持枪冲闯",
+     "title_en": "Gunman charges correspondents' dinner checkpoint",
+     "summary_zh": "一名持枪男子冲闯白宫记者协会晚宴安检处，当时特朗普在场，现场被形容为“一片混乱”。",
+     "summary_en": "A gunman charged a checkpoint at the White House Correspondents' Association dinner with Trump inside, in what was described as 'absolute chaos'.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Politics/trump-lady-removed-security-after-incident-white-house/story?id=132387016",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普以约翰·韦恩命名森林与山峰",
+     "title_en": "Trump renames forest and peak after John Wayne",
+     "summary_zh": "特朗普将一处国家森林和一座山峰以影星约翰·韦恩重新命名。",
+     "summary_en": "Trump renamed a national forest and a mountain peak after actor John Wayne.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/DqovulyjTpk",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://x.com/search?q=John%20Wayne%20National%20Forest",
+       "label_zh": "X 趋势",
+       "label_en": "X Trends",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "沈海高速隧道火灾致26死",
+    "en": "Shenhai expressway tunnel fire kills 26",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%855%E4%BA%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23&t=31&band_rank=4&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "时速400公里高铁技术体系建成",
+    "en": "400 km/h high-speed rail tech system completed",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%9E%84%E5%BB%BA%E8%B5%B7%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E9%AB%98%E9%80%9F%E5%88%97%E8%BD%A6%E6%8A%80%E6%9C%AF%E4%BD%93%E7%B3%BB%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜、抖音热榜",
+    "platforms_en": "Weibo, Douyin"
+   },
+   {
+    "zh": "南京博物院院长王奇志被免职",
+    "en": "Nanjing Museum director removed",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E9%99%A2%E9%95%BF%E7%8E%8B%E5%A5%87%E5%BF%97%E8%A2%AB%E5%85%8D%E8%81%8C%23&t=31&band_rank=8&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "美航逼华人女子降舱让座",
+    "en": "American Airlines accused of downgrading Chinese woman",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%88%AA%E9%80%BC%E5%8D%8E%E4%BA%BA%E5%A5%B3%E5%AD%90%E9%99%8D%E8%88%B1%E7%BB%99%E7%99%BD%E4%BA%BA%E8%AE%A9%E5%BA%A7&t=31&band_rank=10&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "特斯拉FSD中国推送实测",
+    "en": "Tesla FSD rollout tested in China",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%B8%AD%E5%9B%BD%E6%8E%A8%E9%80%81%E5%AE%9E%E6%B5%8B&t=31&band_rank=20&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "迈克·华尔兹",
+    "en": "Mike Waltz",
+    "note_zh": "被任命为白宫新闻秘书",
+    "note_en": "Named White House press secretary",
+    "url": "https://x.com/search?q=Mike%20Waltz",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "新闻秘书",
+    "en": "Press Secretary",
+    "note_zh": "白宫新闻秘书职位变动",
+    "note_en": "White House press secretary change",
+    "url": "https://x.com/search?q=Press%20Secretary",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "约翰·韦恩国家森林",
+    "en": "John Wayne National Forest",
+    "note_zh": "特朗普以影星重新命名森林",
+    "note_en": "Trump renamed forest after actor",
+    "url": "https://x.com/search?q=John%20Wayne%20National%20Forest",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "海斯曼奖",
+    "en": "Heisman",
+    "note_zh": "美国大学橄榄球最高荣誉",
+    "note_en": "Top US college football honor",
+    "url": "https://x.com/search?q=Heisman",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "犹他",
+    "en": "Utah",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Utah",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "Infisical/infisical",
+    "repo": "",
+    "url": "https://github.com/Infisical/infisical",
+    "lang": "TypeScript",
+    "desc_zh": "开源密钥、证书与访问安全管理平台",
+    "desc_en": "Open-source platform for secrets, certificates, access and AI agent security.",
+    "metric_zh": "今天 +513 星",
+    "metric_en": "+513 stars today"
+   },
+   {
+    "name": "jundot/omlx",
+    "repo": "",
+    "url": "https://github.com/jundot/omlx",
+    "lang": "Python",
+    "desc_zh": "苹果芯片LLM推理服务，菜单栏管理",
+    "desc_en": "LLM inference server for Apple Silicon with batching and SSD caching, menu bar managed.",
+    "metric_zh": "今天 +75 星",
+    "metric_en": "+75 stars today"
+   },
+   {
+    "name": "unslothai/unsloth",
+    "repo": "",
+    "url": "https://github.com/unslothai/unsloth",
+    "lang": "Python",
+    "desc_zh": "本地运行和训练大模型与扩散模型的界面",
+    "desc_en": "Local UI to run and train LLMs and diffusion models.",
+    "metric_zh": "今天 +175 星",
+    "metric_en": "+175 stars today"
+   },
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "面向工程师的AI代理技能集合",
+    "desc_en": "Collection of agent skills for engineers.",
+    "metric_zh": "今天 +1,117 星",
+    "metric_en": "+1,117 stars today"
+   },
+   {
+    "name": "bitcoin/bitcoin",
+    "repo": "",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "lang": "C++",
+    "desc_zh": "比特币核心客户端源码仓库",
+    "desc_en": "Bitcoin Core integration and staging tree.",
+    "metric_zh": "今天 +309 星",
+    "metric_en": "+309 stars today"
+   },
+   {
+    "name": "Niko1221/Strata",
+    "repo": "",
+    "url": "https://github.com/Niko1221/Strata",
+    "lang": "C++",
+    "desc_zh": "消费级硬件一键运行大模型引擎",
+    "desc_en": "One-click big AI model inference on consumer hardware across vendors.",
+    "metric_zh": "今天 +787 星",
+    "metric_en": "+787 stars today"
+   },
+   {
+    "name": "ggml-org/llama.cpp",
+    "repo": "",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "lang": "C++",
+    "desc_zh": "C/C++实现的大模型推理",
+    "desc_en": "LLM inference in C/C++.",
+    "metric_zh": "今天 +169 星",
+    "metric_en": "+169 stars today"
+   },
+   {
+    "name": "cursor/plugins",
+    "repo": "",
+    "url": "https://github.com/cursor/plugins",
+    "lang": "TypeScript",
+    "desc_zh": "Cursor插件规范与官方插件",
+    "desc_en": "Cursor plugin specification and official plugins.",
+    "metric_zh": "今天 +276 星",
+    "metric_en": "+276 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "wrong-nebula/forma",
+    "repo": "",
+    "url": "https://github.com/wrong-nebula/forma",
+    "lang": "Rust",
+    "desc_zh": "面向AI代理的纯Rust三维建模引擎",
+    "desc_en": "Pure-Rust 3D B-rep modeling engine, CLI and MCP server for AI agents.",
+    "metric_zh": "8,598 星",
+    "metric_en": "8,598 stars"
+   },
+   {
+    "name": "mxhm11cr/WSM",
+    "repo": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "lang": "C++",
+    "desc_zh": "在Windows桌面运行macOS应用",
+    "desc_en": "Run macOS applications on the Windows desktop.",
+    "metric_zh": "3,492 星",
+    "metric_en": "3,492 stars"
+   },
+   {
+    "name": "luka0x12/Lyra",
+    "repo": "",
+    "url": "https://github.com/luka0x12/Lyra",
+    "lang": "Python",
+    "desc_zh": "单卡3060Ti从零训练的小型Transformer",
+    "desc_en": "326M-parameter Transformer trained from scratch on one RTX 3060 Ti.",
+    "metric_zh": "1,569 星",
+    "metric_en": "1,569 stars"
+   },
+   {
+    "name": "paipiange/uncensored-nsfw-ai-zh",
+    "repo": "",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "lang": "HTML",
+    "desc_zh": "无审查AI图像视频工具导航",
+    "desc_en": "Directory of uncensored NSFW AI image and video tools in Chinese.",
+    "metric_zh": "1,239 星",
+    "metric_en": "1,239 stars"
+   },
+   {
+    "name": "Wangdev0/ebti",
+    "repo": "",
+    "url": "https://github.com/Wangdev0/ebti",
+    "lang": "TypeScript",
+    "desc_zh": "开源市场事件引擎，统一记录可验证事件",
+    "desc_en": "Open-source market event engine turning chain and file data into verifiable records.",
+    "metric_zh": "1,162 星",
+    "metric_en": "1,162 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI调用40多种模型生成AI视频",
+    "desc_en": "Generate AI videos with 40+ models via inference.sh CLI.",
+    "metric_zh": "本周 29,800 次安装",
+    "metric_en": "29,800 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并对照原版验证",
+    "desc_en": "Rewrite your app in Rust piece by piece, checked against the original.",
+    "metric_zh": "14,214 星",
+    "metric_en": "14,214 stars"
+   },
+   {
+    "name": "erkamyaman/unslop-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "lang": "JavaScript",
+    "desc_zh": "查找并修复AI感UI的代理技能",
+    "desc_en": "Agent skill that finds and fixes AI-looking UI and UX.",
+    "metric_zh": "2,956 星",
+    "metric_en": "2,956 stars"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "lang": "",
+    "desc_zh": "设计移动应用界面并实现为代码",
+    "desc_en": "Design mobile app screens and implement them in React Native or HTML.",
+    "metric_zh": "本周 21,600 次安装",
+    "metric_en": "21,600 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的5%代码移植成Rust",
+    "desc_en": "Port only the slow 5% of your app to Rust and prove equivalence.",
+    "metric_zh": "6,560 星",
+    "metric_en": "6,560 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 293,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 46,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
