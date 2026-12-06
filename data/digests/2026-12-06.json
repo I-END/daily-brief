@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T07:12:33-05:00",
+ "must_know": [
+  {
+   "zh": "美国官员称中国在10月测试了一种太空武器，美太平洋司令称其构成挑战。",
+   "en": "US officials say China tested a space-based weapon in October, with the US Pacific commander calling it a challenge.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html"
+  },
+  {
+   "zh": "美联储即将公布利率决议，市场普遍预期12月加息几乎确定。",
+   "en": "The Federal Reserve is set to announce its rate decision, with a December hike seen as almost certain.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+  },
+  {
+   "zh": "纽约华裔厨师梁杰财地铁遇袭身亡，数千民众游行悼念并要求伸张正义。",
+   "en": "Chinese chef Liang Jiecai died after a New York subway attack; thousands marched to demand justice.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "OpenAI与Anthropic发现加密漏洞",
+     "title_en": "OpenAI, Anthropic find encryption flaws",
+     "summary_zh": "OpenAI与Anthropic称其研究发现促使美国发布加密技术警告，大科技公司呼吁向后量子密码过渡。",
+     "summary_en": "OpenAI and Anthropic said their research prompted a US encryption warning, as Big Tech calls for a transition to post-quantum cryptography.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.business-standard.com/technology/tech-news/openai-anthropic-s-ai-models-find-weaknesses-in-online-encryption-methods-126120600026_1.html",
+       "label_zh": "Business Standard",
+       "label_en": "Business Standard",
+       "side": "us"
+      },
+      {
+       "url": "https://www.forbes.com/sites/gabrielalinzainescu/2026/12/06/post-quantum-cryptography-gets-an-ai-deadline-from-nsa-and-big-tech/",
+       "label_zh": "Forbes",
+       "label_en": "Forbes",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "2万卡国产GPU集群落地",
+     "title_en": "20,000-GPU domestic cluster deployed",
+     "summary_zh": "一个2万卡的国产GPU集群已落地点亮，将用于大模型训练。",
+     "summary_en": "A 20,000-card domestic GPU cluster has been deployed and powered on for large-model training.",
+     "links": [
+      {
+       "url": "https://m.zhidx.com/p/617726.html",
+       "label_zh": "智东西",
+       "label_en": "智东西",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "谢志峰谈存储芯片与中美芯片",
+     "title_en": "Xie Zhifeng on memory chips, US-China",
+     "summary_zh": "中芯国际联合创始人谢志峰称存储芯片处于超级周期、没有泡沫，并预测2032年中美芯片产业将并驾齐驱。",
+     "summary_en": "SMIC co-founder Xie Zhifeng said memory chips are in a super cycle with no bubble, predicting US and Chinese chip industries will be on par by 2032.",
+     "links": [
+      {
+       "url": "https://www.21jingji.com/article/20261206/herald/1862a55bd775c75f8429700896131953.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chnfund.com/article/ARc7dc2463-72b6-2822-4a5c-3a255c770956",
+       "label_zh": "中国基金报",
+       "label_en": "中国基金报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "2026中国人工智能大会成都开幕",
+     "title_en": "2026 China AI Conference opens in Chengdu",
+     "summary_zh": "2026中国人工智能大会暨全国人工智能学院院长年会在四川成都开幕。",
+     "summary_en": "The 2026 China AI Conference and national AI school deans' annual meeting opened in Chengdu, Sichuan.",
+     "links": [
+      {
+       "url": "https://www.stdaily.com/web/gdxw/2026-12/06/content_625336.html",
+       "label_zh": "中国科技网",
+       "label_en": "中国科技网",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VcHhPX0E1NFk1THBMLTFEamh2X3BPQnI5UVRGQURfMHFGd2UyUUhRRDhwa1hKYnZ4YkxjSlM3Q2ZkVDQzOHhQS0ppX0c5aW5iV1pib0tULUFfMDhpWkxEWlZuWUg4VnF5Tm5PRw?oc=5",
+       "label_zh": "中华网",
+       "label_en": "中华网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "AI赋能中小企业全国行启动",
+     "title_en": "AI empowerment tour for SMEs launched",
+     "summary_zh": "人工智能赋能中小企业全国行启动，拟服务超2万家企业，多地也在推动AI助力产业升级。",
+     "summary_en": "A national AI empowerment tour for small and medium enterprises launched, aiming to serve over 20,000 firms, as localities push AI-driven industrial upgrading.",
+     "links": [
+      {
+       "url": "https://news.ruc.edu.cn/2129019359821246466.html",
+       "label_zh": "人大新闻网",
+       "label_en": "人大新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "http://paper.ce.cn/pc/content/202612/06/content_343014.html",
+       "label_zh": "中国经济网",
+       "label_en": "中国经济网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.hubei.gov.cn/szyw/202612/t20261206_6141326.shtml",
+       "label_zh": "湖北省人民政府",
+       "label_en": "湖北省人民政府",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美联储将公布利率决议",
+     "title_en": "Fed set to announce rate decision",
+     "summary_zh": "美联储即将公布利率决议，市场普遍预期12月加息几乎确定，并关注其对全球股市的影响。",
+     "summary_en": "The Federal Reserve is set to announce its rate decision, with markets seeing a December hike as almost certain and watching the impact on global stocks.",
+     "links": [
+      {
+       "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nasdaq.com/articles/federal-reserve-december-rate-hike-looks-almost-certain-heres-how-im-investing-through-it",
+       "label_zh": "Nasdaq",
+       "label_en": "Nasdaq",
+       "side": "us"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E5%B0%86%E5%85%AC%E5%B8%83%E5%88%A9%E7%8E%87%E5%86%B3%E8%AE%AE&t=31&band_rank=2&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "日本央行拟加息至1.5%左右",
+     "title_en": "BOJ to raise rates to about 1.5%",
+     "summary_zh": "据共同网独家报道，日本央行将决定加息至1.5%左右。",
+     "summary_en": "Japan's central bank will decide to raise interest rates to around 1.5%, Kyodo News reported exclusively.",
+     "links": [
+      {
+       "url": "https://china.kyodonews.net/articles/-/19254",
+       "label_zh": "共同网",
+       "label_en": "共同网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "印度通胀破6%央行加息50基点",
+     "title_en": "India inflation tops 6%, RBI hikes 50bp",
+     "summary_zh": "印度通胀突破6%阈值，央行一次性加息50个基点，超出市场预期。",
+     "summary_en": "India's inflation breached the 6% threshold, prompting the central bank to raise rates by 50 basis points in a move that exceeded expectations.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2552987",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "法拉第未来被纳斯达克通知退市",
+     "title_en": "Faraday Future gets Nasdaq delisting notice",
+     "summary_zh": "法拉第未来被纳斯达克通知退市。",
+     "summary_en": "Faraday Future received a delisting notice from Nasdaq.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82%23&t=31&band_rank=4&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国银行交通银行拟大额分红",
+     "title_en": "Bank of China, BoCom plan big dividends",
+     "summary_zh": "中国银行、交通银行宣布大额分红计划，中国银行2026年半年度A股派现合计383.43亿元。",
+     "summary_en": "Bank of China and Bank of Communications announced large dividend plans, with Bank of China's 2026 interim A-share payout totaling 38.343 billion yuan.",
+     "links": [
+      {
+       "url": "http://www.21jingji.com/article/20261206/herald/4e3a5766cbdaaa02948887a420c9cb6e.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://finance.stockstar.com/IG2026120600007545.shtml",
+       "label_zh": "证券之星",
+       "label_en": "证券之星",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "美方称中国测试太空武器",
+     "title_en": "US says China tested space weapon",
+     "summary_zh": "美国官员称中国在10月测试了一种太空武器，美太平洋司令帕帕罗称此举构成挑战。",
+     "summary_en": "US officials said China tested a space-based weapon in October, with US Pacific commander Paparo calling it a challenge.",
+     "links": [
+      {
+       "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.reuters.com/business/aerospace-defense/chinas-brazen-weapon-test-lifts-veil-space-warfare-us-admiral-says-2026-12-05/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普威胁对未赴美设厂企业征300%关税",
+     "title_en": "Trump threatens 300% tariff on non-US factories",
+     "summary_zh": "特朗普表示，不赴美设厂的企业恐面临300%的关税，相关表态也波及新加坡等国。",
+     "summary_en": "Trump said companies that do not build factories in the US could face 300% tariffs, with the remarks also affecting countries such as Singapore.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E8%B5%B4%E7%BE%8E%E8%AE%BE%E5%8E%82%E4%BC%81%E4%B8%9A%E6%81%90%E9%9D%A2%E4%B8%B4300-%E7%9A%84%E5%85%B3%E7%A8%8E",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://newswav.com/article/%E7%89%B9%E6%9C%97%E6%99%AE%E5%86%8D%E6%8C%A5%E5%85%B3%E7%A8%8E%E5%A4%A7%E6%A3%92-%E6%9C%AA%E8%B5%B4%E7%BE%8E%E8%AE%BE%E5%8E%82%E6%81%90%E9%81%AD300-%E9%87%8D%E7%A8%8E-A2612_VZSiKL",
+       "label_zh": "Newswav",
+       "label_en": "Newswav",
+       "side": "cn"
+      },
+      {
+       "url": "https://m.sohu.com/a/1111086252_121455372?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+       "label_zh": "Sohu",
+       "label_en": "Sohu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国将对进口无人机及零部件征关税",
+     "title_en": "US to impose tariffs on imported drones",
+     "summary_zh": "美国将对进口无人机及零部件征收高达100%的关税。",
+     "summary_en": "The US will impose tariffs of up to 100% on imported drones and their components.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2454005",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "伊朗称与美战争仍不稳定",
+     "title_en": "Iran says war with US remains volatile",
+     "summary_zh": "伊朗表示与美国的战争仍不稳定，多哈论坛上各国领导人对局势表达不满。",
+     "summary_en": "Iran said its war with the US remains volatile, as leaders at the Doha Forum voiced frustration over the situation.",
+     "links": [
+      {
+       "url": "https://eaworldview.com/2026/12/us-war-on-iran-trump-administration-split/",
+       "label_zh": "EA WorldView",
+       "label_en": "EA WorldView",
+       "side": "us"
+      },
+      {
+       "url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
+       "label_zh": "France 24",
+       "label_en": "France 24",
+       "side": "us"
+      },
+      {
+       "url": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856",
+       "label_zh": "AP News",
+       "label_en": "AP News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "朝中峰会谈双边关系",
+     "title_en": "North Korea, China summit on ties",
+     "summary_zh": "朝鲜称朝中峰会总结了双边关系中最重要的一年。",
+     "summary_en": "North Korea said its summit with China concluded the most significant year in bilateral ties.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/north-korea-says-china-summit-concludes-most-significant-year-bilateral-ties-2026-12-06/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "纽约华人厨师遇袭身亡引游行",
+     "title_en": "NYC march after Chinese chef's subway death",
+     "summary_zh": "纽约华裔厨师梁杰财在地铁遭殴打后身亡，数千民众游行悼念并要求伸张正义，华人社区已为其募集300万元。",
+     "summary_en": "Chinese chef Liang Jiecai died after being attacked in a New York subway; thousands marched to demand justice, and the Chinese community has raised 3 million yuan for him.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/OHxz25pABAo",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/KnLtlCTr_kE",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "马航MH370失联12年后重启搜寻",
+     "title_en": "MH370 search to restart after 12 years",
+     "summary_zh": "马航MH370失联12年后重启搜寻，搜寻公司签署了4.7亿元对赌协议。",
+     "summary_en": "The search for Malaysia Airlines Flight MH370 is restarting 12 years after it disappeared, with the search firm signing a 470-million-yuan bet agreement.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2783764",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E6%90%9C%E5%AF%BB%E5%85%AC%E5%8F%B8%E7%AD%BE4.7%E4%BA%BF%E5%AF%B9%E8%B5%8C%E5%8D%8F%E8%AE%AE%23&t=31&band_rank=10&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "北京迎今冬首场降雪",
+     "title_en": "Beijing gets first snow of winter",
+     "summary_zh": "北京城区迎来今冬首场降雪，西北部出现暴雪，傍晚至夜间降雪将变大。",
+     "summary_en": "Beijing saw its first snow of the winter, with blizzards in the northwest and snowfall expected to intensify from evening into night.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112887395834263420",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2784113",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%8C%97%E4%BA%AC%E8%A5%BF%E5%8C%97%E9%83%A8%E6%9A%B4%E9%9B%AA%23&t=31&band_rank=8&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中小学幼儿园全面设护学岗",
+     "title_en": "Police posts set at all schools",
+     "summary_zh": "教育部宣布中小学幼儿园全面设置公安机关护学岗，警力是否足够支撑引发讨论。",
+     "summary_en": "The Education Ministry announced police-run safety posts at all primary and kindergarten schools, raising questions over whether police resources can support it.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112344261580670145",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "沈海高速隧道车祸致26人遇难",
+     "title_en": "Tunnel crash kills 26 in Fujian",
+     "summary_zh": "沈海高速宁德福鼎段吉坑隧道内货车起火，造成26人遇难，隧道消防难点引发关注。",
+     "summary_en": "A truck fire in Jikeng tunnel on the Shenhai Expressway in Fuding, Ningde, killed 26 people, spotlighting tunnel firefighting challenges.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112573170251329924",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E9%9A%A7%E9%81%93%E6%B6%88%E9%98%B2%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E9%9A%BE%E7%82%B9",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "胡德堡枪手被军事枪决",
+     "title_en": "Fort Hood shooter executed by firing squad",
+     "summary_zh": "美国陆军宣布，2009年胡德堡枪击案凶手尼达尔·哈桑已被军事行刑队执行死刑。",
+     "summary_en": "The US Army announced that Nidal Hasan, the 2009 Fort Hood shooter, was executed by military firing squad.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=rHHb9Y5erC0",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=EUEcxbL1hp4",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/wER-m5NUwKk",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普任命华尔兹为白宫新闻秘书",
+     "title_en": "Trump names Waltz White House press secretary",
+     "summary_zh": "特朗普宣布任命前国安事务助理、现任驻联合国大使华尔兹为白宫新闻秘书，明年1月1日上任。",
+     "summary_en": "Trump announced that Mike Waltz, former national security adviser and current UN ambassador, will become White House press secretary on Jan. 1.",
+     "links": [
+      {
+       "url": "https://international.caixin.com/2026-12-06/102512234.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+       "label_zh": "NPR",
+       "label_en": "NPR",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "博尔顿被判6个月监禁",
+     "title_en": "John Bolton sentenced to 6 months",
+     "summary_zh": "特朗普前国家安全顾问约翰·博尔顿被判处6个月监禁。",
+     "summary_en": "John Bolton, Trump's former national security adviser, was sentenced to six months in prison.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/LxRPd-JMGkk",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "多州发布龙卷风警报",
+     "title_en": "Tornado watches issued across states",
+     "summary_zh": "美国多个州发布龙卷风警报，风暴追逐者拍到龙卷风触地画面。",
+     "summary_en": "Tornado watches were issued across several US states, with a storm chaser capturing video of a tornado touching down.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/sVG4mF4_QVQ",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "德州男子因邮轮杀妻被起诉",
+     "title_en": "Texas man indicted in cruise ship killing",
+     "summary_zh": "大陪审团以一级谋杀罪起诉德州男子杰森·沃特福德，其被控在邮轮上杀害妻子。",
+     "summary_en": "A grand jury indicted Texas man Jason Watford on first-degree murder charges in the killing of his wife aboard a cruise ship.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/SkA9SxjEw94",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "北京迎今冬首场降雪",
+    "en": "Beijing's first snow of winter",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2784113",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜",
+    "platforms_en": "Douyin, Weibo, Zhihu"
+   },
+   {
+    "zh": "马航MH370失联12年后重启搜寻",
+    "en": "MH370 search restarts after 12 years",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2783764",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "纽约华人社区为梁杰才募集300万元",
+    "en": "NY Chinese community raises 3 million yuan for Liang",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E7%A4%BE%E5%8C%BA%E5%B7%B2%E4%B8%BA%E6%A2%81%E6%9D%B0%E6%89%8D%E5%8B%9F%E9%9B%86300%E4%B8%87%E5%85%83%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "美联储将公布利率决议",
+    "en": "Fed to announce rate decision",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E5%B0%86%E5%85%AC%E5%B8%83%E5%88%A9%E7%8E%87%E5%86%B3%E8%AE%AE&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "法拉第未来被纳斯达克通知退市",
+    "en": "Faraday Future gets Nasdaq delisting notice",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82%23&t=31&band_rank=4&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "美好星期天",
+    "en": "Good Sunday",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Good%20Sunday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "亚裔",
+    "en": "Asians",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Asians",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "威廉与艾斯特演唱会第二天",
+    "en": "WilliamEst Concert D2",
+    "note_zh": "泰剧演员威廉与艾斯特的演唱会",
+    "note_en": "Concert by Thai actors William and Est",
+    "url": "https://x.com/search?q=%23WilliamEstConcertD2",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "威廉艾斯特统治全场",
+    "en": "WilliamEst Reign Together",
+    "note_zh": "威廉与艾斯特演唱会相关话题",
+    "note_en": "Related to the WilliamEst concert",
+    "url": "https://x.com/search?q=WILLIAMEST%20REIGN%20TOGETHER",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "加州大学洛杉矶分校",
+    "en": "UCLA",
+    "note_zh": "加州大学洛杉矶分校",
+    "note_en": "University of California, Los Angeles",
+    "url": "https://x.com/search?q=UCLA",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "Niko1221/Strata",
+    "repo": "",
+    "url": "https://github.com/Niko1221/Strata",
+    "lang": "C++",
+    "desc_zh": "一键在消费级硬件上运行大模型的推理引擎",
+    "desc_en": "One-click inference engine for running large AI models on consumer hardware",
+    "metric_zh": "今天 +1,171 星",
+    "metric_en": "+1,171 stars today"
+   },
+   {
+    "name": "bitcoin/bitcoin",
+    "repo": "",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "lang": "C++",
+    "desc_zh": "比特币核心客户端集成与开发仓库",
+    "desc_en": "Bitcoin Core integration and staging repository",
+    "metric_zh": "今天 +276 星",
+    "metric_en": "+276 stars today"
+   },
+   {
+    "name": "andrewyng/openworker",
+    "repo": "",
+    "url": "https://github.com/andrewyng/openworker",
+    "lang": "Python",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "今天 +423 星",
+    "metric_en": "+423 stars today"
+   },
+   {
+    "name": "jundot/omlx",
+    "repo": "",
+    "url": "https://github.com/jundot/omlx",
+    "lang": "Python",
+    "desc_zh": "苹果芯片LLM推理服务器，菜单栏管理",
+    "desc_en": "LLM inference server for Apple Silicon, managed from the macOS menu bar",
+    "metric_zh": "今天 +307 星",
+    "metric_en": "+307 stars today"
+   },
+   {
+    "name": "Infisical/infisical",
+    "repo": "",
+    "url": "https://github.com/Infisical/infisical",
+    "lang": "TypeScript",
+    "desc_zh": "开源密钥、证书与访问权限管理平台",
+    "desc_en": "Open-source platform for securing secrets, certificates, and access",
+    "metric_zh": "今天 +702 星",
+    "metric_en": "+702 stars today"
+   },
+   {
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "repo": "",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "lang": "TypeScript",
+    "desc_zh": "供编程智能体使用的Chrome开发者工具",
+    "desc_en": "Chrome DevTools for coding agents",
+    "metric_zh": "今天 +405 星",
+    "metric_en": "+405 stars today"
+   },
+   {
+    "name": "debpalash/VoiceStudio",
+    "repo": "",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "lang": "Python",
+    "desc_zh": "本地开源语音克隆与转录工具",
+    "desc_en": "Fully local open-source voice cloning, dubbing, and transcription tool",
+    "metric_zh": "今天 +756 星",
+    "metric_en": "+756 stars today"
+   },
+   {
+    "name": "RinDig/icm-architect",
+    "repo": "",
+    "url": "https://github.com/RinDig/icm-architect",
+    "lang": "Python",
+    "desc_zh": "智能体技能：把流程设计成文件夹工作区",
+    "desc_en": "Agent skill that turns a process into a folder-based workspace",
+    "metric_zh": "今天 +2,810 星",
+    "metric_en": "+2,810 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "wrong-nebula/forma",
+    "repo": "",
+    "url": "https://github.com/wrong-nebula/forma",
+    "lang": "Rust",
+    "desc_zh": "面向AI智能体的纯Rust无头3D建模引擎",
+    "desc_en": "Pure-Rust headless 3D modeling engine for AI agents",
+    "metric_zh": "10,637 星",
+    "metric_en": "10,637 stars"
+   },
+   {
+    "name": "mxhm11cr/WSM",
+    "repo": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "lang": "C++",
+    "desc_zh": "在Windows桌面上运行macOS应用",
+    "desc_en": "Run macOS applications on the Windows desktop",
+    "metric_zh": "4,028 星",
+    "metric_en": "4,028 stars"
+   },
+   {
+    "name": "gamingwithhomie/larp",
+    "repo": "",
+    "url": "https://github.com/gamingwithhomie/larp",
+    "lang": "HLSL",
+    "desc_zh": "Xbox Series转Windows的D3D12兼容层源码",
+    "desc_en": "D3D12 compatibility layer source for running Xbox Series games on Windows",
+    "metric_zh": "3,813 星",
+    "metric_en": "3,813 stars"
+   },
+   {
+    "name": "openai/mcpfs",
+    "repo": "",
+    "url": "https://github.com/openai/mcpfs",
+    "lang": "Rust",
+    "desc_zh": "MCP文件系统工具",
+    "desc_en": "MCP filesystem tools",
+    "metric_zh": "2,185 星",
+    "metric_en": "2,185 stars"
+   },
+   {
+    "name": "luka0x12/Lyra",
+    "repo": "",
+    "url": "https://github.com/luka0x12/Lyra",
+    "lang": "Python",
+    "desc_zh": "单张3060 Ti从零训练的小型Transformer",
+    "desc_en": "Small Transformer trained from scratch on a single RTX 3060 Ti",
+    "metric_zh": "1,682 星",
+    "metric_en": "1,682 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI调用多种模型生成AI视频",
+    "desc_en": "Generate AI videos with many models via CLI",
+    "metric_zh": "本周 30,400 次安装",
+    "metric_en": "30,400 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并逐步校验",
+    "desc_en": "Rewrite your app in Rust piece by piece, verified at each step",
+    "metric_zh": "14,536 星",
+    "metric_en": "14,536 stars"
+   },
+   {
+    "name": "erkamyaman/unslop-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "lang": "JavaScript",
+    "desc_zh": "智能体技能：找出并修复AI感UI",
+    "desc_en": "Agent skill that finds and fixes AI-looking UI and UX",
+    "metric_zh": "3,128 星",
+    "metric_en": "3,128 stars"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "lang": "",
+    "desc_zh": "设计移动应用界面并实现为代码",
+    "desc_en": "Design mobile app screens and implement them in code",
+    "metric_zh": "本周 16,300 次安装",
+    "metric_en": "16,300 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的5%代码移植到Rust并验证",
+    "desc_en": "Port only the slow 5% of your app to Rust and verify it",
+    "metric_zh": "6,747 星",
+    "metric_en": "6,747 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 284,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 36,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
