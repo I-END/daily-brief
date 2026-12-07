@@ -1,0 +1,887 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T08:49:54-05:00",
+ "must_know": [
+  {
+   "zh": "纽约华裔厨师梁杰财地铁遇袭身亡，数千人游行，特朗普同意向家属发放签证。",
+   "en": "Chinese-American chef Jacky Liang died after a NYC subway beating; thousands marched and Trump agreed to grant visas to his family.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.shangbaoindonesia.com/read/2026/12/07/berita-luar-negeri-1796648938"
+  },
+  {
+   "zh": "中央政治局会议定调2027年经济，重申支持股市并软化楼市措辞。",
+   "en": "The Politburo meeting set the 2027 economic tone, reaffirming stock market support and softening housing language.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://finance.caixin.com/2026-12-07/102512947.html"
+  },
+  {
+   "zh": "特朗普下令美国政府切断与Anthropic的关系，赫格塞思称供应链存在风险。",
+   "en": "Trump ordered the US government to cut ties with Anthropic, with Hegseth citing supply chain risk.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://abcnews.com/Politics/anthropic-latest-pentagon-contract-bar-ai-autonomous-weapons/story?id=130558898"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "特朗普政府切断与Anthropic关系",
+     "title_en": "Trump orders government to cut ties with Anthropic",
+     "summary_zh": "特朗普下令美国政府切断与Anthropic的关系，赫格塞思称供应链存在风险；另有报道称AI领袖签署自我监管“宪法”。",
+     "summary_en": "Trump ordered the US government to cut ties with Anthropic, with Hegseth citing supply chain risk; separately, Trump said AI leaders signed a self-policing 'constitution'.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Politics/anthropic-latest-pentagon-contract-bar-ai-autonomous-weapons/story?id=130558898",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.washingtontimes.com/news/2026/dec/6/anthropic-proves-big-tech-say-no-china/",
+       "label_zh": "Washington Times",
+       "label_en": "Washington Times",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI称已证伪庞加莱猜想",
+     "title_en": "OpenAI claims it disproved Poincare conjecture",
+     "summary_zh": "B站热榜显示OpenAI称已证伪庞加莱猜想，相关话题还提到450万行匿名代码证明某数学难题。",
+     "summary_en": "Bilibili trending says OpenAI claimed to have disproved the Poincare conjecture, with related discussion of 4.5 million lines of anonymous code proving a math problem.",
+     "links": [
+      {
+       "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E5%B7%B2%E8%AF%81%E4%BC%AA%E5%BA%9E%E5%8A%A0%E8%8E%B1%E7%8C%9C%E6%83%B3",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国团队揭示大模型“情绪地图”",
+     "title_en": "Chinese team finds AI models form 'emotion maps'",
+     "summary_zh": "中国科学家发现大模型可自发形成类人“情绪地图”，引发AI能否理解喜怒哀乐的讨论。",
+     "summary_en": "Chinese scientists found large models can spontaneously form human-like 'emotion maps', sparking debate on whether AI can understand feelings.",
+     "links": [
+      {
+       "url": "https://sti.xizang.gov.cn/xwdt/kjdt/202612/t20261207_572366.html",
+       "label_zh": "西藏自治区科学技术厅",
+       "label_en": "西藏自治区科学技术厅",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744498.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "台美合作调查芯片出口管控",
+     "title_en": "Taiwan, US probe chip export controls",
+     "summary_zh": "台湾正与美国合作调查并拟加强先进芯片出口管控，台北股市周一大跌超5%。",
+     "summary_en": "Taiwan is cooperating with the US on a probe and plans to tighten advanced chip export controls; Taipei stocks fell over 5% on Monday.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261207-%E5%8F%B0%E6%B9%BE%E6%AD%A3%E4%B8%8E%E7%BE%8E%E5%9B%BD%E5%B1%95%E5%BC%80%E5%90%88%E4%BD%9C%E8%B0%83%E6%9F%A5%E6%8B%9F%E5%8A%A0%E5%BC%BA%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E6%8E%A7%EF%BC%8C%E5%91%A8%E4%B8%80%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82%E5%A4%A7%E8%B7%8C%E8%B6%855",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "黄仁勋遭美参议院严厉质询",
+     "title_en": "Nvidia's Huang faces tough Senate questioning",
+     "summary_zh": "黄仁勋在美参议院遭严厉质询，美国对英伟达与中国关系的审查正在重塑芯片贸易。",
+     "summary_en": "Nvidia CEO Jensen Huang faced tough Senate questioning as US scrutiny of the company's China ties reshapes chip trade.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade",
+       "label_zh": "Semafor",
+       "label_en": "Semafor",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "政治局会议定调2027年经济",
+     "title_en": "Politburo meeting sets 2027 economic tone",
+     "summary_zh": "中央政治局会议定调2027年经济，重申支持股市、稳定楼市措辞软化，“稳市机制”首次进入年度经济部署。",
+     "summary_en": "The Politburo meeting set the 2027 economic tone, reaffirming stock market support while softening housing language; a 'market stabilization mechanism' entered annual planning for the first time.",
+     "links": [
+      {
+       "url": "https://finance.caixin.com/2026-12-07/102512947.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
+       "label_zh": "Bloomberg.com",
+       "label_en": "Bloomberg.com",
+       "side": "us"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744409.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "社保基金股票投资上限提至40%",
+     "title_en": "Social security fund stock cap raised to 40%",
+     "summary_zh": "财政部、人社部将适时报请国务院调整全国社保基金投资范围和比例，股票投资上限提高至40%。",
+     "summary_en": "The finance and human resources ministries will seek State Council approval to adjust the national social security fund's investment scope and ratio, raising the stock cap to 40%.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612073948991240.html",
+       "label_zh": "东方财富网",
+       "label_en": "东方财富网",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E4%B8%8A%E9%99%9040%25&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "英伟达财报与美联储会议前股市下跌",
+     "title_en": "Stocks fall before Nvidia earnings, Fed meeting",
+     "summary_zh": "英伟达财报和美联储会议前美股下跌，科技股走低；市场预计美联储本周加息，后续路径不明。",
+     "summary_en": "US stocks fell ahead of Nvidia earnings and the Fed meeting, with tech shares sliding; the Fed is expected to raise rates this week with an unclear next move.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/",
+       "label_zh": "Investor's Business Daily",
+       "label_en": "Investor's Business Daily",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美股启动23小时交易机制",
+     "title_en": "US stocks begin 23-hour trading",
+     "summary_zh": "纳斯达克启动每周五天、每天23小时交易机制，与A股交易时段重合约3.5小时。",
+     "summary_en": "Nasdaq launched 23-hour trading five days a week, overlapping about 3.5 hours with A-share trading.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/Fc39-FtCvPc",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2113199512382615940",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "日本央行拟加息 央行增持黄金",
+     "title_en": "BOJ to hike; China adds gold for 25th month",
+     "summary_zh": "日本央行将决定加息至1.5%左右；中国央行连续第25个月增持黄金，11月买入量减少。",
+     "summary_en": "The Bank of Japan will decide to raise rates to about 1.5%; China's central bank added gold for a 25th straight month, buying less in November.",
+     "links": [
+      {
+       "url": "https://china.kyodonews.net/articles/-/19254",
+       "label_zh": "共同网",
+       "label_en": "共同网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bjnews.com.cn/detail/1796647503129139.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "纽约华裔厨师遇袭身亡引抗议",
+     "title_en": "NYC Chinese chef's death sparks protests",
+     "summary_zh": "纽约华裔厨师梁杰财在地铁遭青少年殴打后身亡，数千人游行抗议；特朗普称可帮纽约摆脱犯罪，并同意向家属发放签证。",
+     "summary_en": "Chinese-American chef Jacky Liang died after being beaten by teens in a NYC subway; thousands marched in protest. Trump offered to help NYC with crime and agreed to grant visas to the family.",
+     "links": [
+      {
+       "url": "https://www.shangbaoindonesia.com/read/2026/12/07/berita-luar-negeri-1796648938",
+       "label_zh": "Shangbao Indonesia",
+       "label_en": "Shangbao Indonesia",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3377144/beijing-urges-us-severely-punish-killers-chinese-chef-jacky-liang",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=SMdLdLYBWlk",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "珠海航展展示中国军力",
+     "title_en": "Zhuhai air show showcases China's military",
+     "summary_zh": "第十六届中国航展在珠海举行，中国展示新型军事装备，天山发动机首次亮相，八一飞行表演队献技。",
+     "summary_en": "The 16th China International Aviation and Aerospace Exhibition opened in Zhuhai, showcasing new military hardware, the debut of the Tianshan engine and the Bayi aerobatic team.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/chinas-air-force-enters-new-era-with-more-abundant-complete-systems-commander-2026-12-07/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/1R6zZ54HOro",
+       "label_zh": "YouTube · CGTN",
+       "label_en": "YouTube · CGTN",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/kwucnEr9JcM",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美称中国试射太空武器",
+     "title_en": "US says China tested space weapon",
+     "summary_zh": "美国高级官员称中国首次试射可从轨道拦截导弹的太空武器；中美俄将讨论降低核风险。",
+     "summary_en": "A top US official said China tested a space weapon that can intercept missiles from orbit for the first time; China, Russia and the US will discuss nuclear risk reduction.",
+     "links": [
+      {
+       "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.armscontrol.org/act/2026-12/news/china-russia-us-discuss-nuclear-risk-reduction",
+       "label_zh": "Arms Control Association",
+       "label_en": "Arms Control Association",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "外交部回应菲日相关问题",
+     "title_en": "China responds to Philippines, Japan issues",
+     "summary_zh": "外交部要求菲方停止挑衅滋扰，并就中国籍男子在日本推人坠轨致死表示遗憾，提醒警惕日方个别人挑动仇恨。",
+     "summary_en": "China's foreign ministry urged the Philippines to stop provocations and expressed regret over a Chinese man pushing someone onto tracks in Japan, warning against inciting hatred.",
+     "links": [
+      {
+       "url": "https://www.news.cn/20261207/e6fc6b25b0504374a8eb59115591b990/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "http://cn.chinadaily.com.cn/a/202612/07/WS6b1691bae4b0e14252fcfe43.html",
+       "label_zh": "中国日报网",
+       "label_en": "中国日报网",
+       "side": "cn"
+      },
+      {
+       "url": "https://world.gmw.cn/2026-12/07/content_39143056.htm",
+       "label_zh": "光明网",
+       "label_en": "光明网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄乌战事持续 莫斯科遭无人机袭击",
+     "title_en": "Ukraine war continues; Moscow hit by drones",
+     "summary_zh": "俄罗斯称莫斯科遭484架无人机大规模袭击，大部分被远距离摧毁；泽连斯基出席伦敦克里米亚平台峰会。",
+     "summary_en": "Russia said Moscow was hit by a large-scale attack of 484 drones, most destroyed at long range; Zelenskiy attended the Crimea Platform summit in London.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/YD96IGpVXB4",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=bvP2y84j9b0",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2113176677236990160",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "张国清兼任上海市委书记",
+     "title_en": "Zhang Guoqing concurrently Shanghai party chief",
+     "summary_zh": "张国清同志兼任上海市委书记，相关消息在多个平台登上热榜。",
+     "summary_en": "Zhang Guoqing has concurrently been appointed Shanghai party secretary, trending across multiple platforms.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2786898",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%9B%BD%E6%B8%85%E5%90%8C%E5%BF%97%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%23&t=31&band_rank=14&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E5%BC%A0%E5%9B%BD%E6%B8%85%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国天眼付费参观事件15人被处理",
+     "title_en": "15 punished over FAST paid-visit incident",
+     "summary_zh": "中国天眼付费参观事件中15人被处理，相关话题登上微博热搜。",
+     "summary_en": "Fifteen people were punished over a paid-visit incident at the FAST radio telescope, trending on Weibo.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%A4%A9%E7%9C%BC%E4%BB%98%E8%B4%B9%E5%8F%82%E8%A7%82%E4%BA%8B%E4%BB%B615%E4%BA%BA%E8%A2%AB%E5%A4%84%E7%90%86%23&t=31&band_rank=2&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "福建隧道火灾致26死",
+     "title_en": "Fujian tunnel fire kills 26",
+     "summary_zh": "福建一条高速公路隧道发生火灾，造成26人死亡，起因是货车轮胎起火，司机弃车逃离。",
+     "summary_en": "A fire in a Fujian highway tunnel killed 26 people after a truck's tires caught fire and the driver fled the vehicle.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/oUyYQ31M17g",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E5%AE%A2%E8%BD%A6%E5%8F%B8%E6%9C%BA%E4%BC%9A%E6%8B%85%E8%B4%A3%E5%90%97",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "国家数据集团发布严正声明",
+     "title_en": "National Data Group issues solemn statement",
+     "summary_zh": "国家数据集团发布严正声明，相关话题登上抖音热榜。",
+     "summary_en": "National Data Group issued a solemn statement, trending on Douyin.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2784922",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "马拉松选手向志愿者喷吐口水被罚",
+     "title_en": "Marathon runner penalized for spitting at volunteer",
+     "summary_zh": "一名马拉松选手因向志愿者喷吐口水被处罚，事件登上抖音热榜。",
+     "summary_en": "A marathon runner was penalized for spitting at a volunteer, trending on Douyin.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2785214",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "舒默宣布不再寻求连任",
+     "title_en": "Schumer won't seek reelection in 2028",
+     "summary_zh": "参议院民主党领袖舒默表示2028年不再寻求连任，CNN分析人士讨论AOC能否接替其位置。",
+     "summary_en": "Senate Democratic leader Chuck Schumer said he won't seek reelection in 2028; CNN analysts discussed whether AOC could succeed him.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=nSPtY-W3FYA",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=YSDeb7cxXZc",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫用TikTok和解金建拱门",
+     "title_en": "White House uses TikTok settlement for arch",
+     "summary_zh": "报道称特朗普政府动用3亿美元TikTok和解金，为华盛顿的拱门等改造项目出资。",
+     "summary_en": "Reports say the Trump administration is tapping a $300 million TikTok settlement to fund the D.C. arch and other makeover projects.",
+     "links": [
+      {
+       "url": "https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/",
+       "label_zh": "The Washington Post",
+       "label_en": "The Washington Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cnn.com/2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects",
+       "label_zh": "CNN",
+       "label_en": "CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普任命沃尔兹为白宫新闻秘书",
+     "title_en": "Trump names Waltz White House press secretary",
+     "summary_zh": "特朗普任命迈克尔·沃尔兹为下一任白宫新闻秘书，新任发言人表示准备“清理”部分媒体。",
+     "summary_en": "Trump named Michael Waltz as the next White House press secretary; the new spokesperson said he is ready to 'clean up' some media.",
+     "links": [
+      {
+       "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_07_911376.shtml",
+       "label_zh": "观察者网",
+       "label_en": "观察者网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nbcnews.com/video/shorts/trump-names-michael-waltz-as-next-white-house-press-secretary-274711621732",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.wsj.com/politics/five-things-to-know-about-mike-waltz-trumps-new-press-secretary-6820bb93",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国南部遭严重天气袭击",
+     "title_en": "Severe weather slams US South",
+     "summary_zh": "数十场龙卷风席卷美国南部五个州，造成破坏。",
+     "summary_en": "Dozens of tornadoes tore across five states in the US South, causing damage.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=38302PYWY9E",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普追授比莉·哈乐黛赦免",
+     "title_en": "Trump posthumously pardons Billie Holiday",
+     "summary_zh": "特朗普总统追授歌手比莉·哈乐黛赦免。",
+     "summary_en": "President Trump posthumously pardoned singer Billie Holiday.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/TitoROq2-vw",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "社保基金股票投资上限40%",
+    "en": "Social security fund stock cap 40%",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E4%B8%8A%E9%99%9040%25&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "中国天眼付费参观事件15人被处理",
+    "en": "15 punished over FAST paid visits",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%A4%A9%E7%9C%BC%E4%BB%98%E8%B4%B9%E5%8F%82%E8%A7%82%E4%BA%8B%E4%BB%B615%E4%BA%BA%E8%A2%AB%E5%A4%84%E7%90%86%23&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "张国清兼任上海市委书记",
+    "en": "Zhang Guoqing concurrently Shanghai party chief",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2786898",
+    "platforms_zh": "抖音热榜、微博热搜、B站热搜",
+    "platforms_en": "Douyin, Weibo, Bilibili"
+   },
+   {
+    "zh": "华人厨师遇袭身亡后续",
+    "en": "Chinese chef attack aftermath",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%AE%B4%E6%89%93%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%8412%E5%B2%81%E5%B0%91%E5%B9%B4%E4%BB%8A%E5%B9%B4%E5%B7%B2%E8%A2%AB%E6%8D%95%E5%85%AD%E6%AC%A1%23&t=31&band_rank=7&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "A股定心丸与英伟达华为对比",
+    "en": "A-share reassurance; Nvidia vs Huawei",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E5%AE%9A%E5%BF%83%E4%B8%B8%E6%9D%A5%E4%BA%86%23&t=31&band_rank=4&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "珍珠港",
+    "en": "Pearl Harbor",
+    "note_zh": "珍珠港事件纪念日",
+    "note_en": "Pearl Harbor remembrance day",
+    "url": "https://x.com/search?q=Pearl%20Harbor",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "特斯拉与SpaceX",
+    "en": "Tesla and SpaceX",
+    "note_zh": "合并讨论终止",
+    "note_en": "Merger talks ended",
+    "url": "https://x.com/search?q=Tesla%20and%20SpaceX",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "周一励志",
+    "en": "Monday motivation",
+    "note_zh": "周一话题标签",
+    "note_en": "Monday hashtags",
+    "url": "https://x.com/search?q=Good%20Monday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "蜘蛛侠：超越宇宙",
+    "en": "Spider-Man: Beyond the Spider-Verse",
+    "note_zh": "动画电影预告",
+    "note_en": "Animated film trailer",
+    "url": "https://x.com/search?q=Beyond%20the%20Spider-Verse",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Tim Sweeney",
+    "en": "Tim Sweeney",
+    "note_zh": "Epic Games首席执行官",
+    "note_en": "Epic Games CEO",
+    "url": "https://x.com/search?q=Tim%20Sweeney",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "RinDig/icm-architect",
+    "repo": "",
+    "url": "https://github.com/RinDig/icm-architect",
+    "lang": "Python",
+    "desc_zh": "将流程或想法设计成智能体文件夹架构",
+    "desc_en": "Designs processes or ideas into an agent folder architecture",
+    "metric_zh": "今天 +1,292 星",
+    "metric_en": "+1,292 stars today"
+   },
+   {
+    "name": "Niko1221/Strata",
+    "repo": "",
+    "url": "https://github.com/Niko1221/Strata",
+    "lang": "C++",
+    "desc_zh": "在消费级硬件上一键运行大型AI模型",
+    "desc_en": "Runs large AI models on consumer hardware with one-click install",
+    "metric_zh": "今天 +2,847 星",
+    "metric_en": "+2,847 stars today"
+   },
+   {
+    "name": "bitcoin/bitcoin",
+    "repo": "",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "lang": "C++",
+    "desc_zh": "比特币核心客户端代码库",
+    "desc_en": "Bitcoin Core integration and staging codebase",
+    "metric_zh": "今天 +573 星",
+    "metric_en": "+573 stars today"
+   },
+   {
+    "name": "thesysdev/openui",
+    "repo": "",
+    "url": "https://github.com/thesysdev/openui",
+    "lang": "TypeScript",
+    "desc_zh": "生成式UI的开放标准",
+    "desc_en": "Open standard for generative UI",
+    "metric_zh": "今天 +1,306 星",
+    "metric_en": "+1,306 stars today"
+   },
+   {
+    "name": "Infisical/infisical",
+    "repo": "",
+    "url": "https://github.com/Infisical/infisical",
+    "lang": "TypeScript",
+    "desc_zh": "开源密钥、证书与访问管理平台",
+    "desc_en": "Open-source platform for secrets, certificates, and access",
+    "metric_zh": "今天 +582 星",
+    "metric_en": "+582 stars today"
+   },
+   {
+    "name": "jesdga95/basalt",
+    "repo": "",
+    "url": "https://github.com/jesdga95/basalt",
+    "lang": "C++",
+    "desc_zh": "针对英伟达Blackwell优化的本地推理引擎",
+    "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
+    "metric_zh": "今天 +304 星",
+    "metric_en": "+304 stars today"
+   },
+   {
+    "name": "magnitudedev/magnitude",
+    "repo": "",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "lang": "Rust",
+    "desc_zh": "跨GPU、内存和SSD分摊模型的推理引擎",
+    "desc_en": "Inference engine spreading models across GPU, RAM, and SSD",
+    "metric_zh": "今天 +1,026 星",
+    "metric_en": "+1,026 stars today"
+   },
+   {
+    "name": "unslothai/unsloth",
+    "repo": "",
+    "url": "https://github.com/unslothai/unsloth",
+    "lang": "Python",
+    "desc_zh": "本地运行和训练大模型与扩散模型的界面",
+    "desc_en": "Local UI to run and train LLMs and diffusion models",
+    "metric_zh": "今天 +483 星",
+    "metric_en": "+483 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "wrong-nebula/sculta",
+    "repo": "",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "lang": "Rust",
+    "desc_zh": "纯Rust无头Blender重写，供AI智能体使用",
+    "desc_en": "Pure-Rust headless Blender rewrite with CLI and MCP server",
+    "metric_zh": "12,245 星",
+    "metric_en": "12,245 stars"
+   },
+   {
+    "name": "larpcity/larp",
+    "repo": "",
+    "url": "https://github.com/larpcity/larp",
+    "lang": "HLSL",
+    "desc_zh": "Xbox Series到Windows的D3D12兼容层",
+    "desc_en": "Xbox Series to Windows D3D12 compatibility layer",
+    "metric_zh": "7,918 星",
+    "metric_en": "7,918 stars"
+   },
+   {
+    "name": "mxhm11cr/WSM",
+    "repo": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "lang": "C++",
+    "desc_zh": "在Windows桌面上运行macOS应用",
+    "desc_en": "Runs macOS applications on the Windows desktop",
+    "metric_zh": "4,810 星",
+    "metric_en": "4,810 stars"
+   },
+   {
+    "name": "openai/mcpfs",
+    "repo": "",
+    "url": "https://github.com/openai/mcpfs",
+    "lang": "Rust",
+    "desc_zh": "MCP文件系统工具",
+    "desc_en": "MCP filesystem tools",
+    "metric_zh": "2,832 星",
+    "metric_en": "2,832 stars"
+   },
+   {
+    "name": "luka0x12/Lyra",
+    "repo": "",
+    "url": "https://github.com/luka0x12/Lyra",
+    "lang": "Python",
+    "desc_zh": "单张RTX 3060 Ti从零训练的小型Transformer",
+    "desc_en": "326M-parameter Transformer trained from scratch on one RTX 3060 Ti",
+    "metric_zh": "1,781 星",
+    "metric_en": "1,781 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI调用40多种模型生成AI视频",
+    "desc_en": "Generates AI videos with 40+ models via CLI",
+    "metric_zh": "本周 29,400 次安装",
+    "metric_en": "29,400 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并对照原版验证",
+    "desc_en": "Rewrites apps in Rust piece by piece, checked against the original",
+    "metric_zh": "14,843 星",
+    "metric_en": "14,843 stars"
+   },
+   {
+    "name": "erkamyaman/unslop-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "lang": "JavaScript",
+    "desc_zh": "查找并修复AI感UI的智能体技能",
+    "desc_en": "Agent skill that finds and fixes AI-looking UI",
+    "metric_zh": "3,266 星",
+    "metric_en": "3,266 stars"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "lang": "",
+    "desc_zh": "设计移动应用界面并实现为代码",
+    "desc_en": "Designs mobile app screens and implements them in code",
+    "metric_zh": "本周 17,600 次安装",
+    "metric_en": "17,600 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的5%函数移植为Rust并验证",
+    "desc_en": "Ports only the slow 5% of functions to Rust and verifies",
+    "metric_zh": "6,916 星",
+    "metric_en": "6,916 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 282,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 37,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
