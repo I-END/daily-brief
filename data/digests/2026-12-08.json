@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T10:41:18-05:00",
+ "must_know": [
+  {
+   "zh": "纽约华裔厨师梁杰财遇袭身亡案持续发酵，嫌疑人被控谋杀，特朗普呼吁严惩。",
+   "en": "The killing of Chinese chef Liang Jiecai in New York draws outrage, with suspects charged and Trump demanding harsh punishment.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.voachinese.com/amp/president-trump-calls-teen-suspect-in-fatal-nyc-subway-attack-an-animal-demands-harsher-punishment-20261208/8232429.html"
+  },
+  {
+   "zh": "中共中央政治局开会定调2027年经济工作，强调扩大内需和就业优先。",
+   "en": "China's Politburo set 2027 economic priorities, stressing domestic demand and employment.",
+   "topic": "finance",
+   "index": 0,
+   "url": "http://www.chinapostnews.com.cn/html/2026/20261208/20261208_001/20261208_001_01_7965.html"
+  },
+  {
+   "zh": "美国众议员奥卡西奥-科尔特斯宣布2028年竞选参议员。",
+   "en": "US Rep. Alexandria Ocasio-Cortez announced a 2028 Senate run.",
+   "topic": "us",
+   "index": 0,
+   "url": "https://deadline.com/2026/12/aoc-senate-2028-1237244116/"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "阿里发布视频大模型HappyWan",
+     "title_en": "Alibaba launches HappyWan video model",
+     "summary_zh": "阿里巴巴发布新一代视频生成大模型HappyWan，在生成时长、参考能力和画面质感上有所提升，可生成最长45秒视频。",
+     "summary_en": "Alibaba released its new-generation video model HappyWan, with improvements in clip length, reference control and visual quality, generating clips up to 45 seconds.",
+     "links": [
+      {
+       "url": "https://www.scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2113536668644947148",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Gemini 4引入持久化KV缓存",
+     "title_en": "Gemini 4 adds persistent KV cache",
+     "summary_zh": "谷歌宣布Gemini 4引入SSD持久化KV缓存，称全球缓存未命中量减半，多种场景命中率提升超10%。",
+     "summary_en": "Google said Gemini 4 introduces SSD-persistent KV caching, halving global cache misses and lifting hit rates over 10% in many scenarios.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113539353624561171",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美方威胁对半导体加征关税",
+     "title_en": "US threatens semiconductor tariffs",
+     "summary_zh": "特朗普政府以最高300%关税施压半导体行业，商务部长卢特尼克称不在美国制造就需做好准备，三星、SK海力士面临两难。",
+     "summary_en": "The Trump administration is pressing chipmakers with tariff threats of up to 300%; Commerce Secretary Lutnick said firms not making chips in the US should be prepared, putting Samsung and SK Hynix in a bind.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2555787",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb=20260965327&cate=&mcate=",
+       "label_zh": "朝鮮日報中文版",
+       "label_en": "朝鮮日報中文版",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "欧盟将亚马逊微软云纳入监管",
+     "title_en": "EU brings cloud units under Big Tech law",
+     "summary_zh": "欧盟将亚马逊和微软的云业务纳入其大型科技公司监管法规。",
+     "summary_en": "The EU has brought Amazon's and Microsoft's cloud businesses under its Big Tech regulation.",
+     "links": [
+      {
+       "url": "https://www.politico.eu/article/eu-amazon-microsoft-cloud-big-tech-law/",
+       "label_zh": "POLITICO.eu",
+       "label_en": "POLITICO.eu",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "英伟达客户与中方机构接触引关注",
+     "title_en": "Nvidia customer tied to China spy agency",
+     "summary_zh": "报道称英伟达一家客户的高管与中国情报机构有接触；同时有消息称因中国限制，英伟达芯片卖家转向美国数据中心交易。",
+     "summary_en": "Executives at an Nvidia customer were in contact with China's spy agency, reports said, while chip sellers reportedly favor US data center deals as China curbs bite.",
+     "links": [
+      {
+       "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "政治局会议定调2027年经济工作",
+     "title_en": "Politburo sets 2027 economic priorities",
+     "summary_zh": "中共中央政治局召开会议分析研究2027年经济工作，强调把扩大内需战略和就业优先战略摆在突出位置，并部署楼市和资本市场稳市机制。",
+     "summary_en": "The CCP Politburo met to set 2027 economic priorities, stressing domestic demand and employment-first strategies, with follow-through on housing and capital-market stabilization.",
+     "links": [
+      {
+       "url": "http://www.chinapostnews.com.cn/html/2026/20261208/20261208_001/20261208_001_01_7965.html",
+       "label_zh": "中国邮政报",
+       "label_en": "中国邮政报",
+       "side": "cn"
+      },
+      {
+       "url": "https://fdc.rednet.cn/content/646056/90/16547307.html",
+       "label_zh": "红网",
+       "label_en": "红网",
+       "side": "cn"
+      },
+      {
+       "url": "https://stock.jrj.com.cn/2026/12/08203659420735.shtml",
+       "label_zh": "金融界",
+       "label_en": "金融界",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "前11月进出口增长 顺差达1.16万亿美元",
+     "title_en": "China trade surplus hits $1.16 trillion",
+     "summary_zh": "中国前11个月货物贸易进出口增长20.8%，贸易顺差扩大至1.16万亿美元，进口激增下顺差仍在扩大。",
+     "summary_en": "China's goods trade rose 20.8% in the first 11 months, with the surplus widening to $1.16 trillion even as imports surged.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113584817434580588",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2789387",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美联储召开年内最后一次议息会议",
+     "title_en": "Fed holds final rate meeting of 2026",
+     "summary_zh": "美联储举行为期两天的年内最后一次议息会议，点阵图受关注，市场担忧其可能成为股市的下一个风险。",
+     "summary_en": "The Fed meets for its final rate decision of 2026, with the dot plot in focus and some warning it could be the stock market's next big problem.",
+     "links": [
+      {
+       "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://global.morningstar.com/en-gb/economy/what-expect-us-feds-last-meeting-2026",
+       "label_zh": "Morningstar",
+       "label_en": "Morningstar",
+       "side": "us"
+      },
+      {
+       "url": "https://www.investors.com/news/federal-reserve-rate-hike-big-mistake-nvidia-ai-labor-market-warsh-trump/",
+       "label_zh": "Investor's Business Daily",
+       "label_en": "Investor's Business Daily",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国央行连续第25个月增持黄金",
+     "title_en": "PBOC adds gold for 25th straight month",
+     "summary_zh": "中国央行连续第25个月增持黄金储备。",
+     "summary_en": "China's central bank increased its gold holdings for a 25th consecutive month.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612073948900019.html",
+       "label_zh": "东方财富网",
+       "label_en": "东方财富网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "A股三大指数集体涨超1%",
+     "title_en": "A-share indexes close up over 1%",
+     "summary_zh": "A股收盘三大指数集体上涨超过1%。",
+     "summary_en": "All three major A-share indexes closed more than 1% higher.",
+     "links": [
+      {
+       "url": "https://www.ifnews.com/article/2026/12/08/892609.html",
+       "label_zh": "国际金融报",
+       "label_en": "国际金融报",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "纽约华裔厨师遇袭身亡案持续发酵",
+     "title_en": "Outrage grows over NYC chef's killing",
+     "summary_zh": "中国厨师梁杰财在纽约地铁遇袭身亡，两名嫌疑人被控谋杀罪，17岁嫌犯被起诉；特朗普称嫌犯是“禽兽”并呼吁严惩，家属要求不要前去慰问，民众举行守夜活动。",
+     "summary_en": "Chinese chef Liang Jiecai died after a subway attack in New York; two suspects face murder charges and a 17-year-old was indicted. Trump called the suspect an 'animal' and urged harsh punishment, while the family asked for no visits and mourners held vigils.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/amp/president-trump-calls-teen-suspect-in-fatal-nyc-subway-attack-an-animal-demands-harsher-punishment-20261208/8232429.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+       "label_zh": "NPR",
+       "label_en": "NPR",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中德举行第九轮外交与安全战略对话",
+     "title_en": "China, Germany hold strategic dialogue",
+     "summary_zh": "中德举行第九轮外交与安全战略对话，外交部称加强对话、深化合作符合双方共同利益；中俄也举行了战略安全磋商。",
+     "summary_en": "China and Germany held their ninth round of diplomatic and security strategic dialogue, which Beijing said serves shared interests; China and Russia also held strategic security consultations.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yaGZoRXhmRWdnM0FQbnVaZEVydHBwMXhBSkRrYW82WFNRc0RNY3g3Vll6azc4aUY1QXJFQUZ3a0hkdzV1RV9kRFN6c21TM01KT2RGbUw5ZVdtdl9rcl9vMkMxMWp4RjFlaTRV?oc=5",
+       "label_zh": "中国网新闻中心",
+       "label_en": "中国网新闻中心",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.fmprc.gov.cn/zyxw/202612/t20261208_12075143.shtml",
+       "label_zh": "中华人民共和国外交部",
+       "label_en": "中华人民共和国外交部",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744881.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普威胁停摆将停止对乌援助",
+     "title_en": "Trump threatens to halt Ukraine aid",
+     "summary_zh": "特朗普表示若政府“停摆”将从全球撤军并停止对乌援助；泽连斯基称美国的施压可以结束战争。",
+     "summary_en": "Trump said a government shutdown would mean withdrawing troops globally and halting aid to Ukraine; Zelenskyy said US pressure can stop the war.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261208/006575f8631e44c88f55b1535a2a7fd4/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=9ErfJovQ54s",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美财长威胁对伊朗采取“毁灭性”回应",
+     "title_en": "US threatens 'devastating' response to Iran",
+     "summary_zh": "美国财长贝森特就伊朗问题举行记者会，威胁若伊朗发动袭击将作出“毁灭性”回应，并称将加大经济施压。",
+     "summary_en": "Treasury Secretary Bessent held a press conference on Iran, threatening a 'devastating' response to any attack and vowing to intensify economic pressure.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUUpxQmVJMldzZ2Z3SDNzNkhRU1RVdG12WUs5UHpoRVhEYlB2V3ZXaG5nUFZPdGtKYzk2QWx6SkwtMmVEcGJoaHEzNUhnN1JrY2trRS1sYXN0SlJmU3VuMXNCQjFsZmU4UHFDVmdlWlAteGJudHozN2Z5V0w0ZlU?oc=5",
+       "label_zh": "EA WorldView",
+       "label_en": "EA WorldView",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=oaoEEQc2hcQ",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=P9XYj5BWku0",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "民调：74%美国人视中国为敌",
+     "title_en": "Poll: 74% of Americans see China as enemy",
+     "summary_zh": "里根研究所民调显示74%美国人视中国为敌，七成重视保台，但支持派兵直接参战的比例降至44%。",
+     "summary_en": "A Reagan Institute poll found 74% of Americans view China as an enemy and about 70% value defending Taiwan, but support for direct military involvement fell to 44%.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNlluZm0xdFhzTXVnRTVoYkY1WF9MNDhSSFdxcFBwWDNjakQzazdhTEl3NWlKdlcwclZROFJNWmxla3N2enZOQ2tyYktacHNpUmk5eGVId2dqSmtHTkhuVHZaallqYVp0NGY0MzJqTGJ6NmU1cWY4RDQxZTQ3WWxmeHlKNG1oVi1wUnJoZnhWSFB0a2RxTWJGZzAxTndNVndwaV84YkZrWmRsYTZ0aFhCeUFmVDJtYlNWSUlucndic0RqcWUyRlZuRFZOUEpicFVuS0pZVWhRZ0dXbjA2bUhrR3pjU0ZEb19wQzJnVFNEZlY4NXl3bURnVWhmUEhmcGU1V1MtR3EtR3pKMU3SAYsCQVVfeXFMTzVNdkJsdWVHSzJhYmZQQ0tuYThkSGNGNHNoRkRXUk1IQ1lNbjVuT01aeTRveVI3UVRIVUNFZm1zWDJudWI0dGotUU5TdmdTMWhIUjNqXzdCVkJBWld0RDMzMTh5TE4yR0JmTlhiOE9pNWsyd0l1Z1NaWmlZYWZEZjI2VVhia2R1RS1SZ0FYdUxjaVJQanluQldsazVSaVNDMjFqQ0hMWTlBQU9GNkRZdHhHSHItQTgweEtIWlhqUk41WG15UFQyenRDQUxYQ3hQWXRIU2wxaW5xNm1mR0lKTHlSbTJjTjZxc2RGMXpWLXdSRjhYVkwyLU5vTENEZEdYdmpJem00c3RvZll3?oc=5",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://thehill.com/opinion/international/6264500-trump-taiwan-defend-strategy/",
+       "label_zh": "The Hill",
+       "label_en": "The Hill",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "四川简阳茶楼持刀伤人致2死4伤",
+     "title_en": "Knife attack in Sichuan teahouse kills 2",
+     "summary_zh": "四川简阳市一茶楼发生持刀伤人案，致2人死亡、4人受伤，警方已通报案情。",
+     "summary_en": "A knife attack at a teahouse in Jianyang, Sichuan, left two dead and four injured, police said.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113654231718819546",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国公民在日本横滨遇袭",
+     "title_en": "Chinese national attacked in Yokohama",
+     "summary_zh": "一名中国公民在日本横滨遇袭，中方提醒在日本的中国公民注意安全。",
+     "summary_en": "A Chinese citizen was attacked in Yokohama, Japan, prompting a reminder to Chinese nationals there to stay safe.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E6%8F%90%E9%86%92%E5%9C%A8%E6%97%A5%E6%9C%AC%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E6%B3%A8%E6%84%8F%E5%AE%89%E5%85%A8&t=31&band_rank=7&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "多地禁止校园周边售卖槟榔",
+     "title_en": "Multiple regions ban betel nut near schools",
+     "summary_zh": "多地出台规定，禁止在校园周边售卖槟榔。",
+     "summary_en": "Several regions have banned the sale of betel nut around schools.",
+     "links": [
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E5%9C%B0%E7%A6%81%E6%AD%A2%E5%9C%A8%E6%A0%A1%E5%9B%AD%E5%91%A8%E8%BE%B9%E5%94%AE%E5%8D%96%E6%A7%9F%E6%A6%94",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "第十六届中国航展举行",
+     "title_en": "16th China Airshow takes place",
+     "summary_zh": "第十六届中国航展举行，三款国产主力军机首次同框亮相，飞行表演受关注。",
+     "summary_en": "The 16th China Airshow is underway, with three major domestic military aircraft appearing together for the first time and flight displays drawing attention.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2767863",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E6%AC%BE%E5%9B%BD%E4%BA%A7%E4%B8%BB%E5%8A%9B%E5%86%9B%E6%9C%BA%E9%A6%96%E6%AC%A1%E5%90%8C%E6%A1%86",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "马航MH370搜寻重启",
+     "title_en": "MH370 search resumes",
+     "summary_zh": "马航MH370航班失踪12年后，搜寻行动于12月6日重启。",
+     "summary_en": "The search for Malaysia Airlines Flight MH370 resumed on December 6, 12 years after the plane disappeared.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112836357244700534",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "奥卡西奥-科尔特斯宣布竞选参议员",
+     "title_en": "AOC announces 2028 Senate run",
+     "summary_zh": "纽约州民主党众议员亚历山德里娅·奥卡西奥-科尔特斯宣布2028年竞选参议员，而非竞选总统。",
+     "summary_en": "Democratic Rep. Alexandria Ocasio-Cortez of New York announced she will run for Senate in 2028, not the White House.",
+     "links": [
+      {
+       "url": "https://deadline.com/2026/12/aoc-senate-2028-1237244116/",
+       "label_zh": "Deadline",
+       "label_en": "Deadline",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=fktH4BwZKAo",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=ivxKfXHiT9s",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "最高法院审理选民登记公民身份案",
+     "title_en": "Supreme Court hears voter citizenship case",
+     "summary_zh": "最高法院就各州要求选民登记时提供公民身份证明的案件举行口头辩论，民主党议员在庭外集会。",
+     "summary_en": "The Supreme Court heard oral arguments on states requiring proof of citizenship to register to vote, with Democratic lawmakers rallying outside.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Ptyp1zBPPWk",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=jWZUdEQvB_E",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "参议院开会避免政府停摆",
+     "title_en": "Senate meets to avert shutdown",
+     "summary_zh": "参议院开会，议员们正设法避免政府停摆。",
+     "summary_en": "The Senate met as lawmakers scrambled to avoid a government shutdown.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=eH0UrL2z19w",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "沃尔兹出任白宫新闻秘书",
+     "title_en": "Waltz named White House press secretary",
+     "summary_zh": "联合国代表迈克·沃尔兹被任命为白宫新闻秘书，被视为白宫信息团队调整的一部分。",
+     "summary_en": "UN envoy Mike Waltz was named White House press secretary, part of a messaging reboot praised as a sharp move.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWhzaUJUamVoWVVEbkdBVjQ5d21oYm9mQ2JxN0QzR0FaY0M5MndMalA0NW1ta3lfMGsxUzhwQTVEOHRNU2toLWdlU2xCS0huNkJyM2hwd3MxcDFaUWY2a0lZUm1hT1M5LWpzUlkwQjFRRWRIbTE2NHlDUE8yUEw5OWl3RWNlcG5ncGFVS3prVzlCcVdUMTVURDhBZGw?oc=5",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://www.axios.com/2026/12/08/trump-mike-waltz-white-house-comms",
+       "label_zh": "Axios",
+       "label_en": "Axios",
+       "side": "us"
+      },
+      {
+       "url": "https://thehill.com/homenews/6264270-waltzs-new-white-house-role-praised-as-sharp-move/",
+       "label_zh": "The Hill",
+       "label_en": "The Hill",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫用TikTok和解金资助华盛顿项目",
+     "title_en": "White House uses TikTok funds for DC projects",
+     "summary_zh": "白宫动用3亿美元TikTok和解金，为特朗普的拱门等项目及华盛顿改造提供资金。",
+     "summary_en": "The White House is tapping $300 million from a TikTok settlement to fund Trump's arch and other Washington, D.C. projects.",
+     "links": [
+      {
+       "url": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXBaX3ZzQmJWWmI2WGFELTB2T0FtcnprSkNZUVpSd0cydEg3NDZwREE0RGhPQ0dETk0zWUU0N05ucElXU0hJNno3Z3FqQ0ZScld0WWc2RDYzSDJRbmJQU2xkZ0hTMzBIX3VYSGhGTy14RWl4YUpwM2dyWnpXdWtFZ01pZ2taRnIzQU5mZkZVRkw?oc=5",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bbc.com/news/articles/cwj05vd72g18o",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "梁杰财案持续发酵",
+    "en": "Liang Jiecai case fallout",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2113374636914364521",
+    "platforms_zh": "知乎热榜、微博热搜、B站热搜",
+    "platforms_en": "Zhihu, Weibo, Bilibili"
+   },
+   {
+    "zh": "政治局定调明年经济工作",
+    "en": "Politburo sets 2027 economy",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E9%83%A8%E7%BD%B2%E5%92%8C%E4%BD%A0%E6%9C%89%E5%85%B3%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜",
+    "platforms_en": "Weibo, Zhihu"
+   },
+   {
+    "zh": "前11月贸易顺差1.16万亿美元",
+    "en": "Trade surplus hits $1.16 trillion",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2789387",
+    "platforms_zh": "抖音热榜、知乎热榜",
+    "platforms_en": "Douyin, Zhihu"
+   },
+   {
+    "zh": "腾讯音乐被曝流失6400万月活",
+    "en": "Tencent Music loses 64M users",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E8%85%BE%E8%AE%AF%E9%9F%B3%E4%B9%90%E8%A2%AB%E6%9B%9D%E6%B5%81%E5%A4%B16400%E4%B8%87%E6%9C%88%E6%B4%BB&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "小罗伯特·唐尼被指忽视刘思慕",
+    "en": "Downey accused of snubbing Liu",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2113630392792246201",
+    "platforms_zh": "知乎热榜、微博热搜",
+    "platforms_en": "Zhihu, Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "奥卡西奥-科尔特斯",
+    "en": "AOC",
+    "note_zh": "宣布竞选参议员",
+    "note_en": "Announced Senate run",
+    "url": "https://x.com/search?q=Alexandria%20Ocasio-Cortez",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "麻枝准",
+    "en": "Jun Maeda",
+    "note_zh": "Key社发布讣告",
+    "note_en": "Key announces his death",
+    "url": "https://x.com/search?q=Jun%20Maeda",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Angel Beats",
+    "en": "Angel Beats",
+    "note_zh": "麻枝准作品引悼念",
+    "note_en": "Maeda's work remembered",
+    "url": "https://x.com/search?q=Angel%20Beats",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "2028参议院",
+    "en": "Senate in 2028",
+    "note_zh": "参议院选情讨论",
+    "note_en": "2028 Senate race talk",
+    "url": "https://x.com/search?q=Senate%20in%202028",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "约翰·列侬",
+    "en": "John Lennon",
+    "note_zh": "遇刺纪念日",
+    "note_en": "Anniversary of his death",
+    "url": "https://x.com/search?q=John%20Lennon",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "repo": "",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "lang": "TypeScript",
+    "desc_zh": "为编程代理提供Chrome开发者工具",
+    "desc_en": "Chrome DevTools for coding agents",
+    "metric_zh": "今天 +400 星",
+    "metric_en": "+400 stars today"
+   },
+   {
+    "name": "helm/helm",
+    "repo": "",
+    "url": "https://github.com/helm/helm",
+    "lang": "Go",
+    "desc_zh": "Kubernetes包管理工具",
+    "desc_en": "The Kubernetes package manager",
+    "metric_zh": "今天 +17 星",
+    "metric_en": "+17 stars today"
+   },
+   {
+    "name": "RinDig/icm-architect",
+    "repo": "",
+    "url": "https://github.com/RinDig/icm-architect",
+    "lang": "Python",
+    "desc_zh": "将流程或问题设计为代理工作区",
+    "desc_en": "Agent skill to design processes into agent workspaces",
+    "metric_zh": "今天 +1,704 星",
+    "metric_en": "+1,704 stars today"
+   },
+   {
+    "name": "ruvnet/ruflo",
+    "repo": "",
+    "url": "https://github.com/ruvnet/ruflo",
+    "lang": "TypeScript",
+    "desc_zh": "部署多智能体集群与自主工作流",
+    "desc_en": "Deploy multi-agent swarms and coordinate autonomous workflows",
+    "metric_zh": "今天 +135 星",
+    "metric_en": "+135 stars today"
+   },
+   {
+    "name": "prettier/prettier",
+    "repo": "",
+    "url": "https://github.com/prettier/prettier",
+    "lang": "JavaScript",
+    "desc_zh": "固定风格的代码格式化工具",
+    "desc_en": "Opinionated code formatter",
+    "metric_zh": "今天 +17 星",
+    "metric_en": "+17 stars today"
+   },
+   {
+    "name": "fluxcd/flux2",
+    "repo": "",
+    "url": "https://github.com/fluxcd/flux2",
+    "lang": "Go",
+    "desc_zh": "基于GitOps的Kubernetes持续交付方案",
+    "desc_en": "GitOps-based continuous delivery for Kubernetes",
+    "metric_zh": "今天 +5 星",
+    "metric_en": "+5 stars today"
+   },
+   {
+    "name": "rohitg00/ai-engineering-from-scratch",
+    "repo": "",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "lang": "Python",
+    "desc_zh": "从零学习并构建AI工程",
+    "desc_en": "Learn, build, and ship AI engineering",
+    "metric_zh": "今天 +219 星",
+    "metric_en": "+219 stars today"
+   },
+   {
+    "name": "thesysdev/openui",
+    "repo": "",
+    "url": "https://github.com/thesysdev/openui",
+    "lang": "TypeScript",
+    "desc_zh": "生成式UI的开放标准",
+    "desc_en": "Open standard for generative UI",
+    "metric_zh": "今天 +1,182 星",
+    "metric_en": "+1,182 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "wrong-nebula/sculta",
+    "repo": "",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "lang": "Rust",
+    "desc_zh": "面向AI代理的纯Rust三维建模引擎",
+    "desc_en": "Pure-Rust 3D modeling engine, CLI, and MCP server for AI agents",
+    "metric_zh": "13,583 星",
+    "metric_en": "13,583 stars"
+   },
+   {
+    "name": "larpcity/larp",
+    "repo": "",
+    "url": "https://github.com/larpcity/larp",
+    "lang": "HLSL",
+    "desc_zh": "Xbox Series到Windows的D3D12兼容层",
+    "desc_en": "Xbox Series to Windows D3D12 compatibility layer",
+    "metric_zh": "11,138 星",
+    "metric_en": "11,138 stars"
+   },
+   {
+    "name": "mxhm11cr/WSM",
+    "repo": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "lang": "C++",
+    "desc_zh": "在Windows桌面运行macOS应用",
+    "desc_en": "Run macOS applications on the Windows desktop",
+    "metric_zh": "5,570 星",
+    "metric_en": "5,570 stars"
+   },
+   {
+    "name": "HKUDS/Game-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "lang": "JavaScript",
+    "desc_zh": "边玩游戏边学习的项目",
+    "desc_en": "Play games and learn anything",
+    "metric_zh": "3,377 星",
+    "metric_en": "3,377 stars"
+   },
+   {
+    "name": "MiniMax-AI/MFlashKV",
+    "repo": "",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "lang": "C++",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "2,227 星",
+    "metric_en": "2,227 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI调用40多种模型生成AI视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI",
+    "metric_zh": "本周 29,500 次安装",
+    "metric_en": "29,500 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步将应用重写为Rust并校验",
+    "desc_en": "Rewrite your app in Rust piece by piece, checked against the original",
+    "metric_zh": "15,165 星",
+    "metric_en": "15,165 stars"
+   },
+   {
+    "name": "erkamyaman/unslop-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "lang": "JavaScript",
+    "desc_zh": "查找并修复AI感UI的代理技能",
+    "desc_en": "Agent skill that finds and fixes AI-looking UI and UX",
+    "metric_zh": "3,388 星",
+    "metric_en": "3,388 stars"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "lang": "",
+    "desc_zh": "设计移动应用界面并实现为代码",
+    "desc_en": "Design mobile app screens and implement them in code",
+    "metric_zh": "本周 23,600 次安装",
+    "metric_en": "23,600 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只将慢速热点函数移植为Rust",
+    "desc_en": "Profile your app and port only the slow hot functions to Rust",
+    "metric_zh": "7,030 星",
+    "metric_en": "7,030 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 293,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 47,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
