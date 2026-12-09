@@ -1,0 +1,813 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T10:04:39-05:00",
+ "must_know": [
+  {
+   "zh": "特朗普被曝发邮件要求美联储理事降息，其助手亦施压，市场关注FOMC会议。",
+   "en": "Trump reportedly emailed Fed governors demanding rate cuts, with his aide also pressuring the board as markets watch the FOMC.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://www.youtube.com/watch?v=3KvZK1Z_LIs"
+  },
+  {
+   "zh": "胡塞武装袭击利雅得高楼致至少13人受伤，为一周内第三处沙特地标遇袭。",
+   "en": "A Houthi strike hit a Riyadh skyscraper, injuring at least 13, the third Saudi landmark attacked in a week.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.youtube.com/shorts/t8saYZJKTSI"
+  },
+  {
+   "zh": "受贿22.14亿余元的杨有林已被执行死刑。",
+   "en": "Yang Youlin, who took over 2.214 billion yuan in bribes, has been executed.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.douyin.com/hot/2791608"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "中国电信发布星辰大模型",
+     "title_en": "China Telecom releases Xingchen AI model",
+     "summary_zh": "中国电信发布星辰大模型Xing4.1-Preview，强调全栈国产化训练。",
+     "summary_en": "China Telecom released Xing4.1-Preview, highlighting fully domestic training stack.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113239430312076850",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美起诉芯片走私案三人",
+     "title_en": "US charges three in chip smuggling scheme",
+     "summary_zh": "美国检方对三名男子提起联邦指控，涉嫌芯片转运走私。",
+     "summary_en": "US prosecutors filed federal charges against three men in an alleged chip funneling scheme.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/Y_d1kNXTGEg",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "小米再引特斯拉高管",
+     "title_en": "Xiaomi hires another Tesla executive",
+     "summary_zh": "小米任命原特斯拉中国区域总经理孔艳双负责零售运营。",
+     "summary_en": "Xiaomi appointed former Tesla China regional GM Kong Yanshuang to lead retail operations.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113927611986605432",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "母亲称儿子因ChatGPT过量用药",
+     "title_en": "Mother blames ChatGPT for son's overdose",
+     "summary_zh": "BBC报道一位母亲称其子意外过量用药身亡与ChatGPT有关。",
+     "summary_en": "BBC reported a mother blaming her son's accidental overdose death on ChatGPT.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/LWE5E05vrhs",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "Planet Labs谈太空AI",
+     "title_en": "Planet Labs CEO on AI in space",
+     "summary_zh": "Planet Labs CEO讨论AI在太空及轨道数据中心的应用。",
+     "summary_en": "Planet Labs CEO discussed AI in space and orbital data centers.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Vr0RCJCP1dw",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "特朗普施压美联储降息",
+     "title_en": "Trump pressures Fed to cut rates",
+     "summary_zh": "报道称特朗普发邮件要求美联储理事降息，其助手亦施压；市场关注FOMC会议。",
+     "summary_en": "Trump reportedly emailed Fed governors demanding rate cuts; aide also pressured the board as markets watch the FOMC.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=3KvZK1Z_LIs",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=-uCDw-NTfBQ",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2791858",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美联储主席沃什讲话",
+     "title_en": "Fed Chair Warsh speaks after rate decision",
+     "summary_zh": "美联储主席沃什在利率决定后举行新闻发布会。",
+     "summary_en": "Federal Reserve Chair Kevin Warsh held a news conference after the latest rate decision.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=I2qz963uPL4",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://x.com/search?q=Warsh",
+       "label_zh": "X 趋势",
+       "label_en": "X Trends",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国黄金储备升至全球第三",
+     "title_en": "China's gold reserves rank third globally",
+     "summary_zh": "中国央行持续增持黄金，黄金储备跃居全球第三，但占比仅8%。",
+     "summary_en": "China's central bank continued buying gold, making it the world's third-largest holder, though gold is only 8% of reserves.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113653755526829786",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E9%87%91%E6%9C%80%E4%BD%B3%E4%B9%B0%E5%85%A5%E6%9C%9F%23&t=31&band_rank=18&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "腾讯音乐月活流失6400万",
+     "title_en": "Tencent Music loses 64 million users",
+     "summary_zh": "腾讯音乐2025年营收净利双增，但核心用户指标承压，被曝月活流失6400万。",
+     "summary_en": "Tencent Music posted revenue and profit growth in 2025 but core user metrics weakened, with reports of 64 million monthly users lost.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113732610417504694",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "城投债发行规模创近十年新低",
+     "title_en": "China LGFV bond issuance hits decade low",
+     "summary_zh": "受珠海华发负面新闻影响，11月中国城投债发行规模降至逾九年低点。",
+     "summary_en": "Hit by negative news around Zhuhai Huafa, China's LGFV bond issuance fell to a more than nine-year low in November.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113935086961947908",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "胡塞武装袭击沙特首都高楼",
+     "title_en": "Houthis strike Riyadh skyscraper",
+     "summary_zh": "胡塞武装发射的飞行物击中利雅得一座高楼，至少13人受伤，为一周内第三处沙特地标遇袭。",
+     "summary_en": "A Houthi projectile hit a Riyadh skyscraper, injuring at least 13, the third Saudi landmark struck in a week.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/t8saYZJKTSI",
+       "label_zh": "YouTube · WSJ News",
+       "label_en": "YouTube · WSJ News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=ClE5Dyv7sTA",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=D8FhTbwAXH4",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "德国选择党首夺州长职位",
+     "title_en": "AfD wins first German state governorship",
+     "summary_zh": "德国选择党在萨克森-安哈特州胜选，二战后极右翼政党首次在德国州级执政。",
+     "summary_en": "The AfD won in Saxony-Anhalt, the first time a far-right party takes power in a German state since WWII.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/2BCaQEIhVZk",
+       "label_zh": "YouTube · DW 中文",
+       "label_en": "YouTube · DW 中文",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=xE8-Icf8H0k",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美最高法院审理第三国遣返案",
+     "title_en": "Supreme Court hears third-country deportation case",
+     "summary_zh": "美国最高法院就特朗普政府将移民遣送至第三国的政策听取辩论。",
+     "summary_en": "The US Supreme Court heard arguments challenging the Trump administration's policy of deporting migrants to third countries.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=cmwUNfeSKWk",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=tMjtCnVMLL4",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "鲁比奥举行年终记者会",
+     "title_en": "Rubio holds year-end news conference",
+     "summary_zh": "美国国务卿鲁比奥举行2026年年终记者会。",
+     "summary_en": "US Secretary of State Marco Rubio held his 2026 end-of-year news conference.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=VYsv2PTsrQk",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "联合国维和部队撤离黎巴嫩",
+     "title_en": "UN peacekeepers leave Lebanon",
+     "summary_zh": "联合国维和部队在驻扎近五十年后撤离黎巴嫩，外界关注后续局势。",
+     "summary_en": "UN peacekeepers are leaving Lebanon after nearly five decades, raising questions about what comes next.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/CxlLK-kC_Gs",
+       "label_zh": "YouTube · WSJ News",
+       "label_en": "YouTube · WSJ News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "受贿22亿杨有林被执行死刑",
+     "title_en": "Yang Youlin executed for 2.2 billion yuan bribery",
+     "summary_zh": "受贿22.14亿余元的杨有林已被执行死刑。",
+     "summary_en": "Yang Youlin, who took over 2.214 billion yuan in bribes, has been executed.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2791608",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%9C%89%E6%9E%97%E5%8F%97%E8%B4%BF22.14%E4%BA%BF%E4%BD%99%E5%85%83%23&t=31&band_rank=15&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "上海74岁富豪家门口遇害",
+     "title_en": "Shanghai tycoon, 74, killed at home",
+     "summary_zh": "上海一名74岁富豪在家门口遇害，案件正在调查。",
+     "summary_en": "A 74-year-old wealthy man in Shanghai was killed at his doorstep; an investigation is underway.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B774%E5%B2%81%E5%AF%8C%E8%B1%AA%E5%9C%A8%E5%AE%B6%E9%97%A8%E5%8F%A3%E9%81%87%E5%AE%B3%23&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中央政治局会议研究经济工作",
+     "title_en": "Politburo meets on economic work",
+     "summary_zh": "中共中央政治局12月7日开会分析研究2027年经济工作，强调建设现代化产业体系、推动房地产等。",
+     "summary_en": "The Politburo met Dec 7 to study 2027 economic work, stressing a modern industrial system and property measures.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113292723277120243",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "国网招聘泄题涉事机构不止一家",
+     "title_en": "More agencies implicated in grid exam leak",
+     "summary_zh": "国网招聘泄题事件发酵，涉事机构被曝不止一家。",
+     "summary_en": "More than one agency has been implicated in the leak of State Grid recruitment exam questions.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E7%BD%91%E6%8B%9B%E8%81%98%E6%B3%84%E9%A2%98%E6%B6%89%E4%BA%8B%E6%9C%BA%E6%9E%84%E8%A2%AB%E6%9B%9D%E4%B8%8D%E6%AD%A2%E4%B8%80%E5%AE%B6%23&t=31&band_rank=22&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "西安交通大学发布情况通报",
+     "title_en": "Xi'an Jiaotong University issues notice",
+     "summary_zh": "西安交通大学发布情况通报，具体内容未在条目中详述。",
+     "summary_en": "Xi'an Jiaotong University issued a situation notice; details were not specified in the item.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%E5%8F%91%E5%B8%83%E6%83%85%E5%86%B5%E9%80%9A%E6%8A%A5%23&t=31&band_rank=19&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "美国会冲刺避免政府停摆",
+     "title_en": "Congress races to avoid shutdown",
+     "summary_zh": "众议院共和党公布政府拨款法案，参议院审议持续决议，政府停摆期限临近。",
+     "summary_en": "House Republicans unveiled a funding bill and the Senate weighed a continuing resolution as the shutdown deadline loomed.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=BUdxoKtzn_Q",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=9wtDgMVt0AQ",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "纽约地铁华裔遇袭案引关注",
+     "title_en": "Chinese chef's subway death draws attention",
+     "summary_zh": "华人厨师梁杰财在纽约地铁遇袭身亡，特朗普称有录像为证，家属募款，中方亦作回应。",
+     "summary_en": "Chinese chef Liang Jiecai died after a New York subway attack; Trump cited video evidence, family fundraises, and China responded.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/gjzE09kFEOg",
+       "label_zh": "YouTube · DW 中文",
+       "label_en": "YouTube · DW 中文",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2113972215268107430",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E9%9F%A9%E8%A3%94%E7%A7%B0%E6%8C%A8%E6%89%93%E5%8D%8E%E8%A3%94%E4%B8%80%E7%94%9F%E5%8F%AA%E5%B7%A5%E4%BD%9C%E5%AD%A6%E8%8B%B1%E8%AF%AD&t=31&band_rank=11&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "纽约地铁增派警力",
+     "title_en": "NYPD, National Guard boost NYC transit presence",
+     "summary_zh": "纽约警方宣布增派警员和国民警卫队加强地铁系统安保。",
+     "summary_en": "The NYPD announced more officers and National Guard members will boost security in the NYC transit system.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/1tAnMf3pXOI",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "佩洛西告别40年国会生涯",
+     "title_en": "Pelosi ends 40-year congressional career",
+     "summary_zh": "美国众议院前议长佩洛西告别40年国会生涯。",
+     "summary_en": "Former House Speaker Nancy Pelosi is ending her 40-year congressional career.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/xH34nzUbjRQ",
+       "label_zh": "YouTube · DW 中文",
+       "label_en": "YouTube · DW 中文",
+       "side": "cn"
+      },
+      {
+       "url": "https://x.com/search?q=Nancy%20Pelosi",
+       "label_zh": "X 趋势",
+       "label_en": "X Trends",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国防授权法案",
+     "title_en": "US NDAA",
+     "summary_zh": "美国国防授权法案（NDAA）成为X热门话题。",
+     "summary_en": "The US National Defense Authorization Act (NDAA) trended on X.",
+     "links": [
+      {
+       "url": "https://x.com/search?q=NDAA",
+       "label_zh": "X 趋势",
+       "label_en": "X Trends",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "杨有林受贿22亿被执行死刑",
+    "en": "Yang Youlin executed for 2.2 billion yuan bribery",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2791608",
+    "platforms_zh": "抖音热榜、微博热搜、B站热搜",
+    "platforms_en": "Douyin, Weibo, Bilibili"
+   },
+   {
+    "zh": "上海74岁富豪家门口遇害",
+    "en": "Shanghai tycoon, 74, killed at home",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B774%E5%B2%81%E5%AF%8C%E8%B1%AA%E5%9C%A8%E5%AE%B6%E9%97%A8%E5%8F%A3%E9%81%87%E5%AE%B3%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "字节办公椅按欧美体型设计引热议",
+    "en": "ByteDance office chairs designed for Western body types",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%8A%9E%E5%85%AC%E6%A4%85%E6%8C%89%E6%AC%A7%E7%BE%8E%E4%BD%93%E5%9E%8B%E8%AE%BE%E8%AE%A1&t=31&band_rank=5&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "第十六届中国航展与可回收火箭",
+    "en": "16th Airshow China and reusable rockets",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2767863",
+    "platforms_zh": "抖音热榜、B站热搜",
+    "platforms_en": "Douyin, Bilibili"
+   },
+   {
+    "zh": "2026金砖国家治国理政研讨会",
+    "en": "2026 BRICS governance seminar",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%232026%E9%87%91%E7%A0%96%E5%9B%BD%E5%AE%B6%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%9A%A8%E4%BA%BA%E6%96%87%E4%BA%A4%E6%B5%81%E8%AE%BA%E5%9D%9B%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "美联储日",
+    "en": "Fed Day",
+    "note_zh": "美联储利率决议日",
+    "note_en": "Fed rate decision day",
+    "url": "https://x.com/search?q=Fed%20Day",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "美联储",
+    "en": "The Fed",
+    "note_zh": "美联储利率决议受关注",
+    "note_en": "Fed rate decision in focus",
+    "url": "https://x.com/search?q=The%20Fed",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "FOMC",
+    "en": "FOMC",
+    "note_zh": "联邦公开市场委员会会议",
+    "note_en": "Federal Open Market Committee meeting",
+    "url": "https://x.com/search?q=FOMC",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "佩洛西",
+    "en": "Nancy Pelosi",
+    "note_zh": "佩洛西告别40年国会生涯",
+    "note_en": "Pelosi ends 40-year congressional career",
+    "url": "https://x.com/search?q=Nancy%20Pelosi",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "国防授权法案",
+    "en": "NDAA",
+    "note_zh": "美国国防授权法案",
+    "note_en": "US National Defense Authorization Act",
+    "url": "https://x.com/search?q=NDAA",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "repo": "",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "lang": "TypeScript",
+    "desc_zh": "供编程代理使用的Chrome开发者工具",
+    "desc_en": "Chrome DevTools for coding agents",
+    "metric_zh": "今天 +577 星",
+    "metric_en": "+577 stars today"
+   },
+   {
+    "name": "magnitudedev/magnitude",
+    "repo": "",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "lang": "Rust",
+    "desc_zh": "开源推理引擎，把模型分布到GPU、内存和SSD上运行",
+    "desc_en": "Open source inference engine spreading models across GPU, RAM, and SSD",
+    "metric_zh": "今天 +1,585 星",
+    "metric_en": "+1,585 stars today"
+   },
+   {
+    "name": "BitterSecurity/Decepticon",
+    "repo": "",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "lang": "Python",
+    "desc_zh": "面向红队的自主黑客代理",
+    "desc_en": "Autonomous hacking agent for red teams",
+    "metric_zh": "今天 +602 星",
+    "metric_en": "+602 stars today"
+   },
+   {
+    "name": "unslothai/unsloth",
+    "repo": "",
+    "url": "https://github.com/unslothai/unsloth",
+    "lang": "Python",
+    "desc_zh": "本地运行和训练大模型与扩散模型的界面",
+    "desc_en": "Local UI to run and train LLMs and diffusion models",
+    "metric_zh": "今天 +344 星",
+    "metric_en": "+344 stars today"
+   },
+   {
+    "name": "hindsightai/hindsight",
+    "repo": "",
+    "url": "https://github.com/hindsightai/hindsight",
+    "lang": "Python",
+    "desc_zh": "会学习的代理记忆系统",
+    "desc_en": "Agent memory that learns",
+    "metric_zh": "今天 +1,563 星",
+    "metric_en": "+1,563 stars today"
+   },
+   {
+    "name": "ruvnet/ruflo",
+    "repo": "",
+    "url": "https://github.com/ruvnet/ruflo",
+    "lang": "TypeScript",
+    "desc_zh": "部署多代理集群并协调自主工作流的代理框架",
+    "desc_en": "Agent harness for deploying swarms and coordinating autonomous workflows",
+    "metric_zh": "今天 +470 星",
+    "metric_en": "+470 stars today"
+   },
+   {
+    "name": "mksglu/context-mode",
+    "repo": "",
+    "url": "https://github.com/mksglu/context-mode",
+    "lang": "JavaScript",
+    "desc_zh": "把工具输出移出上下文窗口的本地插件",
+    "desc_en": "Local plugin keeping tool output out of the agent context window",
+    "metric_zh": "今天 +117 星",
+    "metric_en": "+117 stars today"
+   },
+   {
+    "name": "PurpleDoubleD/locally-uncensored",
+    "repo": "",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "lang": "TypeScript",
+    "desc_zh": "集聊天、图像视频生成和编程代理的本地AI工作室",
+    "desc_en": "All-in-one local AI studio for chat, media generation, and coding",
+    "metric_zh": "今天 +463 星",
+    "metric_en": "+463 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "larpcity/larp",
+    "repo": "",
+    "url": "https://github.com/larpcity/larp",
+    "lang": "HLSL",
+    "desc_zh": "Xbox Series到Windows D3D12的兼容层源码",
+    "desc_en": "Xbox Series to Windows D3D12 compatibility layer source",
+    "metric_zh": "13,465 星",
+    "metric_en": "13,465 stars"
+   },
+   {
+    "name": "HKUDS/Game-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "lang": "JavaScript",
+    "desc_zh": "通过玩游戏来学习的项目",
+    "desc_en": "Play games, learn anything",
+    "metric_zh": "4,206 星",
+    "metric_en": "4,206 stars"
+   },
+   {
+    "name": "RitOnchain/awesome-claude-trading",
+    "repo": "",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "lang": "Python",
+    "desc_zh": "Claude交易资源精选列表",
+    "desc_en": "Curated list of Claude trading resources",
+    "metric_zh": "2,790 星",
+    "metric_en": "2,790 stars"
+   },
+   {
+    "name": "MiniMax-AI/MFlashKV",
+    "repo": "",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "lang": "C++",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "2,576 星",
+    "metric_en": "2,576 stars"
+   },
+   {
+    "name": "xikhar/pixelcore",
+    "repo": "",
+    "url": "https://github.com/xikhar/pixelcore",
+    "lang": "JavaScript",
+    "desc_zh": "制作像素艺术游戏和动画的代理技能",
+    "desc_en": "Agent skill for making pixel art games and animations",
+    "metric_zh": "2,192 星",
+    "metric_en": "2,192 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI用40多个模型生成AI视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI",
+    "metric_zh": "本周 29,900 次安装",
+    "metric_en": "29,900 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并对照原版校验",
+    "desc_en": "Rewrite your app in Rust piece by piece, checked against the original",
+    "metric_zh": "15,569 星",
+    "metric_en": "15,569 stars"
+   },
+   {
+    "name": "fengyiqicoder/awesome-fable-5.2",
+    "repo": "",
+    "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+    "lang": "",
+    "desc_zh": "用Claude Fable 5.2构建的可打开作品合集",
+    "desc_en": "Collection of openable games, 3D worlds, and pages built with Claude Fable 5.2",
+    "metric_zh": "2,363 星",
+    "metric_en": "2,363 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI代理使用的浏览器自动化命令行工具",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 24,100 次安装",
+    "metric_en": "24,100 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把应用中慢的5%函数改写为Rust",
+    "desc_en": "Rewrite only the slow 5% of your app in Rust",
+    "metric_zh": "7,129 星",
+    "metric_en": "7,129 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 177,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 47,
+   "news:ai_tech:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:ai_tech:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:finance:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:finance:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:us_china_world:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:us_china_world:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:china:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:china:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:us:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:us:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [
+   "Google News"
+  ],
+  "failed_en": [
+   "Google News"
+  ]
+ }
+}
