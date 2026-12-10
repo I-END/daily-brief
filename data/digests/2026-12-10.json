@@ -1,0 +1,811 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T18:05:29-05:00",
+ "must_know": [
+  {
+   "zh": "美联储加息25个基点并暗示继续加息，美股大跌，道指暴跌1500点。",
+   "en": "The Fed raised rates 25 basis points and signaled more, sending the Dow down 1,500 points.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://news.cctv.com/2026/12/11/ARTINHTtz2QfhKS6YKpNQp0W261211.shtml"
+  },
+  {
+   "zh": "特朗普表示将延长1月10日到期的中美贸易休战，并准备与习近平会晤。",
+   "en": "Trump said the US will extend its China trade truce past Jan. 10 as he prepares to meet Xi.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-g20%E7%89%B9%E4%B9%A0%E4%BC%9A%E6%99%A4%E5%89%8D%E5%A4%95%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E7%BE%8E%E4%B8%AD%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98-%E5%B0%86%E8%8E%B7%E5%BB%B6%E9%95%BF"
+  },
+  {
+   "zh": "中央定调生育政策，并部署教育、就业、内需和养老金等民生举措。",
+   "en": "China's leadership set birth policies and rolled out livelihood measures on education, jobs, demand and pensions.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23&t=31&band_rank=1&Refer=top"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "中央经济工作会议三提人工智能",
+     "title_en": "Central Economic Work Conference highlights AI",
+     "summary_zh": "中央经济工作会议三次提及人工智能，涉及就业、产业与安全；博通上调AI芯片销售预期至1250亿美元。",
+     "summary_en": "China's Central Economic Work Conference mentioned AI three times, covering jobs, industry and security; Broadcom raised its AI chip sales forecast to $125 billion.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261210/herald/8565d3ee369b186411143a945c410476.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chosun.com/english/industry-en/2026/12/11/QR36ZPJRDVGFRI4ZU3GYHDX7ZA/",
+       "label_zh": "조선일보",
+       "label_en": "조선일보",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cls.cn/detail/2559071",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "字节跳动调整组织架构",
+     "title_en": "ByteDance restructures organization",
+     "summary_zh": "字节跳动内部全员信提出学习苹果、台积电，回归职能化管理，强调产品与技术驱动。",
+     "summary_en": "ByteDance told staff it will learn from Apple and TSMC and return to functional management, emphasizing product and technology.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2114033366697898064",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Anthropic限制Claude研究用途",
+     "title_en": "Anthropic limits Claude research use",
+     "summary_zh": "Anthropic更新使用协议，禁止用Claude破解主流密码学方法，部分数学研究也可能受限。",
+     "summary_en": "Anthropic updated its usage policy to ban using Claude to break mainstream cryptography, with some math research possibly restricted.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+       "label_zh": "YouTube · Fireship",
+       "label_en": "YouTube · Fireship",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2114056669542065348",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI被曝解散数学团队",
+     "title_en": "OpenAI reportedly disbands math team",
+     "summary_zh": "有爆料称OpenAI已解散数学团队，成员被通知去做对模型更有用的事。",
+     "summary_en": "Reports say OpenAI has disbanded its math team, telling members to go do work more useful for models.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2114405290032620392",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美议员提案登记中国AI用户",
+     "title_en": "US bill targets Chinese AI users",
+     "summary_zh": "美国众议院两党议员提出新法案，要求开源平台登记使用中国开发人工智能工具的用户。",
+     "summary_en": "A bipartisan US House bill would require open-source platforms to register users of Chinese-developed AI tools.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/bipartisan-congressmen-want-to-trace-ai-model-use-20261210/8233337.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美联储加息致美股大跌",
+     "title_en": "Fed rate hike sends stocks plunging",
+     "summary_zh": "美联储顶住白宫压力加息25个基点并暗示继续加息，道指暴跌1500点，特朗普指责美联储利率政策。",
+     "summary_en": "The Fed raised rates 25 basis points despite White House pressure and signaled more hikes, sending the Dow down 1,500 points; Trump blamed Fed policy.",
+     "links": [
+      {
+       "url": "https://news.cctv.com/2026/12/11/ARTINHTtz2QfhKS6YKpNQp0W261211.shtml",
+       "label_zh": "央视网",
+       "label_en": "央视网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/10/stocks-slide-ai-rates-inflation/93175529007/",
+       "label_zh": "USA Today",
+       "label_en": "USA Today",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cls.cn/detail/2558965",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中央经济工作会议部署2027年经济",
+     "title_en": "China conference sets 2027 economic plan",
+     "summary_zh": "中央经济工作会议在北京举行，习近平发表讲话，部署2027年经济工作，财政政策重效、货币延续适度宽松。",
+     "summary_en": "The Central Economic Work Conference in Beijing, with Xi Jinping speaking, set the 2027 economic agenda, stressing fiscal effectiveness and continued moderately loose monetary policy.",
+     "links": [
+      {
+       "url": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://m.21jingji.com/article/20261211/8a3aa36fb7e719366bf8e93852298772.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://epaper.scdaily.cn/shtml/scrb/20261211/1096763.html",
+       "label_zh": "四川日报",
+       "label_en": "四川日报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "芯片元器件迎来新一轮涨价",
+     "title_en": "Chip components see new price hikes",
+     "summary_zh": "据东方财富网报道，芯片元器件迎来新一轮涨价。",
+     "summary_en": "Chip components are seeing a new round of price increases, according to Eastmoney.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612103952510091.html",
+       "label_zh": "东方财富网",
+       "label_en": "东方财富网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "特朗普称将延长中美贸易休战",
+     "title_en": "Trump says US will extend China trade truce",
+     "summary_zh": "特朗普表示将延长1月10日到期的中美贸易休战，并准备与习近平会晤。",
+     "summary_en": "Trump said the US will extend its trade truce with China past its Jan. 10 expiry as he prepares to meet Xi Jinping.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-g20%E7%89%B9%E4%B9%A0%E4%BC%9A%E6%99%A4%E5%89%8D%E5%A4%95%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E7%BE%8E%E4%B8%AD%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98-%E5%B0%86%E8%8E%B7%E5%BB%B6%E9%95%BF",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.politico.com/news/2026/12/10/trump-china-trade-truce-01204330",
+       "label_zh": "Politico",
+       "label_en": "Politico",
+       "side": "us"
+      },
+      {
+       "url": "https://www.wbay.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/",
+       "label_zh": "WBAY",
+       "label_en": "WBAY",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "以色列总理内塔尼亚胡下台",
+     "title_en": "Netanyahu ousted as Israeli PM",
+     "summary_zh": "甘茨·艾森科特获批准出任以色列总理，内塔尼亚胡誓言推翻新政府，特拉维夫民众庆祝。",
+     "summary_en": "Gadi Eisenkot won approval as Israel's prime minister; Netanyahu vowed to bring down the new government as Israelis celebrated in Tel Aviv.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=rLTz67gh8x0",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=hWcBRCz1z-U",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=y0aydl0z55Y",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "纽约华人厨师遇袭身亡案",
+     "title_en": "NYC Chinese chef beating death case",
+     "summary_zh": "中国旅美厨师梁杰财在纽约遭围殴致死，特朗普与习近平通话，纽约市长向亚裔道歉，民众烛光悼念。",
+     "summary_en": "Chinese chef Jie Cai Liang was beaten to death in New York; Trump spoke with Xi, the NYC mayor apologized to Asian Americans, and mourners held a candlelight vigil.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/trump-says-he-spoke-to-xi-about-killing-of-chinese-immigrant-chef-20261210/8233532.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/EPgYgwBd6AY",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/bvahVP8_Y3M",
+       "label_zh": "YouTube · CGTN",
+       "label_en": "YouTube · CGTN",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "日本女学生被推下铁轨致死",
+     "title_en": "Japanese student pushed onto tracks",
+     "summary_zh": "一名19岁日本女大学生在东京JR马喰町站被中国籍留学生推下铁轨致死，在日华人悼念并担忧。",
+     "summary_en": "A 19-year-old Japanese student was pushed onto tracks and killed at Tokyo's JR Bakurocho station by a Chinese student, prompting mourning and concern among Chinese in Japan.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261210/d8f095bf02b84431a48d5f5c85b0e291/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://spectrumlocalnews.com/hi/hawaii/politics/2026/12/10/trump-response-warsh-federal-reserve-",
+       "label_zh": "Spectrum News",
+       "label_en": "Spectrum News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "王毅同法国外长巴罗会谈",
+     "title_en": "Wang Yi meets French FM Barrot",
+     "summary_zh": "王毅同法国外长巴罗会谈，巴罗表示法方坚持一个中国政策，欧方不愿打贸易战。",
+     "summary_en": "Wang Yi met French Foreign Minister Barrot, who said France upholds the one-China policy and Europe does not want a trade war.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34671901",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.mfa.gov.cn/wjbzhd/202612/t20261210_12077154.shtml",
+       "label_zh": "中华人民共和国外交部",
+       "label_en": "中华人民共和国外交部",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "中央定调生育与民生政策",
+     "title_en": "China sets birth, livelihood policies",
+     "summary_zh": "中央定调生育政策，强调合理配置教育资源、强化就业优先、优化扩大内需，并适当提高退休人员基本养老金。",
+     "summary_en": "China's leadership set birth policies, stressing better education allocation, employment priority, expanded domestic demand and higher basic pensions for retirees.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "发改委宣布油价不作调整",
+     "title_en": "NDRC leaves fuel prices unchanged",
+     "summary_zh": "国家发改委宣布本次成品油价格不作调整。",
+     "summary_en": "China's National Development and Reform Commission said this round of fuel prices will remain unchanged.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2794355",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "崇太长江隧道贯通",
+     "title_en": "Chongtai Yangtze tunnel completed",
+     "summary_zh": "崇太长江隧道贯通，高铁过江仅需2分钟。",
+     "summary_en": "The Chongtai Yangtze River tunnel has been completed, letting high-speed trains cross the river in two minutes.",
+     "links": [
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E5%B4%87%E5%A4%AA%E9%95%BF%E6%B1%9F%E9%9A%A7%E9%81%93%E8%B4%AF%E9%80%9A%E9%AB%98%E9%93%812%E5%88%86%E9%92%9F%E8%BF%87%E6%B1%9F",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "学生盛饭被批监控系AI生成",
+     "title_en": "School lunch监控 video was AI-generated",
+     "summary_zh": "网传“学生盛饭被批”监控视频被证实为AI生成。",
+     "summary_en": "A viral surveillance video of a student being criticized over serving rice was confirmed to be AI-generated.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2794197",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "师生互扇事件引热议",
+     "title_en": "Teacher-student slap case sparks debate",
+     "summary_zh": "师生互扇事件后涉事教师遭解聘，舆论讨论是否会让老师不敢再管学生。",
+     "summary_en": "A teacher was dismissed after a mutual slapping incident with a student, sparking debate over whether teachers will dare discipline students.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%92%E6%89%87%E4%BA%8B%E4%BB%B6%E5%90%8E%E8%80%81%E5%B8%88%E8%BF%98%E6%95%A2%E7%AE%A1%E5%90%97%23&t=31&band_rank=15&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "特朗普签行政令打击暴力犯罪",
+     "title_en": "Trump signs violent crime order",
+     "summary_zh": "特朗普签署行政令建立打击暴力犯罪国家协议，并要求白宫律师审查总统赦免行业。",
+     "summary_en": "Trump signed an executive order creating a national agreement against violent crime and asked White House lawyers to review the presidential pardon industry.",
+     "links": [
+      {
+       "url": "https://news.ifeng.com/c/8yl64vyhfEW",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cbsnews.com/news/trump-pardon-industry-review/",
+       "label_zh": "CBS News",
+       "label_en": "CBS News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cztv.com/newsDetail/922723",
+       "label_zh": "新蓝网",
+       "label_en": "新蓝网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "黄仁勋赴国会作证芯片流向",
+     "title_en": "Huang testifies on Nvidia chip diversion",
+     "summary_zh": "英伟达CEO黄仁勋赴众议院情报委员会闭门作证，将承认芯片被转运至中国；民调显示近半美国人认为他不应重掌英伟达。",
+     "summary_en": "Nvidia CEO Jensen Huang testified behind closed doors to the House Intelligence Committee, expected to admit chips were diverted to China; a poll found nearly half of Americans say he should not lead Nvidia again.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E6%B0%91%E8%B0%83-%E8%BF%91%E5%8D%8A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E8%AE%A4%E4%B8%BA%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%8D%E5%BA%94%E9%87%8D%E6%8E%8C%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://nypost.com/2026/12/10/us-news/jensen-huang-to-admit-nvidia-chips-have-been-diverted-to-china-before-house-intelligence-committee/",
+       "label_zh": "New York Post",
+       "label_en": "New York Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/",
+       "label_zh": "Just Security",
+       "label_en": "Just Security",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "议员称黄仁勋听证令人不适",
+     "title_en": "Lawmaker 'sick' over Huang hearing",
+     "summary_zh": "美国众议员法伦表示，黄仁勋听证会的内容让他感到“胃里翻腾”。",
+     "summary_en": "US Rep. Fallon said the Huang hearing left him 'sick to his stomach.'",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/v3ErM7kSHRE",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "国会政府拨款谈判陷僵局",
+     "title_en": "Congress funding dispute risks services",
+     "summary_zh": "美国国会正努力在紧张期限内达成拨款协议，数百万美国人的福利与服务面临风险。",
+     "summary_en": "The US Congress is trying to reach a funding deal under a tight deadline, with benefits and services for millions of Americans at risk.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=o8pUYEGCEew",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "ShinyHunters黑客攻击FBI",
+     "title_en": "ShinyHunters hack hit FBI data",
+     "summary_zh": "议员称ShinyHunters对FBI的黑客攻击影响超过10万人，包括法官和白宫工作人员。",
+     "summary_en": "A lawmaker said ShinyHunters' FBI hack hit more than 100,000 people, including judges and White House staff.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "中央定调生育政策",
+    "en": "Central leadership sets birth policy",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "发改委宣布油价本次不作调整",
+    "en": "NDRC leaves fuel prices unchanged",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2794355",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "适当提高退休人员基本养老金",
+    "en": "Basic pensions for retirees to rise",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91&t=31&band_rank=6&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "中央经济工作会议在北京举行",
+    "en": "Central Economic Work Conference held",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2114424308470641755",
+    "platforms_zh": "知乎热榜",
+    "platforms_en": "Zhihu"
+   },
+   {
+    "zh": "崇太长江隧道贯通高铁2分钟过江",
+    "en": "Chongtai Yangtze tunnel completed",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://search.bilibili.com/all?keyword=%E5%B4%87%E5%A4%AA%E9%95%BF%E6%B1%9F%E9%9A%A7%E9%81%93%E8%B4%AF%E9%80%9A%E9%AB%98%E9%93%812%E5%88%86%E9%92%9F%E8%BF%87%E6%B1%9F",
+    "platforms_zh": "B站热搜",
+    "platforms_en": "Bilibili"
+   }
+  ],
+  "us": [
+   {
+    "zh": "唐·麦克林",
+    "en": "Don McLean",
+    "note_zh": "《美国派》歌手去世",
+    "note_en": "Singer of 'American Pie' died",
+    "url": "https://x.com/search?q=Don%20McLean",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "内塔尼亚胡",
+    "en": "Netanyahu",
+    "note_zh": "以色列总理被艾森科特取代",
+    "note_en": "Israeli PM ousted by Eisenkot",
+    "url": "https://x.com/search?q=Netanyahu",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "加迪·艾森科特",
+    "en": "Gadi Eisenkot",
+    "note_zh": "以色列新总理",
+    "note_en": "Israel's new prime minister",
+    "url": "https://x.com/search?q=Gadi%20Eisenkot",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "鲁比奥",
+    "en": "Rubio",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Rubio",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "游戏大奖",
+    "en": "The Game Awards",
+    "note_zh": "年度游戏颁奖典礼",
+    "note_en": "Annual video game awards",
+    "url": "https://x.com/search?q=The%20Game%20Awards",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "langbot-app/LangBot",
+    "repo": "",
+    "url": "https://github.com/langbot-app/LangBot",
+    "lang": "Python",
+    "desc_zh": "多平台聊天机器人，支持工作流、知识库与插件",
+    "desc_en": "Multi-platform chat bot with workflows, knowledge base and plugins",
+    "metric_zh": "今天 +845 星",
+    "metric_en": "+845 stars today"
+   },
+   {
+    "name": "magnitudedev/magnitude",
+    "repo": "",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "lang": "Rust",
+    "desc_zh": "开源推理引擎，跨GPU、内存和SSD运行大模型",
+    "desc_en": "Open source inference engine spreading models across GPU, RAM and SSD",
+    "metric_zh": "今天 +1,750 星",
+    "metric_en": "+1,750 stars today"
+   },
+   {
+    "name": "mksglu/context-mode",
+    "repo": "",
+    "url": "https://github.com/mksglu/context-mode",
+    "lang": "JavaScript",
+    "desc_zh": "本地插件，把工具输出移出编码代理上下文",
+    "desc_en": "Local plugin keeping tool output out of coding agent context",
+    "metric_zh": "今天 +438 星",
+    "metric_en": "+438 stars today"
+   },
+   {
+    "name": "forcedotcom/sf-skills",
+    "repo": "",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "lang": "Python",
+    "desc_zh": "Salesforce官方应用构建代理技能集",
+    "desc_en": "Salesforce's curated agent skills for building applications",
+    "metric_zh": "今天 +4 星",
+    "metric_en": "+4 stars today"
+   },
+   {
+    "name": "NousResearch/hermes-agent",
+    "repo": "",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "lang": "Python",
+    "desc_zh": "随你成长的AI代理",
+    "desc_en": "An agent that grows with you",
+    "metric_zh": "今天 +376 星",
+    "metric_en": "+376 stars today"
+   },
+   {
+    "name": "hindsightai/hindsight",
+    "repo": "",
+    "url": "https://github.com/hindsightai/hindsight",
+    "lang": "Python",
+    "desc_zh": "会学习的代理记忆系统",
+    "desc_en": "Agent memory that learns",
+    "metric_zh": "今天 +2,236 星",
+    "metric_en": "+2,236 stars today"
+   },
+   {
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "repo": "",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "lang": "CSS",
+    "desc_zh": "AI副业赚钱项目指南合集",
+    "desc_en": "Guide collection for making money with AI side hustles",
+    "metric_zh": "今天 +1,193 星",
+    "metric_en": "+1,193 stars today"
+   },
+   {
+    "name": "zed-industries/gpui",
+    "repo": "",
+    "url": "https://github.com/zed-industries/gpui",
+    "lang": "Rust",
+    "desc_zh": "Rust的GPU加速开源UI框架",
+    "desc_en": "GPU-accelerated open source UI framework for Rust",
+    "metric_zh": "今天 +918 星",
+    "metric_en": "+918 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "larpcity/larp",
+    "repo": "",
+    "url": "https://github.com/larpcity/larp",
+    "lang": "HLSL",
+    "desc_zh": "只读镜像，开发已迁移至新地址",
+    "desc_en": "Read-only mirror; development moved to a new site",
+    "metric_zh": "15,572 星",
+    "metric_en": "15,572 stars"
+   },
+   {
+    "name": "HKUDS/Game-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "lang": "JavaScript",
+    "desc_zh": "边玩游戏边学习的项目",
+    "desc_en": "Play games and learn anything",
+    "metric_zh": "5,763 星",
+    "metric_en": "5,763 stars"
+   },
+   {
+    "name": "tiann/iDroid",
+    "repo": "",
+    "url": "https://github.com/tiann/iDroid",
+    "lang": "C++",
+    "desc_zh": "在安卓上运行iOS应用",
+    "desc_en": "Run iOS apps on Android",
+    "metric_zh": "4,688 星",
+    "metric_en": "4,688 stars"
+   },
+   {
+    "name": "RitOnchain/awesome-claude-trading",
+    "repo": "",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "lang": "Python",
+    "desc_zh": "Claude交易资源精选列表",
+    "desc_en": "Curated list of Claude trading resources",
+    "metric_zh": "4,187 星",
+    "metric_en": "4,187 stars"
+   },
+   {
+    "name": "51bodila/quant-trading-math",
+    "repo": "",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "lang": "Python",
+    "desc_zh": "量化交易机器人数学公式与函数集",
+    "desc_en": "Math formulas and tested Python functions for quant trading bots",
+    "metric_zh": "3,010 星",
+    "metric_en": "3,010 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI调用40多种模型生成AI视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI",
+    "metric_zh": "本周 29,900 次安装",
+    "metric_en": "29,900 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并对照原版验证",
+    "desc_en": "Rewrite your app in Rust piece by piece, checked against original",
+    "metric_zh": "15,923 星",
+    "metric_en": "15,923 stars"
+   },
+   {
+    "name": "Aaryan1524/Visualize",
+    "repo": "",
+    "url": "https://github.com/Aaryan1524/Visualize",
+    "lang": "HTML",
+    "desc_zh": "把一句话请求变成分步可视化讲解",
+    "desc_en": "Turns a one-line request into a step-through visual explanation",
+    "metric_zh": "1,577 星",
+    "metric_en": "1,577 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI代理使用的浏览器自动化命令行工具",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 24,900 次安装",
+    "metric_en": "24,900 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的5%函数移植到Rust并验证一致",
+    "desc_en": "Port only the slow 5% to Rust and prove equivalence",
+    "metric_zh": "7,218 星",
+    "metric_en": "7,218 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 297,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 51,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
