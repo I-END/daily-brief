@@ -1,0 +1,923 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T07:08:20-05:00",
+ "must_know": [
+  {
+   "zh": "习近平将赴美出席二十国集团领导人峰会，特朗普称将延长对华贸易休战期。",
+   "en": "Xi will attend the G20 summit in the US, and Trump said the US-China trade truce will be extended.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.news.cn/world/20261211/0c5ee05461c04ce4a1df445582eec7f3/c.html"
+  },
+  {
+   "zh": "美联储再次加息，特朗普指责其利率政策导致股市大跌。",
+   "en": "The Fed raised rates again, and Trump blamed its rate policy for the stock market plunge.",
+   "topic": "finance",
+   "index": 0,
+   "url": "http://www.china.com.cn/opinion2020/2026-12/11/content_118809535.shtml"
+  },
+  {
+   "zh": "中央经济工作会议在北京举行，部署2027年经济工作，就业成为最大关切。",
+   "en": "The Central Economic Work Conference set China's 2027 economic agenda, with employment the top concern.",
+   "topic": "finance",
+   "index": 1,
+   "url": "https://wap.eastmoney.com/a/202612103952717055.html"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "Anthropic上调AI灾难风险评估",
+     "title_en": "Anthropic raises catastrophic AI risk assessment",
+     "summary_zh": "Anthropic上调对AI灾难性风险的评估，CEO批评部分科技领袖；其CEO达里奥当选《时代》年度人物。",
+     "summary_en": "Anthropic raised its assessment of catastrophic AI risks and its CEO criticized tech leaders; the CEO was named Time's Person of the Year.",
+     "links": [
+      {
+       "url": "https://en.philenews.com/international/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticizes-tech-leaders/",
+       "label_zh": "Philenews",
+       "label_en": "Philenews",
+       "side": "us"
+      },
+      {
+       "url": "https://en.vijesti.me/news-b/tehno/840814/Anthropic-increased-the-assessment-of-the-risk-of-catastrophic-consequences-and-the-director-also-criticizes-technological-leaders",
+       "label_zh": "vijesti.me",
+       "label_en": "vijesti.me",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2114469144280183492",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "科技巨头与AI监管动向",
+     "title_en": "Big Tech and AI regulation moves",
+     "summary_zh": "英伟达、微软等据报联合反对华盛顿收紧开源权重AI；OpenAI设立首个中国内地子公司；Meta的Muse AI代理在港台上线。",
+     "summary_en": "Nvidia and Microsoft reportedly rally Big Tech against a potential open-weight AI crackdown; OpenAI sets up its first mainland China subsidiary; Meta's Muse agent launches in Hong Kong and Taiwan.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line",
+       "label_zh": "Benzinga",
+       "label_en": "Benzinga",
+       "side": "us"
+      },
+      {
+       "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "英伟达芯片与对华出口争议",
+     "title_en": "Nvidia chips and China export dispute",
+     "summary_zh": "博通AI芯片销售大增245%；黄仁勋称将加强监管防止芯片流入中国，外交部回应；英伟达对华出口时间线引发关注。",
+     "summary_en": "Broadcom's AI chip sales surge 245%; Jensen Huang says he will tighten controls to keep chips out of China, drawing a Foreign Ministry response; Nvidia's China export timeline draws scrutiny.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34676378",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chosun.com/english/industry-en/2026/12/11/QR36ZPJRDVGFRI4ZU3GYHDX7ZA/",
+       "label_zh": "조선일보",
+       "label_en": "조선일보",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bjnews.com.cn/detail/1796975123129801.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "AI就业冲击与市场担忧",
+     "title_en": "AI job risks and market worries",
+     "summary_zh": "习近平首次将AI就业风险纳入中国经济议程；AI担忧引发科技股抛售，比尔·盖茨谈AI风险。",
+     "summary_en": "Xi puts AI job risks on China's economic agenda for the first time; AI concerns drive a tech selloff, and Bill Gates discusses AI risks.",
+     "links": [
+      {
+       "url": "https://www.bjnews.com.cn/detail/1796973238168095.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+       "label_zh": "Bloomberg.com",
+       "label_en": "Bloomberg.com",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国多地推进AI布局",
+     "title_en": "China expands AI initiatives",
+     "summary_zh": "四川青少年人工智能学院揭牌，北京怀柔发布AI元数空间，联合国机构与政企学界在香港共话AI治理。",
+     "summary_en": "Sichuan launches a youth AI academy, Beijing's Huairou releases an AI data space, and UN agencies, government and industry discuss AI governance in Hong Kong.",
+     "links": [
+      {
+       "url": "https://www.stdaily.com/web/gdxw/2026-12/11/content_628608.html",
+       "label_zh": "中国科技网",
+       "label_en": "中国科技网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.ncsti.gov.cn/kjdt/scyq/hrkxc/cqdt/202612/t20261211_269023.html",
+       "label_zh": "国际科技创新中心",
+       "label_en": "国际科技创新中心",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.yzwb.net/news/ch/202612/t20261211_421381.html",
+       "label_zh": "紫牛新闻",
+       "label_en": "紫牛新闻",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美联储加息引发股市大跌",
+     "title_en": "Fed rate hike sparks stock selloff",
+     "summary_zh": "美联储再次加息并计划继续加息，特朗普指责其利率政策“疯狂”导致股市大跌，科技股遭抛售。",
+     "summary_en": "The Fed raised rates again and plans more, Trump blamed its 'insane' rate policy for the market slide, and tech stocks sold off.",
+     "links": [
+      {
+       "url": "http://www.china.com.cn/opinion2020/2026-12/11/content_118809535.shtml",
+       "label_zh": "中国网",
+       "label_en": "中国网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中央经济工作会议定调2027",
+     "title_en": "Central Economic Work Conference sets 2027 tone",
+     "summary_zh": "中央经济工作会议在北京举行，部署2027年经济工作，就业成为最大关切，明年继续提高养老金。",
+     "summary_en": "The Central Economic Work Conference in Beijing set the 2027 economic agenda, with employment the top concern and pensions to rise again next year.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612103952717055.html",
+       "label_zh": "东方财富网",
+       "label_en": "东方财富网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://cn.wsj.com/articles/china-signals-stimulus-status-quo-heading-into-2027-1b1b8e0a",
+       "label_zh": "华尔街日报中文网",
+       "label_en": "华尔街日报中文网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "好市多财报超预期",
+     "title_en": "Costco earnings beat estimates",
+     "summary_zh": "好市多季度盈利和销售超出预期，CEO称公司善用规模优势。",
+     "summary_en": "Costco's quarterly earnings and sales beat expectations, with its CEO citing the company's scale advantage.",
+     "links": [
+      {
+       "url": "https://www.investors.com/news/costco-earnings-q1-costco-stock-surging-sales-rising-rates/",
+       "label_zh": "Investor's Business Daily",
+       "label_en": "Investor's Business Daily",
+       "side": "us"
+      },
+      {
+       "url": "https://alleywatch.com/2026/12/nyc-startup-funding-top-largest-november-2026-vc/",
+       "label_zh": "AlleyWatch",
+       "label_en": "AlleyWatch",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=cCzZmPP0QXQ",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "AI数据中心热潮资金承压",
+     "title_en": "AI data center boom faces funding strain",
+     "summary_zh": "有数据中心承建商暂停西弗吉尼亚项目，引发对AI数据中心热潮是否缺钱的讨论。",
+     "summary_en": "A data center builder paused a West Virginia project, raising questions over whether the AI data center boom is running out of money.",
+     "links": [
+      {
+       "url": "https://www.politico.eu/article/banks-face-big-bills-if-ai-agents-go-rogue/",
+       "label_zh": "POLITICO.eu",
+       "label_en": "POLITICO.eu",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=DKls9V7zM1Q",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "大众奔驰推进裁员与降本",
+     "title_en": "VW, Mercedes push job cuts and cost cuts",
+     "summary_zh": "大众推出目标裁员10万人的离职激励计划；奔驰与劳工达成协议，工人每周无酬多干2.5小时以保留德国工厂。",
+     "summary_en": "Volkswagen launched a buyout plan aimed at cutting 100,000 jobs; Mercedes agreed with labor to keep German plants in exchange for 2.5 unpaid extra hours a week.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2114328287409467941",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "习近平将赴美出席G20峰会",
+     "title_en": "Xi to attend G20 summit in US",
+     "summary_zh": "习近平将赴美国出席二十国集团领导人峰会；特朗普表示将延长对华贸易休战期，并称曾就梁杰财案致电习近平。",
+     "summary_en": "Xi will travel to the US for the G20 summit; Trump said the US-China trade truce will be extended and that he called Xi about the Liang Jiecai case.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261211/0c5ee05461c04ce4a1df445582eec7f3/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.arkansasonline.com/news/2026/dec/11/trump-us-china-to-extend-truce/",
+       "label_zh": "The Arkansas Democrat-Gazette",
+       "label_en": "The Arkansas Democrat-Gazette",
+       "side": "us"
+      },
+      {
+       "url": "https://international.caixin.com/2026-12-11/102514339.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "以色列内塔尼亚胡时代结束",
+     "title_en": "Netanyahu era ends in Israel",
+     "summary_zh": "艾森科特当选以色列总理，内塔尼亚胡在议会讲话时拒绝结束发言引混乱；特朗普邀请艾森科特访白宫。",
+     "summary_en": "Eisenkot was voted in as Israel's prime minister; Netanyahu refused to end his Knesset speech amid chaos; Trump invited Eisenkot to the White House.",
+     "links": [
+      {
+       "url": "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit",
+       "label_zh": "Axios",
+       "label_en": "Axios",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=hz-OsNSzeII",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2796220",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美众议院通过结束伊朗战争决议",
+     "title_en": "US House votes to end Iran war",
+     "summary_zh": "美国众议院再次通过战争权力决议，寻求结束对伊朗的战争，四名共和党人支持。",
+     "summary_en": "The US House passed another war powers resolution seeking to end the war on Iran, with support from four Republicans.",
+     "links": [
+      {
+       "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "基辅发生汽车爆炸致四人死亡",
+     "title_en": "Car explosion in Kyiv kills four",
+     "summary_zh": "基辅市中心发生汽车爆炸，造成四人死亡。",
+     "summary_en": "Four people were killed after a car explosion in central Kyiv.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/HkQjRK8616c",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "外交部回应历史与外交议题",
+     "title_en": "China FM addresses history, diplomacy",
+     "summary_zh": "外交部称南京大屠杀是日本军国主义的严重反人类罪行，回应日本部分势力篡改历史，并表态重视中欧关系。",
+     "summary_en": "The Foreign Ministry called the Nanjing Massacre a severe crime against humanity, responded to Japanese attempts to alter history, and stressed ties with Europe.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261211/03072d135f0e43eb958ffe3a9f904566/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34676444",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://xinwen.bjd.com.cn/content/s6b1ba516e4b039a8e2f4ae0e.html",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "B站因电诈问题被约谈",
+     "title_en": "Bilibili summoned over telecom fraud",
+     "summary_zh": "B站因电诈问题被有关部门约谈。",
+     "summary_en": "Bilibili was summoned by authorities over telecom fraud issues.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23B%E7%AB%99%E5%9B%A0%E7%94%B5%E8%AF%88%E9%97%AE%E9%A2%98%E8%A2%AB%E7%BA%A6%E8%B0%88%23&t=31&band_rank=4&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "山东阳谷供暖延误超20天",
+     "title_en": "Yanggu heating delayed over 20 days",
+     "summary_zh": "山东阳谷供暖延误超20天，十余万居民受影响，央视《焦点访谈》报道后当地成立工作组。",
+     "summary_en": "Heating in Yanggu, Shandong was delayed over 20 days, affecting more than 100,000 residents; a working group was set up after CCTV reported on it.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113970988941587693",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "长沙公安称暂不解禁摩托车",
+     "title_en": "Changsha police keep motorcycle ban",
+     "summary_zh": "长沙公安称摩托车是引发事故的主要车种，暂不解禁，引发对该判定依据的讨论。",
+     "summary_en": "Changsha police said motorcycles are the main cause of accidents and the ban will stay, prompting debate over the evidence.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2112930088551453244",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "山东艺考被曝剪考生睫毛",
+     "title_en": "Shandong art exam clips lashes",
+     "summary_zh": "山东艺考被曝多名考生因睫毛过翘被考务人员当场剪掉原生睫毛，引发是否矫枉过正的争议。",
+     "summary_en": "Several candidates in Shandong's art exam had their natural eyelashes cut off by staff for being too curled, sparking debate over overcorrection.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2114323739173320127",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "员工离职手机被公司远程格式化",
+     "title_en": "Phone wiped remotely on resignation",
+     "summary_zh": "男子离职沟通会上手机被公司远程恢复出厂设置，个人数据全部丢失，公司称员工应自行承担。",
+     "summary_en": "A man's phone was remotely factory-reset during a resignation meeting, wiping all personal data; the company said he bears the consequences.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2114726022436463303",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "梁杰财案引发多方反应",
+     "title_en": "Reactions mount in Liang Jiecai case",
+     "summary_zh": "特朗普再批梁杰财案嫌犯是“禽兽”，并称曾致电习近平；15岁嫌犯指控降格为袭击未遂，千万美元捐款不属遗产。",
+     "summary_en": "Trump again called the suspect in the Liang Jiecai case an 'animal' and said he called Xi; the 15-year-old's charge was reduced to attempted assault and a $10 million donation is not part of the estate.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.jfdaily.com/news/detail?id=1229140",
+       "label_zh": "上观新闻",
+       "label_en": "上观新闻",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/jovlSOeUBro",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "大规模网络攻击泄露护照数据",
+     "title_en": "Cyber hack leaks passport data",
+     "summary_zh": "移民系统遭黑客攻击，多国政要护照和签证申请信息疑似泄露；ShinyHunters对FBI的黑客攻击波及超10万人。",
+     "summary_en": "A hack of immigration systems apparently leaked passports and visa applications of global figures; ShinyHunters' FBI hack hit over 100,000 people.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=ga7dSVu4GmA",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=TUIJVBAVYdI",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫与美联储理事库克交锋",
+     "title_en": "White House clashes with Fed's Cook",
+     "summary_zh": "白宫与美联储理事库克的律师就证据共享争执；特朗普要求白宫律师审查总统赦免行业。",
+     "summary_en": "The White House and Fed Governor Cook's lawyer clashed over evidence sharing; Trump ordered White House lawyers to review the presidential pardon industry.",
+     "links": [
+      {
+       "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
+       "label_zh": "The Guardian",
+       "label_en": "The Guardian",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cbsnews.com/news/trump-pardon-industry-review/",
+       "label_zh": "CBS News",
+       "label_en": "CBS News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国移民执法与性勒索案",
+     "title_en": "US immigration raid, sextortion case",
+     "summary_zh": "一对夫妇称因移民维权成为国土安全部突袭目标；一名尼日利亚男子在关联青少年死亡的性勒索案中认罪。",
+     "summary_en": "A couple said they were targeted in an HSI raid over immigration activism; a Nigerian man pleaded guilty in a sextortion case linked to a teen's death.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/zIFs3vLj9pM",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=PCuW9WAj_gQ",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "曼达尼办首场光明节招待会",
+     "title_en": "Mamdani hosts first Hanukkah reception",
+     "summary_zh": "纽约市长曼达尼举办首场光明节招待会；白宫称油价下跌带来实惠。",
+     "summary_en": "NYC Mayor Mamdani hosted his first Hanukkah reception; the White House touted falling gas prices as real relief.",
+     "links": [
+      {
+       "url": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
+       "label_zh": "The White House (.gov)",
+       "label_en": "The White House (.gov)",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/MVgeXFBea10",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "习近平将赴美出席G20峰会",
+    "en": "Xi to attend G20 summit in US",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2797492",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "中央经济工作会议",
+    "en": "Central Economic Work Conference",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2797438",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜",
+    "platforms_en": "Douyin, Weibo, Zhihu"
+   },
+   {
+    "zh": "内塔尼亚胡下台",
+    "en": "Netanyahu steps down",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2796220",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "B站因电诈问题被约谈",
+    "en": "Bilibili summoned over fraud",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23B%E7%AB%99%E5%9B%A0%E7%94%B5%E8%AF%88%E9%97%AE%E9%A2%98%E8%A2%AB%E7%BA%A6%E8%B0%88%23&t=31&band_rank=4&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "大众汽车目标裁员10万人",
+    "en": "Volkswagen targets 100,000 job cuts",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2114328287409467941",
+    "platforms_zh": "知乎热榜",
+    "platforms_en": "Zhihu"
+   }
+  ],
+  "us": [
+   {
+    "zh": "小猴Punch",
+    "en": "Punch",
+    "note_zh": "日本市川动物园人气雪猴去世",
+    "note_en": "Popular snow monkey at Japan's Ichikawa zoo has died",
+    "url": "https://x.com/search?q=Punch",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "TGA游戏大奖",
+    "en": "The Game Awards",
+    "note_zh": "年度游戏颁奖典礼",
+    "note_en": "Annual video game awards show",
+    "url": "https://x.com/search?q=%23TheGameAwards",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "巴勒斯坦",
+    "en": "Palestine",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Palestine",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Xbox与微软",
+    "en": "Xbox / Microsoft",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Xbox",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "塞尔达与蒂法",
+    "en": "Zelda / Tifa",
+    "note_zh": "游戏角色与联动话题",
+    "note_en": "Game characters and crossover topics",
+    "url": "https://x.com/search?q=Zelda",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "mksglu/context-mode",
+    "repo": "",
+    "url": "https://github.com/mksglu/context-mode",
+    "lang": "JavaScript",
+    "desc_zh": "本地插件，把工具输出移出上下文窗口",
+    "desc_en": "Local plugin keeping tool output out of the agent context window",
+    "metric_zh": "今天 +469 星",
+    "metric_en": "+469 stars today"
+   },
+   {
+    "name": "cloudflare/security-audit-skill",
+    "repo": "",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "lang": "JavaScript",
+    "desc_zh": "多阶段安全审计的编码代理技能",
+    "desc_en": "Coding-agent skill for multi-phase security audits with verified findings",
+    "metric_zh": "今天 +453 星",
+    "metric_en": "+453 stars today"
+   },
+   {
+    "name": "langbot-app/LangBot",
+    "repo": "",
+    "url": "https://github.com/langbot-app/LangBot",
+    "lang": "Python",
+    "desc_zh": "在聊天平台中运行AI代理与工作流",
+    "desc_en": "AI agents and workflows running inside chat platforms",
+    "metric_zh": "今天 +1,555 星",
+    "metric_en": "+1,555 stars today"
+   },
+   {
+    "name": "koala73/worldmonitor",
+    "repo": "",
+    "url": "https://github.com/koala73/worldmonitor",
+    "lang": "TypeScript",
+    "desc_zh": "实时全球情报仪表盘与API",
+    "desc_en": "Real-time global intelligence dashboard, API and MCP server",
+    "metric_zh": "今天 +673 星",
+    "metric_en": "+673 stars today"
+   },
+   {
+    "name": "KKKKhazix/khazix-skills",
+    "repo": "",
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "lang": "Python",
+    "desc_zh": "卡兹克开源的AI技能合集",
+    "desc_en": "Open-source collection of AI agent skills",
+    "metric_zh": "今天 +175 星",
+    "metric_en": "+175 stars today"
+   },
+   {
+    "name": "hindsightai/hindsight",
+    "repo": "",
+    "url": "https://github.com/hindsightai/hindsight",
+    "lang": "Python",
+    "desc_zh": "会学习的代理记忆系统",
+    "desc_en": "Agent memory system that learns",
+    "metric_zh": "今天 +1,288 星",
+    "metric_en": "+1,288 stars today"
+   },
+   {
+    "name": "forcedotcom/sf-skills",
+    "repo": "",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "lang": "Python",
+    "desc_zh": "Salesforce应用构建代理技能集",
+    "desc_en": "Salesforce agent skills for building applications",
+    "metric_zh": "今天 +213 星",
+    "metric_en": "+213 stars today"
+   },
+   {
+    "name": "MiniMax-AI/minimax-code",
+    "repo": "",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "lang": "TypeScript",
+    "desc_zh": "在成本与注意力约束下的编程模型",
+    "desc_en": "Coding model built for cost and attention constraints",
+    "metric_zh": "今天 +413 星",
+    "metric_en": "+413 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "larpcity/larp",
+    "repo": "",
+    "url": "https://github.com/larpcity/larp",
+    "lang": "HLSL",
+    "desc_zh": "LarpCity主仓库的只读镜像",
+    "desc_en": "Read-only mirror of the LarpCity main repository",
+    "metric_zh": "15,860 星",
+    "metric_en": "15,860 stars"
+   },
+   {
+    "name": "tiann/iDroid",
+    "repo": "",
+    "url": "https://github.com/tiann/iDroid",
+    "lang": "C++",
+    "desc_zh": "在设备上运行iOS应用",
+    "desc_en": "Run iOS apps on your device",
+    "metric_zh": "6,616 星",
+    "metric_en": "6,616 stars"
+   },
+   {
+    "name": "HKUDS/Game-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "lang": "JavaScript",
+    "desc_zh": "边玩游戏边学习的项目",
+    "desc_en": "Play games and learn anything",
+    "metric_zh": "6,065 星",
+    "metric_en": "6,065 stars"
+   },
+   {
+    "name": "RitOnchain/awesome-claude-trading",
+    "repo": "",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "lang": "Python",
+    "desc_zh": "Claude交易资源精选列表",
+    "desc_en": "Curated list of Claude trading resources",
+    "metric_zh": "4,286 星",
+    "metric_en": "4,286 stars"
+   },
+   {
+    "name": "51bodila/all-uncensored-ai",
+    "repo": "",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "lang": "Python",
+    "desc_zh": "一键本地安装无审查AI模型",
+    "desc_en": "One-command local install of uncensored AI models",
+    "metric_zh": "3,202 星",
+    "metric_en": "3,202 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI调用多种模型生成AI视频",
+    "desc_en": "Generate AI videos with many models via CLI",
+    "metric_zh": "本周 29,900 次安装",
+    "metric_en": "29,900 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并校验",
+    "desc_en": "Rewrite your app in Rust piece by piece, verified",
+    "metric_zh": "16,056 星",
+    "metric_en": "16,056 stars"
+   },
+   {
+    "name": "mankidev/antialgorithm",
+    "repo": "",
+    "url": "https://github.com/mankidev/antialgorithm",
+    "lang": "Python",
+    "desc_zh": "让模型避开平庸首选的技能",
+    "desc_en": "Skill steering models away from average first picks",
+    "metric_zh": "1,346 星",
+    "metric_en": "1,346 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "面向AI代理的浏览器自动化CLI",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 24,000 次安装",
+    "metric_en": "24,000 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的5%代码移植到Rust",
+    "desc_en": "Port only the slow 5% of code to Rust",
+    "metric_zh": "7,249 星",
+    "metric_en": "7,249 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 296,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 48,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
