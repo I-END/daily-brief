@@ -1,0 +1,863 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T17:28:51-05:00",
+ "must_know": [
+  {
+   "zh": "习近平将赴美出席G20峰会，白宫称特朗普将于周二与习近平共进晚餐。",
+   "en": "Xi will attend the G20 summit in the US, and the White House says Trump will host him for dinner on Tuesday.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://jhsjk.people.cn/article/40849975"
+  },
+  {
+   "zh": "中央经济工作会议部署明年经济工作，强调“六个重大问题”。",
+   "en": "The Central Economic Work Conference set next year's economic priorities, stressing six major issues.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.news.cn/20261212/9d27bb71ef9b462292d7aa7c1126bfea/c.html"
+  },
+  {
+   "zh": "特朗普与普京通话，同意节日停火并交换囚犯。",
+   "en": "Trump and Putin agreed to holiday ceasefires and a prisoner swap in a phone call.",
+   "topic": "us_china_world",
+   "index": 3,
+   "url": "https://epaper.scdaily.cn/shtml/scrb/20261213/1096887.html"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "OpenAI发布新模型Astra",
+     "title_en": "OpenAI launches new Astra model",
+     "summary_zh": "OpenAI推出新模型Astra，此前更新曾引发反弹，外界呼吁放缓AI竞赛。",
+     "summary_en": "OpenAI unveiled its new Astra model after backlash to a prior update, amid growing calls to slow the AI race.",
+     "links": [
+      {
+       "url": "https://techxplore.com/news/2026-12-openai-ai.html",
+       "label_zh": "Tech Xplore",
+       "label_en": "Tech Xplore",
+       "side": "us"
+      },
+      {
+       "url": "https://www.business-standard.com/technology/tech-news/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update-126121200119_1.html",
+       "label_zh": "Business Standard",
+       "label_en": "Business Standard",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "Anthropic推迟下一代Claude",
+     "title_en": "Anthropic delays next Claude model",
+     "summary_zh": "Anthropic以安全担忧为由推迟发布下一代Claude模型。",
+     "summary_en": "Anthropic delayed its next Claude model, citing safety concerns.",
+     "links": [
+      {
+       "url": "https://mashable.com/tech/anthropic-delaying-claude-plus-more-pressure-on-congress-ai-bill",
+       "label_zh": "Mashable",
+       "label_en": "Mashable",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "Anthropic CEO称黄仁勋扎克伯格不懂AI",
+     "title_en": "Amodei says Huang, Zuckerberg don't understand AI",
+     "summary_zh": "Anthropic首席执行官阿莫迪称黄仁勋和扎克伯格不了解AI系统复杂性，引发热议。",
+     "summary_en": "Anthropic CEO Dario Amodei said Jensen Huang and Mark Zuckerberg don't understand the complexity of AI systems, sparking debate.",
+     "links": [
+      {
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
+       "label_zh": "Tom's Hardware",
+       "label_en": "Tom's Hardware",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2114682158409447398",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美议员推法案防AI泡沫救助",
+     "title_en": "Lawmakers push bill on AI bubble bailouts",
+     "summary_zh": "希夫、沃伦等警告AI支出泡沫，提出法案反对用纳税人资金救助。",
+     "summary_en": "Schiff, Warren and Ocasio-Cortez warned of an AI spending bubble and introduced a bill against taxpayer-funded bailouts.",
+     "links": [
+      {
+       "url": "https://www.tradingview.com/news/benzinga:43b25a3b6094b:0-don-t-expect-a-taxpayer-funded-bailout-if-the-ai-bubble-pops-alexandria-ocasio-cortez-adam-schiff-introduce-bill-as-elizabeth-warren-calls-out-big-tech-billionaires/",
+       "label_zh": "TradingView",
+       "label_en": "TradingView",
+       "side": "us"
+      },
+      {
+       "url": "https://www.benzinga.com/markets/tech/26/12/64101639/lawmakers-warn-ai-investment-bubble-taxpayer-bailout-risks",
+       "label_zh": "Benzinga",
+       "label_en": "Benzinga",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "小米推出首个Loop模型MiMiMo",
+     "title_en": "Xiaomi launches MiMiMo loop model",
+     "summary_zh": "小米正式推出MiMiMo，将循环语言模型扩展为7000亿参数的HySparse2架构。",
+     "summary_en": "Xiaomi launched MiMiMo, extending a loop language model into a 700-billion-parameter HySparse2 architecture.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2114126540820715229",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "国际油价单日暴跌超7%",
+     "title_en": "Oil plunges more than 7% in a day",
+     "summary_zh": "国际油价延续跌势，WTI原油期货单日跌7.14%，报76.058美元/桶。",
+     "summary_en": "Oil extended losses, with WTI crude futures falling 7.14% to $76.058 a barrel in a single day.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2114861969903769230",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "银行股重挫引发市场担忧",
+     "title_en": "Plunging bank stocks worry markets",
+     "summary_zh": "彭博称银行股暴跌是市场与经济的危险信号，美联储紧缩抽走华尔街流动性。",
+     "summary_en": "Bloomberg called plunging bank stocks a dangerous sign for markets and the economy, as Fed tightening drains liquidity.",
+     "links": [
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+       "label_zh": "Bloomberg",
+       "label_en": "Bloomberg",
+       "side": "us"
+      },
+      {
+       "url": "https://fortune.com/2026/12/12/fed-rate-hikes-stock-market-selloff-ai-consumer-spending-inflation-target-cuts/",
+       "label_zh": "Fortune",
+       "label_en": "Fortune",
+       "side": "us"
+      },
+      {
+       "url": "https://www.moomoo.com/news/post/1007424321/the-federal-reserve-s-aggressive-tightening-has-drained-wall-street",
+       "label_zh": "Moomoo",
+       "label_en": "Moomoo",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "衰退风险上升引发关注",
+     "title_en": "Recession risk rising, strategists warn",
+     "summary_zh": "华尔街日报称衰退风险正在上升，策略师列出2027年股市两大威胁。",
+     "summary_en": "The WSJ said recession risk is rising, while a strategist flagged the two biggest threats to stocks in 2027.",
+     "links": [
+      {
+       "url": "https://www.wsj.com/economy/central-banking/recession-risk-is-rising-heres-when-to-worry-bc968558",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/markets/article/the-2-biggest-threats-to-the-stock-market-in-2027-strategist-123021346.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "央行支持汇金发挥类平准基金功能",
+     "title_en": "PBOC backs Huijin's market-stabilization role",
+     "summary_zh": "央行表示支持中央汇金公司发挥“类平准基金”功能，维护金融市场稳定。",
+     "summary_en": "China's central bank said it supports Central Huijin acting as a quasi-stabilization fund to keep financial markets stable.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612123954140978.html",
+       "label_zh": "东方财富网",
+       "label_en": "东方财富网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "投资者聚焦科技财报",
+     "title_en": "Investors eye tech earnings after rough week",
+     "summary_zh": "经历震荡一周后，投资者寄望科技股财报，Micron与Oracle等将公布业绩。",
+     "summary_en": "After a bruising week, investors looked to tech earnings, with Micron and Oracle among companies due to report.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.openingbelldailynews.com/p/micron-oracle-earnings-week-ahead-dec-12-2026",
+       "label_zh": "Opening Bell Daily",
+       "label_en": "Opening Bell Daily",
+       "side": "us"
+      },
+      {
+       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/",
+       "label_zh": "Investor's Business Daily",
+       "label_en": "Investor's Business Daily",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "习近平将赴美出席G20峰会",
+     "title_en": "Xi to attend G20 summit in Miami",
+     "summary_zh": "习近平将赴美国出席G20峰会，白宫称特朗普将于周二与习近平共进晚餐，美方降低会晤预期。",
+     "summary_en": "Xi will attend the G20 summit in the US; the White House said Trump will host Xi for dinner Tuesday, while lowering expectations for the meeting.",
+     "links": [
+      {
+       "url": "https://jhsjk.people.cn/article/40849975",
+       "label_zh": "习近平系列重要讲话数据库",
+       "label_en": "习近平系列重要讲话数据库",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.politico.com/news/2026/12/12/white-house-trump-xi-miami-01208469",
+       "label_zh": "Politico",
+       "label_en": "Politico",
+       "side": "us"
+      },
+      {
+       "url": "https://www.chinanews.com/gn/z/cf202612/index.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美贸易休兵科技博弈加剧",
+     "title_en": "US-China tech rivalry intensifies",
+     "summary_zh": "学者称“习特四会”前中美贸易休兵但科技博弈加剧，明年或开打新一轮科技战。",
+     "summary_en": "Scholars said the US-China trade truce holds ahead of the fourth Xi-Trump meeting, but tech rivalry is intensifying and a new tech war may start next year.",
+     "links": [
+      {
+       "url": "https://www.zaobao.com.sg/news/china/story20261212-10145795",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+       "label_zh": "The Guardian",
+       "label_en": "The Guardian",
+       "side": "us"
+      },
+      {
+       "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/",
+       "label_zh": "Just Security",
+       "label_en": "Just Security",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国约谈通用等美国车企",
+     "title_en": "China summons GM, other US automakers",
+     "summary_zh": "中国就美国拟议的联网汽车安全法案约谈通用等美国车企，警告相关禁令。",
+     "summary_en": "China summoned GM and other US automakers over a proposed connected-vehicle security bill, warning about the car ban.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34685435",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-warns-us-automakers-including-gm-over-proposed-car-ban",
+       "label_zh": "Bloomberg",
+       "label_en": "Bloomberg",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普普京通话谈停火",
+     "title_en": "Trump, Putin discuss holiday ceasefire",
+     "summary_zh": "特朗普与普京通话，同意节日停火并交换囚犯；特朗普还敦促泽连斯基赴莫斯科谈判。",
+     "summary_en": "Trump and Putin agreed to holiday ceasefires and a prisoner swap; Trump also urged Zelensky to go to Moscow for talks.",
+     "links": [
+      {
+       "url": "https://epaper.scdaily.cn/shtml/scrb/20261213/1096887.html",
+       "label_zh": "四川日报",
+       "label_en": "四川日报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+       "label_zh": "France 24",
+       "label_en": "France 24",
+       "side": "us"
+      },
+      {
+       "url": "https://epaper.tianjinwe.com/tjrb/html/2026-12/13/content_143082_4103360.htm",
+       "label_zh": "天津日报",
+       "label_en": "天津日报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "外交部批日本部署远程导弹",
+     "title_en": "China slams Japan missile deployment",
+     "summary_zh": "外交部称日本部署远程导弹再次暴露其“再军事化”动向。",
+     "summary_en": "China's Foreign Ministry said Japan's deployment of long-range missiles again exposes its push toward remilitarization.",
+     "links": [
+      {
+       "url": "https://cn.chinadiplomacy.org.cn/2026-12/11/content_118810654.shtml",
+       "label_zh": "习近平外交思想和新时代中国外交",
+       "label_en": "习近平外交思想和新时代中国外交",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "中央经济工作会议释放政策信号",
+     "title_en": "Central Economic Work Conference signals policy",
+     "summary_zh": "中央经济工作会议部署明年经济工作，强调“六个重大问题”，各地传达学习会议精神。",
+     "summary_en": "The Central Economic Work Conference set priorities for next year's economy, stressing six major issues, with localities relaying the spirit.",
+     "links": [
+      {
+       "url": "https://www.news.cn/20261212/9d27bb71ef9b462292d7aa7c1126bfea/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196079.html",
+       "label_zh": "人民日报",
+       "label_en": "人民日报",
+       "side": "cn"
+      },
+      {
+       "url": "https://jingji.cctv.com/2026/12/12/ARTIsfHltkepQyb2HOdphWoS261212.shtml",
+       "label_zh": "经济频道",
+       "label_en": "经济频道",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "南京大屠杀死难者国家公祭日",
+     "title_en": "National memorial day for Nanjing Massacre victims",
+     "summary_zh": "12月13日是南京大屠杀死难者国家公祭日。",
+     "summary_en": "December 13 marks the National Memorial Day for the victims of the Nanjing Massacre.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5&t=31&band_rank=27&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "粮食产量连续3年超1.4万亿斤",
+     "title_en": "Grain output tops 1.4 trillion jin for 3rd year",
+     "summary_zh": "中国粮食产量连续3年保持在1.4万亿斤以上。",
+     "summary_en": "China's grain output has stayed above 1.4 trillion jin for three consecutive years.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E7%B2%AE%E9%A3%9F%E4%BA%A7%E9%87%8F%E8%BF%9E%E7%BB%AD3%E5%B9%B41.4%E4%B8%87%E4%BA%BF%E6%96%A4%E4%BB%A5%E4%B8%8A%23&t=31&band_rank=3&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "坐飞机带充电宝要求再升级",
+     "title_en": "New rules for power banks on flights",
+     "summary_zh": "充电宝新国标出台，乘坐飞机携带充电宝的要求进一步升级。",
+     "summary_en": "New national standards for power banks further tighten rules on carrying them on flights.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%23&t=31&band_rank=5&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "互扇事件教师称身心受影响",
+     "title_en": "Teacher in slapping incident speaks out",
+     "summary_zh": "互扇事件教师称吃不下睡不着，并对学校公布其姓名感到不适。",
+     "summary_en": "The teacher in the mutual-slapping incident said she cannot eat or sleep and is uncomfortable that the school disclosed her name.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%92%E6%89%87%E4%BA%8B%E4%BB%B6%E6%95%99%E5%B8%88%E7%A7%B0%E5%90%83%E4%B8%8D%E4%B8%8B%E7%9D%A1%E4%B8%8D%E7%9D%80%23&t=31&band_rank=11&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "密尔沃基清真寺枪击案",
+     "title_en": "Gunman opens fire at Milwaukee mosque",
+     "summary_zh": "密尔沃基伊斯兰中心遭枪手开火，一名正在做志愿者的男子遇害，特朗普称赞保安勇敢。",
+     "summary_en": "A gunman opened fire at a Milwaukee Islamic center, killing a man who was volunteering; Trump praised a brave security guard.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/CFZ8Fk1-mp0",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/9kv-P-2fmbQ",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普签署短期拨款法案",
+     "title_en": "Trump signs short-term funding bill",
+     "summary_zh": "特朗普签署短期拨款法案，避免美国政府停摆。",
+     "summary_en": "Trump signed a short-term funding bill, averting a US government shutdown.",
+     "links": [
+      {
+       "url": "https://news.ifeng.com/c/8yoJG7ALvnw",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+       "label_zh": "PBS",
+       "label_en": "PBS",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=ryooRAXZYVE",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普将在G20签美越贸易协议",
+     "title_en": "Trump to sign Vietnam trade deal at G20",
+     "summary_zh": "白宫称特朗普将在G20峰会期间与越南签署贸易协议。",
+     "summary_en": "The White House said Trump will sign a trade deal with Vietnam during the G20 summit.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
+       "label_zh": "The Hill",
+       "label_en": "The Hill",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普邀以色列艾森科特访美",
+     "title_en": "Trump invites Israel's Eisenkot to White House",
+     "summary_zh": "特朗普邀请以色列新总理艾森科特访问白宫，双方寻求修复关系。",
+     "summary_en": "Trump invited Israel's new prime minister Eisenkot to the White House as both sides seek to mend ties.",
+     "links": [
+      {
+       "url": "https://www.monvalleyindependent.com/2026/12/12/world-briefly-20261212-0906-541878/",
+       "label_zh": "Mon Valley Independent",
+       "label_en": "Mon Valley Independent",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "法院裁定凯利不受处罚",
+     "title_en": "Court: Kelly can't be punished over video",
+     "summary_zh": "联邦上诉法院维持裁定，五角大楼不能因凯利“拒绝非法命令”视频而处罚他。",
+     "summary_en": "A federal appeals court upheld an order that the Pentagon cannot punish Kelly over his 'refuse illegal orders' video.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/0XrRNgjxlXg",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "普京与特朗普通话谈新年停火",
+    "en": "Putin and Trump discuss New Year ceasefire",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2799523",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "柬埔寨整治网赌电诈关停49家赌场",
+    "en": "Cambodia shuts 49 casinos in online gambling crackdown",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2801181",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "南京大屠杀死难者国家公祭日",
+    "en": "National memorial day for Nanjing Massacre victims",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5&t=31&band_rank=27&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "塞尔维亚爆炸已致11死",
+    "en": "Serbia factory blasts kill 11",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2800566",
+    "platforms_zh": "抖音热榜、知乎热榜、B站热搜",
+    "platforms_en": "Douyin, Zhihu, Bilibili"
+   },
+   {
+    "zh": "粮食产量连续3年1.4万亿斤以上",
+    "en": "Grain output above 1.4 trillion jin for 3 years",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%B2%AE%E9%A3%9F%E4%BA%A7%E9%87%8F%E8%BF%9E%E7%BB%AD3%E5%B9%B41.4%E4%B8%87%E4%BA%BF%E6%96%A4%E4%BB%A5%E4%B8%8A%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "陆军-海军橄榄球赛",
+    "en": "#ArmyNavy",
+    "note_zh": "美国陆军与海军学院的年度橄榄球对抗赛",
+    "note_en": "Annual Army vs. Navy college football game",
+    "url": "https://x.com/search?q=%23ArmyNavy",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "UFC335",
+    "en": "#UFC335",
+    "note_zh": "UFC格斗赛事",
+    "note_en": "UFC mixed martial arts event",
+    "url": "https://x.com/search?q=%23UFC335",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "曼城对切尔西",
+    "en": "#MCICHE",
+    "note_zh": "曼城与切尔西的英超比赛",
+    "note_en": "Manchester City vs. Chelsea Premier League match",
+    "url": "https://x.com/search?q=%23MCICHE",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "印第安纳大学男篮",
+    "en": "#iubb",
+    "note_zh": "印第安纳大学男子篮球队",
+    "note_en": "Indiana University men's basketball",
+    "url": "https://x.com/search?q=%23iubb",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "庆祝碗",
+    "en": "#CelebrationBowl",
+    "note_zh": "大学橄榄球碗赛",
+    "note_en": "College football bowl game",
+    "url": "https://x.com/search?q=%23CelebrationBowl",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "mksglu/context-mode",
+    "repo": "",
+    "url": "https://github.com/mksglu/context-mode",
+    "lang": "JavaScript",
+    "desc_zh": "本地插件，把工具输出移出上下文窗口",
+    "desc_en": "Local plugin keeping tool output out of the agent context window",
+    "metric_zh": "今天 +1,273 星",
+    "metric_en": "+1,273 stars today"
+   },
+   {
+    "name": "zed-industries/gpui",
+    "repo": "",
+    "url": "https://github.com/zed-industries/gpui",
+    "lang": "Rust",
+    "desc_zh": "Rust 的 GPU 加速开源 UI 框架",
+    "desc_en": "GPU-accelerated open-source UI framework for Rust",
+    "metric_zh": "今天 +648 星",
+    "metric_en": "+648 stars today"
+   },
+   {
+    "name": "langbot-app/LangBot",
+    "repo": "",
+    "url": "https://github.com/langbot-app/LangBot",
+    "lang": "Python",
+    "desc_zh": "在聊天平台里运行 AI 智能体的机器人框架",
+    "desc_en": "Bot framework running AI agents in chat platforms",
+    "metric_zh": "今天 +926 星",
+    "metric_en": "+926 stars today"
+   },
+   {
+    "name": "BaaRai/ARTEX",
+    "repo": "",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "lang": "Go",
+    "desc_zh": "自主渗透测试系统，自托管且模型无关",
+    "desc_en": "Self-hosted, model-agnostic autonomous penetration testing system",
+    "metric_zh": "今天 +1,068 星",
+    "metric_en": "+1,068 stars today"
+   },
+   {
+    "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "repo": "",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "lang": "Lua",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "今天 +108 星",
+    "metric_en": "+108 stars today"
+   },
+   {
+    "name": "cloudflare/security-audit-skill",
+    "repo": "",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "lang": "JavaScript",
+    "desc_zh": "多阶段安全审计的编码智能体技能",
+    "desc_en": "Coding-agent skill for multi-phase security audits",
+    "metric_zh": "今天 +1,418 星",
+    "metric_en": "+1,418 stars today"
+   },
+   {
+    "name": "koala73/worldmonitor",
+    "repo": "",
+    "url": "https://github.com/koala73/worldmonitor",
+    "lang": "TypeScript",
+    "desc_zh": "实时全球情报仪表盘与 MCP 服务器",
+    "desc_en": "Real-time global intelligence dashboard and MCP server",
+    "metric_zh": "今天 +608 星",
+    "metric_en": "+608 stars today"
+   },
+   {
+    "name": "CopilotKit/OpenBot",
+    "repo": "",
+    "url": "https://github.com/CopilotKit/OpenBot",
+    "lang": "TypeScript",
+    "desc_zh": "可自托管的开源 AI 机器人替代方案",
+    "desc_en": "Open, self-hostable alternative to closed AI bots",
+    "metric_zh": "今天 +223 星",
+    "metric_en": "+223 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "tiann/iDroid",
+    "repo": "",
+    "url": "https://github.com/tiann/iDroid",
+    "lang": "C++",
+    "desc_zh": "在安卓上运行 iOS 应用",
+    "desc_en": "Run iOS apps on Android",
+    "metric_zh": "9,982 星",
+    "metric_en": "9,982 stars"
+   },
+   {
+    "name": "HKUDS/Game-Anything",
+    "repo": "",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "lang": "JavaScript",
+    "desc_zh": "边玩游戏边学习的项目",
+    "desc_en": "Play games, learn anything",
+    "metric_zh": "6,468 星",
+    "metric_en": "6,468 stars"
+   },
+   {
+    "name": "51bodila/all-uncensored-ai",
+    "repo": "",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "lang": "Python",
+    "desc_zh": "一键在本地安装无审查 AI 模型",
+    "desc_en": "One-command local uncensored AI model installer",
+    "metric_zh": "5,744 星",
+    "metric_en": "5,744 stars"
+   },
+   {
+    "name": "skuza-oss/vodka",
+    "repo": "",
+    "url": "https://github.com/skuza-oss/vodka",
+    "lang": "HLSL",
+    "desc_zh": "Windows D3D12 的 Xbox 兼容层与启动器",
+    "desc_en": "Windows D3D12 Xbox compatibility layer and launcher",
+    "metric_zh": "5,652 星",
+    "metric_en": "5,652 stars"
+   },
+   {
+    "name": "RitOnchain/awesome-claude-trading",
+    "repo": "",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "lang": "Python",
+    "desc_zh": "Claude 交易资源精选列表",
+    "desc_en": "Curated list of Claude trading resources",
+    "metric_zh": "4,429 星",
+    "metric_en": "4,429 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "用多种模型生成 AI 视频",
+    "desc_en": "Generate AI videos with 40+ models",
+    "metric_zh": "本周 29,500 次安装",
+    "metric_en": "29,500 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用 Rust 重写应用并对照原版",
+    "desc_en": "Rewrite your app in Rust piece by piece, verified against original",
+    "metric_zh": "16,342 星",
+    "metric_en": "16,342 stars"
+   },
+   {
+    "name": "mankidev/antialgorithm",
+    "repo": "",
+    "url": "https://github.com/mankidev/antialgorithm",
+    "lang": "Python",
+    "desc_zh": "让模型避开平庸首选的创意技能",
+    "desc_en": "Skill steering models away from average first picks",
+    "metric_zh": "1,360 星",
+    "metric_en": "1,360 stars"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "lang": "",
+    "desc_zh": "设计移动应用界面并实现为代码",
+    "desc_en": "Design mobile app screens and implement them in code",
+    "metric_zh": "本周 18,000 次安装",
+    "metric_en": "18,000 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "只把慢的 5% 代码移植到 Rust",
+    "desc_en": "Port only the slow 5% of your app to Rust",
+    "metric_zh": "7,342 星",
+    "metric_en": "7,342 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 293,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 45,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
