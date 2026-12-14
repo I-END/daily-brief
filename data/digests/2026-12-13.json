@@ -1,0 +1,857 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T21:00:40-05:00",
+ "must_know": [
+  {
+   "zh": "习近平抵达迈阿密出席G20峰会，特朗普发文欢迎。",
+   "en": "Xi Jinping arrived in Miami for the G20 summit, with Trump welcoming him in posts.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.news.cn/world/20261214/c13b107f3f114eb2bbada31919892cd4/c.html"
+  },
+  {
+   "zh": "甘肃会宁发生5.8级地震，已致14人遇难，救援仍在进行。",
+   "en": "A magnitude-5.8 earthquake in Huining, Gansu has killed 14 people as rescue work continues.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+  },
+  {
+   "zh": "OpenAI发布GPT-6.3 Astra模型，引发广泛讨论。",
+   "en": "OpenAI released its GPT-6.3 Astra model, sparking wide discussion.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "OpenAI发布GPT-6.3 Astra",
+     "title_en": "OpenAI releases GPT-6.3 Astra",
+     "summary_zh": "OpenAI在年末推出GPT-6.3 Astra模型；此前有报道称GPT-6.2在GitHub大客户支出骤降，冯骥称新模型强到惨绝人寰。",
+     "summary_en": "OpenAI released GPT-6.3 Astra amid a year-end revenue push; reports said GPT-6.2 spending at GitHub clients plunged, and Feng Ji called the new model extraordinarily strong.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2115017996183790325",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2803429",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "百度被指用禁售GPU训练模型",
+     "title_en": "Baidu said to train on banned GPUs",
+     "summary_zh": "已删除的GitHub帖文显示，百度疑似用6144块被禁售的英伟达B300 GPU训练模型，集群伪装为B30Z。",
+     "summary_en": "Deleted GitHub bug reports suggest Baidu trained models on 6,144 banned Nvidia B300 GPUs in a disguised 'B30Z' cluster.",
+     "links": [
+      {
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+       "label_zh": "Tom's Hardware",
+       "label_en": "Tom's Hardware",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "谷歌停止TensorFlow新功能开发",
+     "title_en": "Google halts TensorFlow feature work",
+     "summary_zh": "谷歌在TensorFlow 2.22发布公告中表示，未来资源将只用于修复严重Bug、安全漏洞和更新依赖。",
+     "summary_en": "Google said in the TensorFlow 2.22 release notes that future resources will go only to critical bugs, security fixes and dependency updates.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2115242938129302937",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "大模型厂商布局具身智能",
+     "title_en": "Model makers move into robotics",
+     "summary_zh": "DeepSeek再投一家机器人公司；MiniMax订阅接入并推荐DeepSeek模型，称搭配M4可降本72%。",
+     "summary_en": "DeepSeek invested in another robotics firm, while MiniMax's subscription now supports and recommends DeepSeek models, claiming 72% lower costs with M4.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2113651093221724474",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "芯片与算力政策动态",
+     "title_en": "Chip and compute policy moves",
+     "summary_zh": "美国BIS新规令智驾芯片承压；中国多地推出算力券；华为昇腾芯片发货突破百万。",
+     "summary_en": "A new US BIS rule pressures smart-driving chips, Chinese cities roll out compute vouchers, and Huawei's Ascend chip shipments passed one million.",
+     "links": [
+      {
+       "url": "https://news.smm.cn/news/KCXB7BW4UJLPFMTDWBE2Y6OXCDUC5CS5R4PN56A",
+       "label_zh": "上海有色金属网",
+       "label_en": "上海有色金属网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.zaobao.com.sg/news/china/story20261213-10147996",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E6%98%87%E8%85%BE%E8%8A%AF%E7%89%87%E5%8F%91%E8%B4%A7%E7%AA%81%E7%A0%B4%E7%99%BE%E4%B8%87&t=31&band_rank=30&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "中央经济工作会议举行",
+     "title_en": "Central Economic Work Conference held",
+     "summary_zh": "中央经济工作会议在北京举行，习近平发表重要讲话，会议部署2027年经济工作并释放绿色转型信号。",
+     "summary_en": "The Central Economic Work Conference was held in Beijing with Xi Jinping delivering a speech, setting out 2027 economic priorities and green-transition signals.",
+     "links": [
+      {
+       "url": "https://mw.xizang.gov.cn/xwzx/tpxw/202612/t20261214_573175.html",
+       "label_zh": "西藏自治区人民政府",
+       "label_en": "西藏自治区人民政府",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.ideacarbon.org/news_free/69301/?pc=pc",
+       "label_zh": "碳道app",
+       "label_en": "碳道app",
+       "side": "cn"
+      },
+      {
+       "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261214_3328724.shtml",
+       "label_zh": "中国经济网",
+       "label_en": "中国经济网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "恒大首轮清偿率仅0.027%",
+     "title_en": "Evergrande recovery rate 0.027%",
+     "summary_zh": "网传深圳恒大破产清算首轮方案中，普通债权人清偿率仅0.027%，欠1万元仅能拿回2.7元。",
+     "summary_en": "A reported first-round Shenzhen Evergrande liquidation plan gives ordinary creditors a 0.027% recovery rate, returning just 2.7 yuan per 10,000 owed.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2114668642109617343",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "长城汽车获41.74亿海外补贴",
+     "title_en": "Great Wall gets $4.17b overseas subsidy",
+     "summary_zh": "长城汽车公告收到约41.74亿元海外税收政策补贴，占最近一期经审计净利润比例较高。",
+     "summary_en": "Great Wall Motor said it received about 4.174 billion yuan in overseas tax-policy subsidies, a large share of its latest audited net profit.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2115026797595194653",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "全球央行决议与市场前瞻",
+     "title_en": "Central bank decisions in focus",
+     "summary_zh": "中国11月经济数据将出炉，美欧英日央行本周公布利率决议；美元走强预期升温。",
+     "summary_en": "China's November data is due and major central banks meet this week; traders await decisions as dollar-strength bets build.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261214/herald/1797bfd54ae547f6b5d926aa24b1128e.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://kelo.com/2026/12/13/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/",
+       "label_zh": "KELO-AM",
+       "label_en": "KELO-AM",
+       "side": "us"
+      },
+      {
+       "url": "https://news.10jqka.com.cn/20261214/c682828005.shtml",
+       "label_zh": "同花顺财经",
+       "label_en": "同花顺财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "金价与伊朗股市异动",
+     "title_en": "Gold and Iran stocks move",
+     "summary_zh": "金价跌破关口但金饰价格未降；伊朗德黑兰股市基准股指重返1000万点创历史新高。",
+     "summary_en": "Gold fell below a key level while jewelry prices held; Iran's Tehran stock index returned above 10 million points to a record high.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2115535968497430825",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E4%B8%8B800%E9%87%91%E9%A5%B0%E4%BB%B7%E6%A0%BC%E6%B2%A1%E9%99%8D&t=31&band_rank=11&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "习近平抵达迈阿密出席G20",
+     "title_en": "Xi arrives in Miami for G20",
+     "summary_zh": "习近平抵达迈阿密出席G20峰会，特朗普连发两帖欢迎；俄外长拉夫罗夫也抵达美国，专机绕飞历时21小时。",
+     "summary_en": "Xi Jinping arrived in Miami for the G20 summit and Trump welcomed him in two posts; Russia's Lavrov also arrived after a 21-hour flight avoiding unfriendly states.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261214/c13b107f3f114eb2bbada31919892cd4/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.zaobao.com.sg/news/china/story20261214-10149472",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34693054",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美AI对话据报陷入停滞",
+     "title_en": "US-China AI talks reported stalled",
+     "summary_zh": "报道称特习会前中美人工智能对话陷入停滞；有消息称习近平关注AI过快增长的风险。",
+     "summary_en": "Reports say US-China AI dialogue has hit an impasse before the Trump-Xi meeting, with Xi reportedly concerned about AI's rapid growth.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261213-%E8%BF%88%E9%98%BF%E5%AF%86%E7%89%B9%E4%B9%A0%E4%BC%9A%E5%9C%A8%E5%8D%B3-%E4%B8%AD%E7%BE%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%B9%E8%AF%9D%E6%8D%AE%E6%8A%A5%E9%99%B7%E5%85%A5%E5%81%9C%E6%BB%9E",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563",
+       "label_zh": "Anadolu Ajansı",
+       "label_en": "Anadolu Ajansı",
+       "side": "us"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLWl4V015TW5LUFJGajhOVFZQZTlINVNucFJVMlhaUmo0OWU4R1dNSjItQ1ZaMG82THo2WTNGbkhERTdCMGRLM3F1ZUEtaEZkTFRuX0tsTm1ndGFYTXpKdzA2NHZZZzUzUkJhSDgyR3E5MVBKRnRWc08zdi1qX2sxTzMxT2Npc1lWQTR6V184bGs5QndyaEJaNEk2WFNXSkliSzhabU1ZaWlUUFd3dmN2ZFVITDBMOU1rZEFnetIBvwFBVV95cUxQNTRpOUYydndVNTI1ZmJTMVl4cGhOZFU3YkI2Y3NpUzNqeUt0bXNYcDJoSUVYX1NyblBsU05wc0tZRmYwQ3dYV3hjcFo2dUl6NW5VTzMzM1YzaTREdGFxVHhSeThtTE8zc0RKNGtWSkxpSE1TNDFVVHpGZEJDeVZxWVVWYloxcXVFcW1xR1h4Z2taT19ySHl3Qm1HNEpfbzJFcFJPNFE5Q0tUNi1YMTRKSG82bzFSOVJoNjNBa1o2QQ?oc=5",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "G20中美贸易突破预期低",
+     "title_en": "Low hopes for G20 trade breakthrough",
+     "summary_zh": "企业界认为G20特习会难有贸易突破，白宫也降低预期；中等国家在美中俄竞争中寻求新路径。",
+     "summary_en": "Companies see little chance of a trade breakthrough at the G20 Xi-Trump meeting, the White House downplays expectations, and middle powers seek a new path.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQT3g2Q0l3WHY3MWkwa1pyNjUwcWVXNzBHSlVmVHFSajFoYmVlUnZEbnJwX3IxSmVXdVpZeTVRWWFyeEVDd3N1eFVrcE9DdXIyU1UxQzcyMFRSaXdzeEdvaQ?oc=5",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3377919/us-china-trade-breakthrough-unlikely-g20-meeting-between-xi-and-trump-companies-say",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.semafor.com/article/12/13/2026/white-house-says-to-expect-no-announcements-from-trump-xi-meeting-at-g20",
+       "label_zh": "Semafor",
+       "label_en": "Semafor",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "越南对美工农产品零关税",
+     "title_en": "Vietnam to drop US tariff",
+     "summary_zh": "美贸易代表称越南将对美国工业和农产品实行零关税；加拿大与印度达成互降95%关税的贸易协议。",
+     "summary_en": "The US trade representative said Vietnam will apply zero tariffs to US industrial and farm goods; Canada and India reached a deal cutting 95% of tariffs.",
+     "links": [
+      {
+       "url": "https://www.8world.com/world/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-3369006",
+       "label_zh": "8world",
+       "label_en": "8world",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.zaobao.com.sg/news/sea/story20261213-10149053",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.epochtimes.com/gb/26/12/13/n14906336.htm",
+       "label_zh": "大紀元",
+       "label_en": "大紀元",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "万斯称全球化时代结束",
+     "title_en": "Vance: era of globalism is over",
+     "summary_zh": "万斯在佛罗里达对商界领袖称“全球化时代已经结束”，并警告大型科技公司分享财富。",
+     "summary_en": "JD Vance told business leaders in Florida that 'the era of globalism is over' and warned Big Tech to share the wealth.",
+     "links": [
+      {
+       "url": "https://www.washingtontimes.com/news/2026/dec/13/jd-vances-populist-warning-big-tech-share-wealth-face-socialism/",
+       "label_zh": "Washington Times",
+       "label_en": "Washington Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=hhL3kFwde0g",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=eXKyJHsT9mo",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "甘肃会宁5.8级地震致14人遇难",
+     "title_en": "Gansu earthquake kills 14",
+     "summary_zh": "甘肃会宁发生5.8级地震，震源深度10千米，已致14人遇难，救援持续进行，有人被救出。",
+     "summary_en": "A magnitude-5.8 earthquake struck Huining, Gansu, at a depth of 10 km, killing 14 people; rescue work continues and some were pulled out alive.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bbc.com/news/articles/c6p9d30727jro",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2115708293750583412",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "央视曝光后苏州连夜核查",
+     "title_en": "Suzhou acts after CCTV exposé",
+     "summary_zh": "央视曝光相关问题后，苏州连夜开展核查处置。",
+     "summary_en": "Suzhou launched overnight inspections and handling after a CCTV exposé.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E8%8B%8F%E5%B7%9E%E8%BF%9E%E5%A4%9C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%23&t=31&band_rank=19&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "漳州白事报备规定引争议",
+     "title_en": "Funeral reporting rule sparks debate",
+     "summary_zh": "福建漳州要求农村白事聚餐提前5个工作日报备，因“无法预知死亡时间”引发争议，相关文章已删除。",
+     "summary_en": "Zhangzhou, Fujian required rural funeral gatherings to be reported five working days ahead; the rule drew criticism and the article was deleted.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2115371578422736561",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "人民日报评师生互扇耳光",
+     "title_en": "Paper comments on teacher-student clash",
+     "summary_zh": "人民日报就师生互扇耳光、教师被辞退事件发表评论。",
+     "summary_en": "People's Daily commented on a case where a teacher and student slapped each other, leading to the teacher's dismissal.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E8%80%B3%E5%85%89%E8%BE%9E%E9%80%80%E6%95%99%E5%B8%88%23&t=31&band_rank=25&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "班级群接龙驱逐9岁学生",
+     "title_en": "Class group votes to expel 9-year-old",
+     "summary_zh": "有班级群以接龙方式要求驱逐一名9岁学生，引发关注。",
+     "summary_en": "A class chat group reportedly voted in a chain message to expel a nine-year-old student, drawing attention.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E7%8F%AD%E7%BA%A7%E7%BE%A4%E6%8E%A5%E9%BE%99%E9%A9%B1%E9%80%909%E5%B2%81%E5%AD%A6%E7%94%9F%23&t=31&band_rank=17&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "强风暴逼近墨西哥湾沿岸",
+     "title_en": "Storm takes aim at Gulf Coast",
+     "summary_zh": "一场强风暴威胁墨西哥湾沿岸，数百万民众受影响。",
+     "summary_en": "A powerful storm is threatening the Gulf Coast, putting millions at risk.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=b5ezN96cnJA",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "法院裁定凯利视频不受罚",
+     "title_en": "Court backs Kelly on video",
+     "summary_zh": "联邦上诉法院维持裁定，认为参议员凯利因“拒绝非法命令”视频不应受罚。",
+     "summary_en": "A federal appeals court upheld an order finding Senator Kelly cannot be punished over his 'refuse illegal orders' video.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/0XrRNgjxlXg",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "马姆达尼推动对富人加税",
+     "title_en": "Mamdani pushes NYC millionaire tax",
+     "summary_zh": "马姆达尼推动对纽约市百万富翁加税。",
+     "summary_en": "Mamdani is pushing for higher taxes on New York City millionaires.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=rtsQNqs_F3g",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫幕僚风波与人事摩擦",
+     "title_en": "White House staff turmoil",
+     "summary_zh": "中期选举后斯蒂芬·米勒面对西翼人员流失；白宫平息助手间争执，驳回相关指控。",
+     "summary_en": "Stephen Miller faces a West Wing staff exodus after the midterms, and the White House settled a spat among aides, dismissing graft claims.",
+     "links": [
+      {
+       "url": "https://www.washingtonpost.com/politics/2026/12/13/white-house-has-seen-significant-turnover-staff-since-midterms/",
+       "label_zh": "The Washington Post",
+       "label_en": "The Washington Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美联储沃什与库克案",
+     "title_en": "Fed's Warsh and the Cook case",
+     "summary_zh": "报道称美联储的沃什可能难以长期回避库克相关案件。",
+     "summary_en": "Report says the Fed's Warsh may not be able to avoid the Cook case much longer.",
+     "links": [
+      {
+       "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "甘肃会宁5.8级地震已致14人遇难",
+    "en": "Gansu Huining quake kills 14",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2803910",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜、B站热搜",
+    "platforms_en": "Douyin, Weibo, Zhihu, Bilibili"
+   },
+   {
+    "zh": "习近平抵达迈阿密，特朗普发文欢迎",
+    "en": "Xi arrives in Miami, Trump welcomes",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜、抖音热榜",
+    "platforms_en": "Weibo, Douyin"
+   },
+   {
+    "zh": "G20峰会看点解读",
+    "en": "G20 summit explained",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜、抖音热榜",
+    "platforms_en": "Weibo, Douyin"
+   },
+   {
+    "zh": "华为昇腾芯片发货突破百万",
+    "en": "Huawei Ascend chip shipments top 1 million",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E6%98%87%E8%85%BE%E8%8A%AF%E7%89%87%E5%8F%91%E8%B4%A7%E7%AA%81%E7%A0%B4%E7%99%BE%E4%B8%87&t=31&band_rank=30&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "2027年中国经济这样干",
+    "en": "China's 2027 economic plan",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BF%99%E6%A0%B7%E5%B9%B2%23&t=31&band_rank=9&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "巨人队",
+    "en": "Giants",
+    "note_zh": "NFL纽约巨人队",
+    "note_en": "NFL's New York Giants",
+    "url": "https://x.com/search?q=Giants",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "突袭者队",
+    "en": "Raiders",
+    "note_zh": "NFL拉斯维加斯突袭者队",
+    "note_en": "NFL's Las Vegas Raiders",
+    "url": "https://x.com/search?q=Raiders",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "公羊队",
+    "en": "Rams",
+    "note_zh": "NFL洛杉矶公羊队",
+    "note_en": "NFL's Los Angeles Rams",
+    "url": "https://x.com/search?q=Rams",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "闪电队",
+    "en": "Chargers",
+    "note_zh": "NFL洛杉矶闪电队",
+    "note_en": "NFL's Los Angeles Chargers",
+    "url": "https://x.com/search?q=Chargers",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "酋长队",
+    "en": "Chiefs",
+    "note_zh": "NFL堪萨斯城酋长队",
+    "note_en": "NFL's Kansas City Chiefs",
+    "url": "https://x.com/search?q=Chiefs",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "mksglu/context-mode",
+    "repo": "",
+    "url": "https://github.com/mksglu/context-mode",
+    "lang": "JavaScript",
+    "desc_zh": "本地插件，把工具输出移出上下文窗口",
+    "desc_en": "Local plugin keeps tool output out of the agent context window.",
+    "metric_zh": "今天 +1,059 星",
+    "metric_en": "+1,059 stars today"
+   },
+   {
+    "name": "DietrichGebert/ponytail",
+    "repo": "",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "lang": "JavaScript",
+    "desc_zh": "让AI代理像最懒的资深开发者那样思考",
+    "desc_en": "Makes your AI agent think like the laziest senior dev.",
+    "metric_zh": "今天 +1,316 星",
+    "metric_en": "+1,316 stars today"
+   },
+   {
+    "name": "cloudflare/security-audit-skill",
+    "repo": "",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "lang": "JavaScript",
+    "desc_zh": "多阶段安全审计的编码代理技能",
+    "desc_en": "Coding-agent skill for multi-phase security audits with verified findings.",
+    "metric_zh": "今天 +820 星",
+    "metric_en": "+820 stars today"
+   },
+   {
+    "name": "twobirdsfly/Hentai-Park",
+    "repo": "",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "lang": "TypeScript",
+    "desc_zh": "跨平台成人内容聚合客户端",
+    "desc_en": "Cross-platform adult content aggregator with search, playback and downloads.",
+    "metric_zh": "今天 +1,646 星",
+    "metric_en": "+1,646 stars today"
+   },
+   {
+    "name": "koala73/worldmonitor",
+    "repo": "",
+    "url": "https://github.com/koala73/worldmonitor",
+    "lang": "TypeScript",
+    "desc_zh": "实时全球情报仪表盘与API",
+    "desc_en": "Real-time global intelligence dashboard, API and MCP server.",
+    "metric_zh": "今天 +604 星",
+    "metric_en": "+604 stars today"
+   },
+   {
+    "name": "KeygraphHQ/shannon",
+    "repo": "",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "lang": "TypeScript",
+    "desc_zh": "AI渗透测试工具，分析源码并执行真实攻击",
+    "desc_en": "AI pentester that analyzes source code and runs real exploits.",
+    "metric_zh": "今天 +83 星",
+    "metric_en": "+83 stars today"
+   },
+   {
+    "name": "AlexsJones/llmfit",
+    "repo": "",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "lang": "Rust",
+    "desc_zh": "一条命令找出适合你硬件的模型",
+    "desc_en": "One command finds which models run on your hardware.",
+    "metric_zh": "今天 +202 星",
+    "metric_en": "+202 stars today"
+   },
+   {
+    "name": "NousResearch/hermes-agent",
+    "repo": "",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "lang": "Python",
+    "desc_zh": "随你成长的AI代理",
+    "desc_en": "An agent that grows with you.",
+    "metric_zh": "今天 +576 星",
+    "metric_en": "+576 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "tiann/iDroid",
+    "repo": "",
+    "url": "https://github.com/tiann/iDroid",
+    "lang": "C++",
+    "desc_zh": "打开应用即进入iOS环境",
+    "desc_en": "Open an app and you're in iOS.",
+    "metric_zh": "11,604 星",
+    "metric_en": "11,604 stars"
+   },
+   {
+    "name": "51bodila/all-uncensored-ai",
+    "repo": "",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "lang": "Python",
+    "desc_zh": "一键在本地安装并调优无审查AI模型",
+    "desc_en": "One command installs and tunes an uncensored local AI model.",
+    "metric_zh": "6,283 星",
+    "metric_en": "6,283 stars"
+   },
+   {
+    "name": "RitOnchain/awesome-claude-trading",
+    "repo": "",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "lang": "Python",
+    "desc_zh": "Claude交易资源精选列表",
+    "desc_en": "Curated list of Claude trading resources.",
+    "metric_zh": "4,518 星",
+    "metric_en": "4,518 stars"
+   },
+   {
+    "name": "51bodila/quant-trading-math",
+    "repo": "",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "lang": "Python",
+    "desc_zh": "量化交易机器人背后的数学公式与函数",
+    "desc_en": "Math formulas and tested Python functions behind quant trading bots.",
+    "metric_zh": "3,782 星",
+    "metric_en": "3,782 stars"
+   },
+   {
+    "name": "anshpay/simbox",
+    "repo": "",
+    "url": "https://github.com/anshpay/simbox",
+    "lang": "Python",
+    "desc_zh": "在Linux上近乎原生运行苹果生态模拟器",
+    "desc_en": "Runs Apple ecosystem simulators on Linux at near-native speed.",
+    "metric_zh": "3,137 星",
+    "metric_en": "3,137 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI用40多个模型生成AI视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI.",
+    "metric_zh": "本周 29,600 次安装",
+    "metric_en": "29,600 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐步用Rust重写应用并对照原版校验",
+    "desc_en": "Rewrite your app in Rust piece by piece, checked against the original.",
+    "metric_zh": "16,560 星",
+    "metric_en": "16,560 stars"
+   },
+   {
+    "name": "scrolltide/ai-studio-skill",
+    "repo": "",
+    "url": "https://github.com/scrolltide/ai-studio-skill",
+    "lang": "JavaScript",
+    "desc_zh": "制作滚动动画网站的Claude技能",
+    "desc_en": "Claude skill for scroll-driven animated websites.",
+    "metric_zh": "1,334 星",
+    "metric_en": "1,334 stars"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "lang": "",
+    "desc_zh": "设计移动应用界面并在React Native实现",
+    "desc_en": "Design mobile app screens and implement them in React Native or HTML.",
+    "metric_zh": "本周 18,400 次安装",
+    "metric_en": "18,400 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "定位并优化命令中慢的那5%",
+    "desc_en": "Profiles a slow command and proves the time saved.",
+    "metric_zh": "7,485 星",
+    "metric_en": "7,485 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 277,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 34,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
