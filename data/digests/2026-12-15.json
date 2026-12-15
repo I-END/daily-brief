@@ -1,0 +1,911 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T09:09:42-05:00",
+ "must_know": [
+  {
+   "zh": "G20领导人峰会在美国迈阿密举行，贸易、AI与乌克兰战争成为焦点。",
+   "en": "G20 leaders met in Miami, with trade, AI and the Ukraine war dominating the agenda.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.thepaper.cn/newsDetail_forward_34705396"
+  },
+  {
+   "zh": "甘肃会宁5.8级地震已致62人遇难，严寒天气加剧伤亡。",
+   "en": "A magnitude 5.8 earthquake in Huining, Gansu, has killed at least 62 people amid freezing weather.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780"
+  },
+  {
+   "zh": "英伟达通知中国客户暂停供应多款符合美国出口管制的AI芯片。",
+   "en": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that meet US export rules.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261215-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%82%E5%81%9C%E5%90%91%E4%B8%AD%E5%9B%BD%E5%AE%A2%E6%88%B7%E4%BE%9B%E5%BA%94%E5%A4%9A%E6%AC%BE%E7%AC%A6%E5%90%88%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E8%A7%84%E5%AE%9A%E7%9A%84ai%E8%8A%AF%E7%89%87"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "英伟达暂停对华供应多款AI芯片",
+     "title_en": "Nvidia halts China shipments of AI chips",
+     "summary_zh": "英伟达已通知中国客户暂停供应多款符合美国出口管制的AI芯片，市场关注其影响。",
+     "summary_en": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that meet US export rules, sources say.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261215-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%82%E5%81%9C%E5%90%91%E4%B8%AD%E5%9B%BD%E5%AE%A2%E6%88%B7%E4%BE%9B%E5%BA%94%E5%A4%9A%E6%AC%BE%E7%AC%A6%E5%90%88%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E8%A7%84%E5%AE%9A%E7%9A%84ai%E8%8A%AF%E7%89%87",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-918249",
+       "label_zh": "The Jerusalem Post",
+       "label_en": "The Jerusalem Post",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI发布Skydive电脑交互模型",
+     "title_en": "OpenAI launches Skydive desktop AI model",
+     "summary_zh": "OpenAI发布Skydive，可通过语音或文字实时操作电脑软件，号称速度提升26倍。",
+     "summary_en": "OpenAI released Skydive, an AI model that can see the screen, listen to commands and operate desktop software in real time.",
+     "links": [
+      {
+       "url": "https://www.fastcompany.com/91658001/openai-skydive-ai-model-release",
+       "label_zh": "Fast Company",
+       "label_en": "Fast Company",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2116092199033164333",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "海光发布深算四号AI芯片",
+     "title_en": "Hygon unveils Shengsuan-4 AI chip",
+     "summary_zh": "海光信息发布新一代国产高端算力芯片深算四号，目标对标英伟达B300。",
+     "summary_en": "Hygon released its new-generation Shengsuan-4 AI chip, aiming to compete with Nvidia's B300 in China.",
+     "links": [
+      {
+       "url": "https://finance.cnr.cn/ycbd/20261215/t20261215_527904768.shtml",
+       "label_zh": "央广财经",
+       "label_en": "央广财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://companies.caixin.com/2026-12-15/102515556.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "DeepSeek发布新模型并提国产RSI",
+     "title_en": "DeepSeek releases new model, touts domestic RSI",
+     "summary_zh": "DeepSeek发布基于英伟达与华为芯片训练的新模型升级，并高调宣布迈向国产RSI。",
+     "summary_en": "DeepSeek released an AI model upgrade trained on Nvidia and Huawei chips, and announced a push toward domestic recursive self-improvement.",
+     "links": [
+      {
+       "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2116136372243272950",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=DeepSeek%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E5%AE%9E%E6%B5%8B",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "存储芯片价格预计2028年回落",
+     "title_en": "Memory chip prices seen falling from 2028",
+     "summary_zh": "Omdia预计存储芯片价格2028年开始回落，AI投资放缓与产能扩张形成双重压力。",
+     "summary_en": "Omdia expects memory chip prices to start falling in 2028, citing slowing AI investment and capacity expansion.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2562786",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bjnews.com.cn/detail/1797318003129867.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美联储年内第二次加息",
+     "title_en": "Fed raises rates for second time in 2026",
+     "summary_zh": "美联储2026年第二次加息，并预计2027年再加息两次，亚洲股市因担忧走低。",
+     "summary_en": "The Federal Reserve raised rates for the second time in 2026 and expects two more hikes in 2027, weighing on Asian stocks.",
+     "links": [
+      {
+       "url": "https://www.nasdaq.com/articles/federal-reserve-just-raised-rates-second-time-2026-and-it-expects-2-more-hikes-2027-heres",
+       "label_zh": "Nasdaq",
+       "label_en": "Nasdaq",
+       "side": "us"
+      },
+      {
+       "url": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-s-december-interest-rate-hike-bad-news-popular-vanguard-etf/",
+       "label_zh": "The Motley Fool",
+       "label_en": "The Motley Fool",
+       "side": "us"
+      },
+      {
+       "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-fed-rate-hike-concerns-ai-jitters-weigh-5725dd92",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "甲骨文财报超预期提振美股期货",
+     "title_en": "Oracle earnings beat lifts US futures",
+     "summary_zh": "甲骨文季度业绩超预期，美国股指期货上涨，但标普500此前因AI交易担忧下跌1%。",
+     "summary_en": "Oracle beat on earnings and revenue, lifting US equity futures after the S&P 500 fell 1% on AI trade concerns.",
+     "links": [
+      {
+       "url": "https://global.morningstar.com/en-gb/stocks/oracle-earnings-solid-results-supported-by-positive-supply-demand-signals",
+       "label_zh": "Morningstar",
+       "label_en": "Morningstar",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/",
+       "label_zh": "The Motley Fool",
+       "label_en": "The Motley Fool",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "比特币跌破4.4万美元",
+     "title_en": "Bitcoin falls below $44K",
+     "summary_zh": "比特币跌破4.4万美元，市场同时等待通胀数据。",
+     "summary_en": "Bitcoin fell below $44,000 as investors awaited inflation data.",
+     "links": [
+      {
+       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-oracle-100215218.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=pH4EoukIqlc",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "高盛下调美国经济增速预期",
+     "title_en": "Goldman cuts US growth forecast",
+     "summary_zh": "高盛下调美国经济增速预期，但市场投资者仍未警觉。",
+     "summary_en": "Goldman Sachs lowered its US economic growth forecast, though investors have yet to react.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2562685",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "巴菲特遗嘱细节公开",
+     "title_en": "Buffett will details revealed",
+     "summary_zh": "巴菲特遗嘱细节曝光：给妻子1亿美元，三个孩子每人2000万美元，总部员工每人10万美元。",
+     "summary_en": "Buffett's will details show $100 million to his wife, $20 million to each child and $100,000 to each headquarters employee.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116091586006214282",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "G20峰会在迈阿密举行",
+     "title_en": "G20 summit opens in Miami",
+     "summary_zh": "G20领导人峰会12月14日至15日在佛罗里达州迈阿密举行，贸易、AI与乌克兰战争成为焦点。",
+     "summary_en": "G20 leaders met in Miami on December 14-15, with trade, AI and the Ukraine war dominating the agenda.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34705396",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-a-g20-leaders-and-spouses-family-photo/",
+       "label_zh": "The White House (.gov)",
+       "label_en": "The White House (.gov)",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=uad43sSSAnk",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "习近平与特朗普G20再会面",
+     "title_en": "Xi and Trump meet again at G20",
+     "summary_zh": "习近平与特朗普在G20期间会面，为一年内第四次，习近平阐述促进世界经济增长之道。",
+     "summary_en": "Xi Jinping and Donald Trump met at the G20, their fourth meeting in a year, as Xi outlined ways to boost global growth.",
+     "links": [
+      {
+       "url": "https://www.mfa.gov.cn/web/sp_683685/wjbfyrlxjzh_683691/202612/t20261215_12080303.shtml",
+       "label_zh": "中华人民共和国外交部",
+       "label_en": "中华人民共和国外交部",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-greet-the-president-of-the-peoples-republic-of-china/",
+       "label_zh": "The White House (.gov)",
+       "label_en": "The White House (.gov)",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美贸易休战或延长",
+     "title_en": "US-China trade truce may be extended",
+     "summary_zh": "特朗普称中美同意延长暂停关税期限，中国外交部表示将适时发布消息。",
+     "summary_en": "Trump said the US and China agreed to extend the tariff pause; China's foreign ministry said details would be released in due course.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2562542",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://news.youth.cn/jsxw/202612/t20261215_17016666.htm",
+       "label_zh": "中国青年网",
+       "label_en": "中国青年网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "G20聚焦乌克兰战争分歧",
+     "title_en": "G20 divided over Ukraine war",
+     "summary_zh": "普京向G20发表视频讲话拒绝称对乌战争为入侵，多国领袖施压，特朗普称结束战争需双方努力。",
+     "summary_en": "Putin addressed the G20 by video and refused to call the Ukraine war an invasion, as leaders pressed Russia and Trump said it takes two to tango.",
+     "links": [
+      {
+       "url": "https://focus.scol.com.cn/ygtx/202612/83375092.html",
+       "label_zh": "四川在线",
+       "label_en": "四川在线",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.bjd.com.cn/2026/12/15/12068839.shtml",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=NrGI9u0ylCo",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄乌完成最大规模换俘",
+     "title_en": "Russia, Ukraine hold largest POW swap",
+     "summary_zh": "在美国斡旋下，俄乌开始战争以来最大规模的换俘。",
+     "summary_en": "Ukraine and Russia began the largest prisoner swap of the war in a US-brokered deal.",
+     "links": [
+      {
+       "url": "https://www.nbcnews.com/world/russia/ukraine-russia-execute-largest-prisoner-swap-war-us-brokered-deal-rcna614676",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "甘肃会宁5.8级地震致62人遇难",
+     "title_en": "Gansu earthquake kills at least 62",
+     "summary_zh": "甘肃会宁发生5.8级地震，已致62人遇难，当地严寒天气加剧伤亡，高校为受灾学子开放帮扶通道。",
+     "summary_en": "A magnitude 5.8 earthquake in Huining, Gansu, has killed at least 62 people, with freezing temperatures compounding the toll.",
+     "links": [
+      {
+       "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2803910",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "湖北湖南发布暴雪预警",
+     "title_en": "Snow and blizzard warnings in Hubei, Hunan",
+     "summary_zh": "湖南发布雨雪冰冻和暴雪双预警，湖北宜昌多条高速因大雪管制，武汉迎来暴雪。",
+     "summary_en": "Hunan issued blizzard and freezing-rain warnings, Hubei's Yichang restricted highways due to heavy snow, and Wuhan saw a blizzard.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=3xwfEVajJsY",
+       "label_zh": "YouTube · CGTN",
+       "label_en": "YouTube · CGTN",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2808224",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "11月经济总体平稳",
+     "title_en": "China's November economy stays stable",
+     "summary_zh": "11月我国经济运行总体平稳，社会消费品零售总额同比增长2.5%，六大行部署落实中央经济工作会议精神。",
+     "summary_en": "China's economy held steady in November, with retail sales up 2.5% year on year, as major banks moved to implement the Central Economic Work Conference.",
+     "links": [
+      {
+       "url": "https://www.news.cn/fortune/20261215/d3ca7e56408542e9a77ab9f3f4247595/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://m.sohu.com/a/1115118478_123753?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+       "label_zh": "Sohu",
+       "label_en": "Sohu",
+       "side": "cn"
+      },
+      {
+       "url": "https://sti.xizang.gov.cn/xxgk/fdzdgk/zcjd/202612/t20261215_573422.html",
+       "label_zh": "西藏自治区科学技术厅",
+       "label_en": "西藏自治区科学技术厅",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "国防部批日本推进新型军国主义",
+     "title_en": "Defense Ministry criticizes Japan",
+     "summary_zh": "中国国防部批评日本推进新型军国主义。",
+     "summary_en": "China's Defense Ministry criticized Japan for advancing a new type of militarism.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2808064",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "旅韩大熊猫睿宝辉宝回国",
+     "title_en": "Giant pandas return to Chengdu",
+     "summary_zh": "旅韩大熊猫睿宝、辉宝平安抵达成都。",
+     "summary_en": "Giant pandas Ruibao and Huibao, on loan to South Korea, arrived safely in Chengdu.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2809002",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "肯尼迪机场两架飞机相撞",
+     "title_en": "Two planes collide at JFK Airport",
+     "summary_zh": "纽约肯尼迪机场两架飞机在地面相撞，造成3人受伤，伤势无生命危险。",
+     "summary_en": "Two aircraft made contact on the ground at New York's JFK Airport, injuring three people with non-life-threatening injuries.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/getKbWg-ls8",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/9kPl5-ZiXyE",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/YjqGTIC-0WM",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫就库克指控举行听证",
+     "title_en": "White House holds hearing on Fed's Cook",
+     "summary_zh": "白宫就针对美联储理事丽莎·库克的指控举行听证，其律师称这是“伏击”。",
+     "summary_en": "The White House held an unusual hearing on charges against Fed Governor Lisa Cook as Trump seeks to remove her; her lawyer called it an ambush.",
+     "links": [
+      {
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+       "label_zh": "NPR",
+       "label_en": "NPR",
+       "side": "us"
+      },
+      {
+       "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud",
+       "label_zh": "Axios",
+       "label_en": "Axios",
+       "side": "us"
+      },
+      {
+       "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+       "label_zh": "The Guardian",
+       "label_en": "The Guardian",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫拟拖延民主党调查",
+     "title_en": "White House plots to run out clock",
+     "summary_zh": "据报道，白宫计划拖延民主党发起的调查。",
+     "summary_en": "The Trump White House reportedly plans to slow-walk Democratic investigations.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/legal/government/trump-white-house-plots-run-out-clock-democratic-investigations-sources-say-2026-12-14/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://okcfox.com/news/nation-world/white-house-reportedly-plans-to-slow-walk-democratic-investigations",
+       "label_zh": "KOKH",
+       "label_en": "KOKH",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "众议院启动国会最后会期",
+     "title_en": "House opens final days of Congress",
+     "summary_zh": "众议院开会启动第119届国会最后阶段的立法工作，参议院审议农业法案。",
+     "summary_en": "The House convened for the final legislative days of the 119th Congress, while the Senate considered a House-approved farm bill.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=4DndHFqU1Zw",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国立法解禁超音速民航",
+     "title_en": "US lifts ban on supersonic airliners",
+     "summary_zh": "美国通过立法解除对超音速民航的限制。",
+     "summary_en": "US legislation lifted the ban on supersonic civil aviation.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261215/01a585d8cb8a405c8dcc32b90ab6d972/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "甘肃会宁地震致62人遇难",
+    "en": "Gansu earthquake kills 62",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2803910",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "国防部批日本推进新型军国主义",
+    "en": "Defense Ministry criticizes Japan",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2808064",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "湖北湖南暴雪与高速管制",
+    "en": "Blizzard warnings and highway closures",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2808224",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "开局之年民生举措落地见效",
+    "en": "Livelihood measures take effect",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%B0%91%E7%94%9F%E4%B8%BE%E6%8E%AA%E8%90%BD%E5%9C%B0%E8%A7%81%E6%95%88%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "AI或让癌症3年内迎来突破",
+    "en": "AI may bring cancer breakthrough in 3 years",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4&t=31&band_rank=4&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "肯尼迪机场",
+    "en": "JFK Airport",
+    "note_zh": "两架飞机在地面相撞致3人受伤",
+    "note_en": "Two planes collided on the tarmac, injuring three",
+    "url": "https://x.com/search?q=JFK%20Airport",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "权利法案日",
+    "en": "Bill of Rights Day",
+    "note_zh": "纪念美国权利法案",
+    "note_en": "Marks the US Bill of Rights",
+    "url": "https://x.com/search?q=Bill%20of%20Rights%20Day",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "复仇者联盟：毁灭日",
+    "en": "#AvengersDoomsday",
+    "note_zh": "漫威新片相关话题",
+    "note_en": "Marvel film hashtag",
+    "url": "https://x.com/search?q=%23AvengersDoomsday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "斯特兰蒂斯",
+    "en": "Stellantis",
+    "note_zh": "汽车制造商",
+    "note_en": "Automaker",
+    "url": "https://x.com/search?q=Stellantis",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "甲骨文",
+    "en": "Oracle",
+    "note_zh": "财报超预期",
+    "note_en": "Earnings beat",
+    "url": "https://x.com/search?q=Oracle",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "BitterSecurity/Decepticon",
+    "repo": "",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "lang": "Python",
+    "desc_zh": "红队用自主黑客代理",
+    "desc_en": "Autonomous hacking agent for red team use",
+    "metric_zh": "今天 +1,689 星",
+    "metric_en": "+1,689 stars today"
+   },
+   {
+    "name": "heygen-com/hyperframes",
+    "repo": "",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "lang": "TypeScript",
+    "desc_zh": "开源AI视频编辑器，写HTML渲染MP4",
+    "desc_en": "Open-source AI video editor: write HTML, render MP4",
+    "metric_zh": "今天 +3,188 星",
+    "metric_en": "+3,188 stars today"
+   },
+   {
+    "name": "NousResearch/hermes-agent",
+    "repo": "",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "lang": "Python",
+    "desc_zh": "随你成长的AI代理",
+    "desc_en": "An AI agent that grows with you",
+    "metric_zh": "今天 +671 星",
+    "metric_en": "+671 stars today"
+   },
+   {
+    "name": "horizon-rust/horizon",
+    "repo": "",
+    "url": "https://github.com/horizon-rust/horizon",
+    "lang": "Rust",
+    "desc_zh": "用Rust重写的Minecraft",
+    "desc_en": "Minecraft rewritten in Rust",
+    "metric_zh": "今天 +1,215 星",
+    "metric_en": "+1,215 stars today"
+   },
+   {
+    "name": "twobirdsfly/Hentai-Park",
+    "repo": "",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "lang": "TypeScript",
+    "desc_zh": "跨平台成人内容聚合客户端",
+    "desc_en": "Cross-platform adult content aggregation client",
+    "metric_zh": "今天 +2,655 星",
+    "metric_en": "+2,655 stars today"
+   },
+   {
+    "name": "obra/superpowers",
+    "repo": "",
+    "url": "https://github.com/obra/superpowers",
+    "lang": "Shell",
+    "desc_zh": "代理技能框架与开发方法论",
+    "desc_en": "Agentic skills framework and software development methodology",
+    "metric_zh": "今天 +589 星",
+    "metric_en": "+589 stars today"
+   },
+   {
+    "name": "mksglu/context-mode",
+    "repo": "",
+    "url": "https://github.com/mksglu/context-mode",
+    "lang": "JavaScript",
+    "desc_zh": "本地插件，工具输出不入上下文",
+    "desc_en": "Local plugin keeping tool output out of agent context",
+    "metric_zh": "今天 +970 星",
+    "metric_en": "+970 stars today"
+   },
+   {
+    "name": "shiyu-coder/Kronos",
+    "repo": "",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "lang": "Python",
+    "desc_zh": "金融市场语言基础模型",
+    "desc_en": "Foundation model for the language of financial markets",
+    "metric_zh": "今天 +321 星",
+    "metric_en": "+321 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "tiann/iDroid",
+    "repo": "",
+    "url": "https://github.com/tiann/iDroid",
+    "lang": "C++",
+    "desc_zh": "打开应用即进入iOS环境",
+    "desc_en": "Open an app and you're in iOS",
+    "metric_zh": "13,667 星",
+    "metric_en": "13,667 stars"
+   },
+   {
+    "name": "51bodila/all-uncensored-ai",
+    "repo": "",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "lang": "Python",
+    "desc_zh": "一键本地安装无审查AI模型",
+    "desc_en": "One-command local install of uncensored AI models",
+    "metric_zh": "6,883 星",
+    "metric_en": "6,883 stars"
+   },
+   {
+    "name": "51bodila/quant-trading-math",
+    "repo": "",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "lang": "Python",
+    "desc_zh": "量化交易数学公式与函数集",
+    "desc_en": "Math formulas and functions for quant trading bots",
+    "metric_zh": "3,954 星",
+    "metric_en": "3,954 stars"
+   },
+   {
+    "name": "Misakago/langcore-live2d-studio",
+    "repo": "",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc_zh": "开源WebGL2动画与面捕工作台",
+    "desc_en": "Open-source WebGL2 animation and face-capture workbench",
+    "metric_zh": "3,406 星",
+    "metric_en": "3,406 stars"
+   },
+   {
+    "name": "RitOnchain/awesome-free-ai-apis",
+    "repo": "",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "lang": "Python",
+    "desc_zh": "免费AI API与模型清单",
+    "desc_en": "Curated list of free AI APIs and models",
+    "metric_zh": "2,916 星",
+    "metric_en": "2,916 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过CLI调用40+模型生成AI视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI",
+    "metric_zh": "本周 26,200 次安装",
+    "metric_en": "26,200 installs this week"
+   },
+   {
+    "name": "erkamyaman/rust-anything",
+    "repo": "",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "lang": "Rust",
+    "desc_zh": "逐块将应用重写为Rust并校验",
+    "desc_en": "Rewrite your app in Rust piece by piece, verified",
+    "metric_zh": "16,853 星",
+    "metric_en": "16,853 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频风格",
+    "desc_en": "Recreate viral YouTube video styles in Three.js",
+    "metric_zh": "1,434 星",
+    "metric_en": "1,434 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "面向AI代理的浏览器自动化CLI",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 24,300 次安装",
+    "metric_en": "24,300 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "定位并修复慢命令的性能工具",
+    "desc_en": "Profiles slow commands and proves time saved",
+    "metric_zh": "7,618 星",
+    "metric_en": "7,618 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 292,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 47,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
