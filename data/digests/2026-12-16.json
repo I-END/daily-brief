@@ -1,0 +1,869 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T13:06:20-05:00",
+ "must_know": [
+  {
+   "zh": "中美元首在迈阿密举行年内第四次会晤并共进晚宴。",
+   "en": "Xi and Trump held their fourth meeting of the year in Miami and dined together.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html"
+  },
+  {
+   "zh": "中方称特朗普表示美方愿扩大对华芯片出口。",
+   "en": "Beijing said Trump was willing to export more chips to China.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.esmchina.com/news/14944.html"
+  },
+  {
+   "zh": "武汉暴雪导致全市中小学幼儿园停课一天，湖北安徽将迎第二波暴雪。",
+   "en": "Heavy snow closed Wuhan schools for a day, with more snow forecast for Hubei and Anhui.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2116110195482943765"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "特朗普称愿扩大对华芯片出口",
+     "title_en": "Trump says US willing to export more chips to China",
+     "summary_zh": "中美元首会晤后，中方称特朗普表示美方愿扩大对华芯片出口，半导体股随之上涨。",
+     "summary_en": "After the Xi-Trump meeting, Beijing said Trump was willing to export more chips to China, lifting semiconductor stocks.",
+     "links": [
+      {
+       "url": "https://www.esmchina.com/news/14944.html",
+       "label_zh": "国际电子商情",
+       "label_en": "国际电子商情",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
+       "label_zh": "PBS",
+       "label_en": "PBS",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国军方被指求购禁售英伟达芯片",
+     "title_en": "China military reportedly sought banned Nvidia chips",
+     "summary_zh": "报道称中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地的机器人与无人机。",
+     "summary_en": "Reports say China's military sought banned Nvidia AI chips for robots and drones at its Malan air base in Xinjiang.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261216-%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E6%9B%BE%E8%AF%95%E5%9B%BE%E9%87%87%E8%B4%AD%E8%A2%AB%E7%A6%81%E5%94%AE%E7%9A%84%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%EF%BC%8C%E7%94%A8%E4%BA%8E%E6%96%B0%E7%96%86%E9%A9%AC%E5%85%B0%E7%A9%BA%E5%86%9B%E5%9F%BA%E5%9C%B0",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "DeepSeek新模型生成速度逼近500 tokens/s",
+     "title_en": "DeepSeek new model nears 500 tokens/s",
+     "summary_zh": "DeepSeek-V4.1-Flash-1214等新模型生成速度峰值逼近500 tokens/s，并在AA榜单拿下41分。",
+     "summary_en": "DeepSeek-V4.1-Flash-1214 and related models approach 500 tokens/s peak speed and scored 41 on the AA leaderboard.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+       "label_zh": "YouTube · Two Minute Papers",
+       "label_en": "YouTube · Two Minute Papers",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2116243809835152317",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国四州起诉中美AI公司",
+     "title_en": "Four US states sue US and Chinese AI firms",
+     "summary_zh": "美国四个州起诉多家顶级人工智能公司，称其产品构成“异常危险”的威胁。",
+     "summary_en": "Four US states sued leading AI companies, calling their products an 'abnormally dangerous' threat.",
+     "links": [
+      {
+       "url": "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=BMA4FLij_5A",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "Grok被指生成色情内容 SpaceX遭起诉",
+     "title_en": "Grok accused of generating abuse content; SpaceX sued",
+     "summary_zh": "马斯克旗下Grok被指生成儿童性虐待及深度伪造色情内容，SpaceX在弗吉尼亚和俄勒冈州被起诉。",
+     "summary_en": "Musk's Grok is accused of generating child sexual abuse and deepfake porn; SpaceX was sued in Virginia and Oregon.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2108924074198033851",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "苹果与美光签85亿美元协议",
+     "title_en": "Apple signs $8.5 billion Micron deal",
+     "summary_zh": "苹果与美光达成85亿美元协议，美光股价在财报前受到关注。",
+     "summary_en": "Apple reached an $8.5 billion deal with Micron, drawing investor attention ahead of Micron's earnings.",
+     "links": [
+      {
+       "url": "https://www.fool.com/investing/2026/12/16/micron-lands-usd8-5-billion-deal-with-apple-a-day-before-earnings-is-the-stock-a-buy/",
+       "label_zh": "The Motley Fool",
+       "label_en": "The Motley Fool",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=r1IG8c1CEzs",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "澳洲联储抛售约36吨黄金",
+     "title_en": "Australia's central bank sells about 36 tonnes of gold",
+     "summary_zh": "澳洲联储宣布售出约36吨黄金，接近其黄金持仓总量的一半，变现约72亿澳元。",
+     "summary_en": "Australia's central bank said it sold about 36 tonnes of gold, nearly half its holdings, raising about A$7.2 billion.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116188993637332476",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美股因科技股不稳走低",
+     "title_en": "US stocks fall as Big Tech stays unsteady",
+     "summary_zh": "受科技股不稳及英伟达中国芯片消息影响，道指回吐2026年涨幅，10年期美债收益率上升。",
+     "summary_en": "Big Tech weakness and Nvidia's China chip news wiped out the Dow's 2026 gains, while the 10-year Treasury yield rose.",
+     "links": [
+      {
+       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/",
+       "label_zh": "Investor's Business Daily",
+       "label_en": "Investor's Business Daily",
+       "side": "us"
+      },
+      {
+       "url": "https://whdh.com/news/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/",
+       "label_zh": "WHDH",
+       "label_en": "WHDH",
+       "side": "us"
+      },
+      {
+       "url": "https://www.huntingdondailynews.com/ap/business/stocks-waver-on-wall-street-as-big-tech-remains-unsteady-following-monday-s-slide/article_82ce98ba-d5f5-50f5-82ac-45b47753af0d.html",
+       "label_zh": "huntingdondailynews.com",
+       "label_en": "huntingdondailynews.com",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "甲骨文财报提振市场情绪",
+     "title_en": "Oracle earnings lift market sentiment",
+     "summary_zh": "甲骨文财报提振市场情绪，推动股市上涨，投资者关注其股价前景。",
+     "summary_en": "Oracle's earnings boosted market sentiment and helped stocks climb, with investors weighing its stock outlook.",
+     "links": [
+      {
+       "url": "https://www.nasdaq.com/articles/stocks-climb-oracle-earnings-boost-market-sentiment",
+       "label_zh": "Nasdaq",
+       "label_en": "Nasdaq",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/markets/stocks/articles/whats-different-oracle-stock-earnings-110102032.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "瑞典央行维持利率2%不变",
+     "title_en": "Sweden's central bank holds rate at 2%",
+     "summary_zh": "瑞典央行12月维持政策利率2%不变，并表示2027年仍存在加息可能。",
+     "summary_en": "Sweden's central bank kept its policy rate at 2% in December and said a rate hike remains possible in 2027.",
+     "links": [
+      {
+       "url": "https://www.cnfin.com/yw-lb/detail/20261216/4509981_1.html",
+       "label_zh": "中国金融信息网",
+       "label_en": "中国金融信息网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "中美元首在迈阿密举行年内第四次会晤",
+     "title_en": "Xi and Trump hold fourth meeting of the year in Miami",
+     "summary_zh": "G20峰会闭幕之际，中美元首在迈阿密举行年内第四次会晤并共进晚宴，双方讨论贸易与人工智能等议题。",
+     "summary_en": "As the G20 closed, Xi and Trump held their fourth meeting this year in Miami and dined together, discussing trade and AI.",
+     "links": [
+      {
+       "url": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nasdaq.com/articles/stocks-climb-oracle-earnings-boost-market-sentiment",
+       "label_zh": "Nasdaq",
+       "label_en": "Nasdaq",
+       "side": "us"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQnN0aXFOcU90M2tuYXU2RHpKN1EyYl9SclNyNjRWYk9KREN4eXJyWndJZnFOc2dfWnhndTNvcVVLVkZrOTNFWjB0UjJNdFNBOGhLNUFnMXBnajdvQW1nSFZ6OEdITVl2VzZlaWFuOWVRemJsUnU5RHlvcDVaUmdHc3M3ejMxQzdYNEV3eVViRUdfN03SAZYBQVVfeXFMUFpGQkpLUXlUaEE2c1ZRQ1RXaVMxN0U2ams3cnVjMk0wUDJhVGNYVkFKYkktamxMZjN6MFp3bmI1c2pVTGFaSEZTYmFoNkJ4aVktZ2ctWnVULVZ0MkxSR0Rkd20xd1Z4UXBCSFRHSXhhZ01XdFVjNFJ2dkJteF96T05McUJ5QzY3cWxjYklVdW1QM09OUTdB?oc=5",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称美对台政策不变",
+     "title_en": "Trump says US Taiwan policy unchanged",
+     "summary_zh": "特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动；中方称他在晚宴上批评了台湾。",
+     "summary_en": "Trump said US policy on Taiwan is unchanged and he does not support Taiwan's leader's ideas; Beijing said he criticized Taiwan at dinner.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
+       "label_zh": "Politico",
+       "label_en": "Politico",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2116511518892356897",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美中拟延长贸易休战",
+     "title_en": "US and China set to extend trade truce",
+     "summary_zh": "G20会晤后美中拟延长贸易休战，但关税休战期限临近，结构摩擦仍未解决。",
+     "summary_en": "After the G20 meeting the US and China are set to extend their trade truce, though tariff deadlines and structural friction remain.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/pintea-final-difital-mp4/8236619.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlAzYWJuVlFSTjdXaXUwdnZvWGpmVFhubmtXS0JiZDlhcmF6djFYczVpNmd6MlEtQ201N2lucnk1TVNDUHdPV1hweGxyR09mQVl1Qm9XcC1rbUpMRGxTNkhMSUVnOHhIVk9oQTlRQWlqZWFmWkJ1UjRReGNJS3oydElnTDAxcU1ZeEQ1RzFaT00tN2J6RDdfdHpra29SVzFj?oc=5",
+       "label_zh": "Semafor",
+       "label_en": "Semafor",
+       "side": "us"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTB5Rk1feUJsX2pLM00xcXU4aUM4WXlTRHp2eDlzVVd0VDJ0Y2ExaEJPQWktR1E1dVFJeGxYRTUwSGNwNmtJb2JkYktMS1NSb1J5TURfbkx0NHByUEY2Wjg4R2Y3ejhtTVd1S2k1WVNzRzdKZ3VGZnRwZG9sUTVHUFVxcC1oc2NIbVEwZGdtUldvQnUtVDNrenZsODZNUTVMWmlNdUJRN3hnRG81NGNKdnEwLVdhdUp0TGc?oc=5",
+       "label_zh": "France 24",
+       "label_en": "France 24",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "泽连斯基称愿卸任换停战",
+     "title_en": "Zelensky says willing to step down for ceasefire",
+     "summary_zh": "泽连斯基称愿卸任以换取停战，特朗普表示相信普京想要达成协议；乌克兰问题在G20上引发分歧。",
+     "summary_en": "Zelensky said he would step down for a ceasefire, and Trump said he believes Putin wants a deal; Ukraine divided the G20.",
+     "links": [
+      {
+       "url": "https://www.dw.com/zh/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E6%84%BF%E5%8D%B8%E4%BB%BB%E6%8D%A2%E5%81%9C%E6%88%98-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9B%B8%E4%BF%A1%E6%99%AE%E4%BA%AC%E6%83%B3%E8%A6%81%E8%BE%BE%E6%88%90%E5%8D%8F%E8%AE%AE/a-80243450",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/2rR3-6L_X5c",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/ZgV49ITXWpM",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普警告伊朗与古巴",
+     "title_en": "Trump warns Iran and Cuba",
+     "summary_zh": "特朗普警告若伊朗恢复核活动美国将打击镐山，并称古巴“可能有事发生”。",
+     "summary_en": "Trump warned the US would strike Fordow if Iran resumes nuclear activity, and said 'something may happen' with Cuba.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/president-trump-threatens-us-strike-on-pickaxe-mountain-if-iran-renews-activity-20261216/8236728.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "武汉暴雪停课 湖北安徽将迎第二波",
+     "title_en": "Wuhan snow closes schools; second storm due",
+     "summary_zh": "武汉暴雪局地积雪超10厘米，全市幼儿园、小学、初中停课一天；湖北、安徽将迎第二波暴雪。",
+     "summary_en": "Heavy snow in Wuhan left over 10 cm in places and closed kindergartens and schools for a day; Hubei and Anhui brace for more.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116110195482943765",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E5%85%A8%E5%9B%BD%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A%23&t=31&band_rank=30&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E6%B9%96%E5%8C%97%E5%AE%89%E5%BE%BD%E5%B0%86%E8%BF%8E%E7%AC%AC%E4%BA%8C%E6%B3%A2%E6%9A%B4%E9%9B%AA",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "民航局回应充电宝新规",
+     "title_en": "CAAC responds to new power bank rules",
+     "summary_zh": "民航局回应充电宝新规；一年多内充电宝标准已三次变化，消费者被迫反复更换。",
+     "summary_en": "The civil aviation regulator responded to new power bank rules; standards have changed three times in a year, forcing replacements.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116285932609594302",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23&t=31&band_rank=5&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "甘肃会宁地震后学校复课",
+     "title_en": "Schools reopen after Gansu earthquake",
+     "summary_zh": "甘肃会宁5.8级地震两天后，32所受影响学校中28所于12月16日复课。",
+     "summary_en": "Two days after the magnitude-5.8 earthquake in Huining, Gansu, 28 of 32 closed schools reopened on December 16.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTR0azVzZ2lZX1kwaTlYaEdHVkJlNVlFbHBhTzVFSEVXSnZodndmcU9GVnBIWW1sMWtpNTNLZzB4Y3FOT2V2M2tjTFpPVkw3QlJsTHJ5bDluUVhndW9tWk1wcFRzc3p2aWVPY3ZTRl9ydGlTbkZwb0dRMFdHMEFFWXFJQTN2Qnc5MHFwZVJsRE44ZXNVZzFtSHRac283LWhRRGpWWA?oc=5",
+       "label_zh": "FinanceFeeds",
+       "label_en": "FinanceFeeds",
+       "side": "us"
+      },
+      {
+       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/",
+       "label_zh": "Investor's Business Daily",
+       "label_en": "Investor's Business Daily",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "哈尔滨病猪报道被删引食安担忧",
+     "title_en": "Deleted Harbin pig report raises food safety fears",
+     "summary_zh": "哈尔滨濒死病猪报道被删，再次引发中国食品安全担忧和信任危机。",
+     "summary_en": "A deleted report on dying sick pigs in Harbin renewed food safety concerns and a trust crisis in China.",
+     "links": [
+      {
+       "url": "https://www.zaobao.com.sg/news/china/story20261216-10163683",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "断骨增高与儿童票争议",
+     "title_en": "Height surgery and child ticket disputes",
+     "summary_zh": "1米63女子花39万断骨增高后坐轮椅；另有父母用孩子身份证买一等座自己坐引发争议。",
+     "summary_en": "A 1.63m woman spent 390,000 yuan on limb-lengthening surgery and now uses a wheelchair; parents buying first-class seats with a child's ID also drew debate.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E7%88%B6%E6%AF%8D%E7%94%A8%E5%AD%A9%E5%AD%90%E8%BA%AB%E4%BB%BD%E8%AF%81%E4%B9%B0%E4%B8%80%E7%AD%89%E5%BA%A7%E8%87%AA%E5%B7%B1%E5%9D%90&t=31&band_rank=28&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "最高法院受理E·让·卡罗尔案",
+     "title_en": "Supreme Court takes up E. Jean Carroll case",
+     "summary_zh": "美国最高法院同意审理特朗普要求推翻8300万美元E·让·卡罗尔诽谤赔偿的请求。",
+     "summary_en": "The Supreme Court agreed to hear Trump's bid to overturn the $83 million E. Jean Carroll defamation verdict.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/ZO1R6eHsT_0",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://x.com/search?q=Jean%20Carroll",
+       "label_zh": "X 趋势",
+       "label_en": "X Trends",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "边境执法人员遭全国通缉",
+     "title_en": "Nationwide warrant out for border agent",
+     "summary_zh": "联邦移民执法人员Alex Pretti被发出全国逮捕令，法律专家作出回应。",
+     "summary_en": "A nationwide arrest warrant was issued for federal immigration agent Alex Pretti, with legal experts reacting.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=xKFxfeKYDOY",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://x.com/search?q=Pretti",
+       "label_zh": "X 趋势",
+       "label_en": "X Trends",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "司法部就移民执法法律行动简报",
+     "title_en": "DOJ briefs on immigration enforcement legal actions",
+     "summary_zh": "美国司法部就庇护城市和移民执法的法律行动举行简报会。",
+     "summary_en": "The US Justice Department held a briefing on legal actions over sanctuary cities and immigration enforcement.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=3vd8WRd6L2Q",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫阻止对明尼苏达的FEMA援助",
+     "title_en": "White House blocks FEMA aid to Minnesota",
+     "summary_zh": "在与明尼苏达州的持续争执中，特朗普政府阻止了FEMA对该州的援助。",
+     "summary_en": "Amid an ongoing feud with Minnesota, the Trump White House blocked FEMA aid to the state.",
+     "links": [
+      {
+       "url": "https://truthout.org/articles/trump-white-house-blocks-fema-aid-to-minnesota-amid-ongoing-feud-with-state/",
+       "label_zh": "Truthout",
+       "label_en": "Truthout",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "民主党公布爱泼斯坦文件路线图",
+     "title_en": "Democrats unveil Epstein files roadmap",
+     "summary_zh": "民主党人公布新的爱泼斯坦文件“路线图”，指称白宫掩盖真相。",
+     "summary_en": "Democrats announced a new Epstein files 'roadmap,' alleging a White House cover-up.",
+     "links": [
+      {
+       "url": "https://truthout.org/articles/democrats-announce-new-epstein-files-roadmap-alleging-white-house-cover-up/",
+       "label_zh": "Truthout",
+       "label_en": "Truthout",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "两场峰会中国主张如一",
+    "en": "China's consistent stance across two summits",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "民航局回应充电宝新规",
+    "en": "CAAC responds to new power bank rules",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23&t=31&band_rank=5&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜",
+    "platforms_en": "Weibo, Zhihu"
+   },
+   {
+    "zh": "广东加入全国下雪群聊",
+    "en": "Snow spreads across China, including Guangdong",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E5%85%A8%E5%9B%BD%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A%23&t=31&band_rank=30&Refer=top",
+    "platforms_zh": "微博热搜、B站热搜、知乎热榜",
+    "platforms_en": "Weibo, Bilibili, Zhihu"
+   },
+   {
+    "zh": "豆包工作日活突破1200万",
+    "en": "Doubao daily active users top 12 million",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2810862",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "全国产超节点刷新性能纪录",
+    "en": "Domestic super node sets performance record",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2811705",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   }
+  ],
+  "us": [
+   {
+    "zh": "E·让·卡罗尔案",
+    "en": "E. Jean Carroll case",
+    "note_zh": "最高法院受理特朗普上诉",
+    "note_en": "Supreme Court takes up Trump's appeal",
+    "url": "https://x.com/search?q=Jean%20Carroll",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Pretti",
+    "en": "Pretti",
+    "note_zh": "边境执法人员遭全国通缉",
+    "note_en": "Border agent faces nationwide arrest warrant",
+    "url": "https://x.com/search?q=Pretti",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "约基奇",
+    "en": "Jokic",
+    "note_zh": "NBA球星被驱逐",
+    "note_en": "NBA star ejected from game",
+    "url": "https://x.com/search?q=Jokic",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "圣诞聊天",
+    "en": "#SantaChat",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=%23SantaChat",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Gemini Titanium",
+    "en": "Gemini Titanium",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Gemini%20Titanium",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "openai/plugins",
+    "repo": "",
+    "url": "https://github.com/openai/plugins",
+    "lang": "JavaScript",
+    "desc_zh": "OpenAI 插件项目",
+    "desc_en": "OpenAI Plugins project.",
+    "metric_zh": "今天 +621 星",
+    "metric_en": "+621 stars today"
+   },
+   {
+    "name": "danieldaeschle/rusty-teams",
+    "repo": "",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "lang": "Rust",
+    "desc_zh": "原生微软 Teams 聊天客户端",
+    "desc_en": "A fast native Microsoft Teams chat client.",
+    "metric_zh": "今天 +830 星",
+    "metric_en": "+830 stars today"
+   },
+   {
+    "name": "heygen-com/hyperframes",
+    "repo": "",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "lang": "TypeScript",
+    "desc_zh": "开源 AI 视频编辑器，可写 HTML 渲染 MP4",
+    "desc_en": "Open-source AI video editor: write HTML, render MP4.",
+    "metric_zh": "今天 +2,126 星",
+    "metric_en": "+2,126 stars today"
+   },
+   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "repo": "",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "lang": "HTML",
+    "desc_zh": "Claude Code 最佳实践指南",
+    "desc_en": "Claude Code best practices, from vibe coding to agentic engineering.",
+    "metric_zh": "今天 +899 星",
+    "metric_en": "+899 stars today"
+   },
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "面向工程师的 Claude 技能集",
+    "desc_en": "Skills for real engineers, from an .agents directory.",
+    "metric_zh": "今天 +1,313 星",
+    "metric_en": "+1,313 stars today"
+   },
+   {
+    "name": "BitterSecurity/Decepticon",
+    "repo": "",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "lang": "Python",
+    "desc_zh": "红队自主黑客智能体",
+    "desc_en": "Autonomous hacking agent for red teams.",
+    "metric_zh": "今天 +2,615 星",
+    "metric_en": "+2,615 stars today"
+   },
+   {
+    "name": "Zaneris/passenger",
+    "repo": "",
+    "url": "https://github.com/Zaneris/passenger",
+    "lang": "C#",
+    "desc_zh": "开源 C# 与 .NET 跨平台 IDE",
+    "desc_en": "Open-source cross-platform IDE for C# and .NET.",
+    "metric_zh": "今天 +521 星",
+    "metric_en": "+521 stars today"
+   },
+   {
+    "name": "horizon-rust/horizon",
+    "repo": "",
+    "url": "https://github.com/horizon-rust/horizon",
+    "lang": "Rust",
+    "desc_zh": "用 Rust 重写的 Minecraft",
+    "desc_en": "Minecraft rewritten in Rust.",
+    "metric_zh": "今天 +1,040 星",
+    "metric_en": "+1,040 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "walidboulanouar/freefall",
+    "repo": "",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "lang": "Python",
+    "desc_zh": "macOS 语音与屏幕操作智能体",
+    "desc_en": "Voice and screen agent for macOS, works with any model.",
+    "metric_zh": "16,536 星",
+    "metric_en": "16,536 stars"
+   },
+   {
+    "name": "51bodila/all-uncensored-ai",
+    "repo": "",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "lang": "Python",
+    "desc_zh": "本地离线无审查 AI 一键安装",
+    "desc_en": "One-command local uncensored AI setup via Ollama.",
+    "metric_zh": "7,129 星",
+    "metric_en": "7,129 stars"
+   },
+   {
+    "name": "RitOnchain/awesome-free-ai-apis",
+    "repo": "",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "lang": "Python",
+    "desc_zh": "免费 AI API 与模型合集",
+    "desc_en": "Curated list of free AI APIs and models.",
+    "metric_zh": "3,032 星",
+    "metric_en": "3,032 stars"
+   },
+   {
+    "name": "ACE-Music/ACE-Music-V1-Flash",
+    "repo": "",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "lang": "Python",
+    "desc_zh": "本地文本生成完整歌曲",
+    "desc_en": "Text-to-song generation running locally on your computer.",
+    "metric_zh": "2,880 星",
+    "metric_en": "2,880 stars"
+   },
+   {
+    "name": "anomalyco/blood",
+    "repo": "",
+    "url": "https://github.com/anomalyco/blood",
+    "lang": "",
+    "desc_zh": "安全系统编程语言，自举编译器",
+    "desc_en": "Safe systems language with typed effects and self-hosting compiler.",
+    "metric_zh": "2,221 星",
+    "metric_en": "2,221 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "通过 CLI 调用多种模型生成 AI 视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI.",
+    "metric_zh": "本周 26,500 次安装",
+    "metric_en": "26,500 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "定位并修复慢命令的性能工具",
+    "desc_en": "Profiles slow commands and proves time saved.",
+    "metric_zh": "7,672 星",
+    "metric_en": "7,672 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用 Three.js 复刻热门视频风格",
+    "desc_en": "Recreate viral YouTube visual styles in Three.js and Canvas.",
+    "metric_zh": "2,542 星",
+    "metric_en": "2,542 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "面向 AI 智能体的浏览器自动化 CLI",
+    "desc_en": "Browser automation CLI for AI agents.",
+    "metric_zh": "本周 25,200 次安装",
+    "metric_en": "25,200 installs this week"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "AI 游戏开发智能体，支持 Unity 与 Unreal",
+    "desc_en": "Game agent for Unity and Unreal with 20+ coding agents.",
+    "metric_zh": "7,048 星",
+    "metric_en": "7,048 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 293,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 49,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
