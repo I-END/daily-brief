@@ -1,0 +1,827 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T08:26:34-05:00",
+ "must_know": [
+  {
+   "zh": "习近平与特朗普在迈阿密G20期间会晤，特朗普称会谈很少谈及台湾。",
+   "en": "Xi and Trump met at the G20 in Miami, with Trump saying Taiwan was barely discussed.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://paper.people.com.cn/rmrb/pc/content/202612/17/content_30197148.html"
+  },
+  {
+   "zh": "特朗普在截止前数分钟否决要求公开爱泼斯坦案文件的法案，国会将投票试图推翻。",
+   "en": "Trump vetoed the Epstein files bill minutes before the deadline, setting up an override vote.",
+   "topic": "us",
+   "index": 0,
+   "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E5%86%B3%E5%85%AC%E5%BC%80%E7%88%B1%E6%B3%A2%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E5%9B%BD%E4%BC%9A%E5%B0%86%E7%B4%A7%E6%80%A5%E6%8A%95%E7%A5%A8%E6%8E%A8%E7%BF%BB%E6%80%BB%E7%BB%9F%E7%9A%84%E5%90%A6%E5%86%B3"
+  },
+  {
+   "zh": "美国多州起诉OpenAI、谷歌、Meta等公司，指其推出“异常危险”的AI技术。",
+   "en": "Several US states sued OpenAI, Google, Meta and others over 'abnormally dangerous' AI technology.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "多州起诉OpenAI等AI公司",
+     "title_en": "States sue OpenAI and other AI firms",
+     "summary_zh": "美国多州起诉OpenAI、谷歌、Meta等公司，指其推出“异常危险”的AI技术。",
+     "summary_en": "Several US states sued OpenAI, Google, Meta and other AI firms, alleging they launched 'abnormally dangerous' technology.",
+     "links": [
+      {
+       "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+       "label_zh": "The Washington Post",
+       "label_en": "The Washington Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/",
+       "label_zh": "USA Today",
+       "label_en": "USA Today",
+       "side": "us"
+      },
+      {
+       "url": "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "谷歌因AI工具付10亿美元和解",
+     "title_en": "Google to pay $1B AI settlement",
+     "summary_zh": "谷歌被指向儿童及学校“强推”人工智能工具，将支付破纪录的10亿美元和解。",
+     "summary_en": "Google will pay a record $1 billion settlement over allegations it pushed AI tools on children and schools.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/c6y977q330z3o/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美方调查英伟达芯片流入中国",
+     "title_en": "US probes Nvidia chips reaching China",
+     "summary_zh": "美驻台官员曾警告英伟达芯片经台湾大规模走私至中国；商务部长卢特尼克在参议院接受质询。",
+     "summary_en": "A US diplomat in Taiwan warned Nvidia chips were smuggled to China via Taiwan; Commerce Secretary Lutnick faced Senate questions.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=pspIjpNUmzY",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "三星对美芯片投资增至1330亿",
+     "title_en": "Samsung raises US chip investment to $133B",
+     "summary_zh": "三星将其在美国的芯片制造投资提高至1330亿美元，并在泰勒工厂推进“一体化”布局。",
+     "summary_en": "Samsung raised its US chipmaking investment to $133 billion and is going 'all-in-one' at its Taylor fab.",
+     "links": [
+      {
+       "url": "https://techxplore.com/news/2026-12-samsung-hikes-investment-chipmaking-billion.html",
+       "label_zh": "Tech Xplore",
+       "label_en": "Tech Xplore",
+       "side": "us"
+      },
+      {
+       "url": "https://www.mk.co.kr/en/business/12237016",
+       "label_zh": "매일경제",
+       "label_en": "매일경제",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "百度文心智能体平台将停运",
+     "title_en": "Baidu Wenxin agent platform to shut down",
+     "summary_zh": "百度文心智能体平台宣布将于2026年12月31日停止运营，届时所创建的智能体、插件等将无法使用。",
+     "summary_en": "Baidu's Wenxin agent platform announced it will stop operating on Dec 31, 2026, affecting created agents and plugins.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116551503343382643",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "英伟达股价较历史高点腰斩",
+     "title_en": "Nvidia stock halves from record high",
+     "summary_zh": "英伟达股价跌破每股120美元，较历史高点腰斩，市值蒸发2.9万亿美元，仅用不到50个交易日。",
+     "summary_en": "Nvidia fell below $120 a share, halving from its record high and losing $2.9 trillion in market value in under 50 trading days.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116464003002152082",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "英国央行意外决定 欧央行换帅",
+     "title_en": "BOE surprise; ECB names new chief",
+     "summary_zh": "英国央行决策爆冷；欧洲理事会任命德科斯为欧洲央行下任行长。",
+     "summary_en": "The Bank of England delivered a surprise decision, while the European Council appointed De Cos as the next ECB president.",
+     "links": [
+      {
+       "url": "https://www.chnfund.com/article/AR84e5a34f-1df7-3b6e-c24e-3a259632f8b7",
+       "label_zh": "中国基金报",
+       "label_en": "中国基金报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.news.cn/world/20261217/afaa40a40d9448218a635abdf678c64c/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "菲律宾央行连续第五次加息",
+     "title_en": "Philippine central bank hikes fifth time",
+     "summary_zh": "菲律宾央行连续第五次加息，基准利率升至5.75%。",
+     "summary_en": "The Philippine central bank raised its benchmark rate to 5.75%, its fifth consecutive hike.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750606.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "高盛下调美国经济增速预期",
+     "title_en": "Goldman cuts US growth forecast",
+     "summary_zh": "高盛下调美国经济增速预期，但市场投资者仍未警觉。",
+     "summary_en": "Goldman Sachs lowered its US economic growth forecast, though investors have yet to take notice.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2562685",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "科技股领涨美股 等待美光财报",
+     "title_en": "Tech leads US stocks ahead of Micron",
+     "summary_zh": "科技股带动美股上涨，市场等待美光财报以及英国央行、欧洲央行决议。",
+     "summary_en": "Tech stocks lifted US equities as investors awaited Micron earnings and BOE and ECB decisions.",
+     "links": [
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+       "label_zh": "Bloomberg.com",
+       "label_en": "Bloomberg.com",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=offTb-tDIhs",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "中美元首迈阿密会晤",
+     "title_en": "Xi and Trump meet at G20 in Miami",
+     "summary_zh": "习近平出席特朗普举行的晚宴，双方在G20期间会晤；特朗普称会谈很少谈及台湾，并愿与中国合作AI安全护栏。",
+     "summary_en": "Xi attended a dinner hosted by Trump at the G20 in Miami; Trump said Taiwan was barely discussed and signaled openness to AI safety cooperation.",
+     "links": [
+      {
+       "url": "https://paper.people.com.cn/rmrb/pc/content/202612/17/content_30197148.html",
+       "label_zh": "人民日报",
+       "label_en": "人民日报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
+       "label_zh": "The Washington Post",
+       "label_en": "The Washington Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.hlj.gov.cn/hlj/c111110/202612/c00_32005583.shtml",
+       "label_zh": "黑龙江省人民政府",
+       "label_en": "黑龙江省人民政府",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美将延长关税休战",
+     "title_en": "US, China to extend trade truce",
+     "summary_zh": "中国商务部表示中美将努力延长贸易休战，但芯片与稀土争端仍在。",
+     "summary_en": "China's Commerce Ministry said the US and China will work to extend their trade truce, though chip and rare earth disputes persist.",
+     "links": [
+      {
+       "url": "https://news.bjd.com.cn/2026/12/17/12071364.shtml",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/economy/policy/articles/china-us-extend-trade-truce-092553413.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中方就台湾问题向日方交涉",
+     "title_en": "China protests Japan over Taiwan",
+     "summary_zh": "外交部敦促日方停止在台湾问题上挑衅越线，并就日台签署所谓经济框架协议提出严正交涉。",
+     "summary_en": "China's Foreign Ministry urged Japan to stop provoking on Taiwan and lodged a protest over a Japan-Taiwan economic framework deal.",
+     "links": [
+      {
+       "url": "https://www.news.cn/tw/20261217/7eaa3843cfb8450b8bf777ee3be49433/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.youth.cn/jsxw/202612/t20261217_17020435.htm",
+       "label_zh": "中国青年网",
+       "label_en": "中国青年网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "王毅主持中国—中亚外长会晤",
+     "title_en": "Wang Yi hosts China-Central Asia meeting",
+     "summary_zh": "外交部介绍王毅外长主持召开中国—中亚外长第七次会晤的有关安排。",
+     "summary_en": "The Foreign Ministry briefed on arrangements for Foreign Minister Wang Yi hosting the seventh China-Central Asia foreign ministers' meeting.",
+     "links": [
+      {
+       "url": "https://www.mfa.gov.cn/web/sp_683685/wjbfyrlxjzh_683691/202612/t20261217_12081823.shtml",
+       "label_zh": "中华人民共和国外交部",
+       "label_en": "中华人民共和国外交部",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国拟禁止中国汽车",
+     "title_en": "US set to ban Chinese cars",
+     "summary_zh": "路透社报道，美国准备禁止中国汽车，尽管担心此举可能适得其反。",
+     "summary_en": "Reuters reported the US is set to ban Chinese cars despite fears the move could backfire.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "哈尔滨猪肉事件被挂牌督办",
+     "title_en": "Harbin pork case under supervision",
+     "summary_zh": "针对哈尔滨猪肉事件，官方已挂牌督办，舆论要求对濒死猪肉事件一查到底。",
+     "summary_en": "Authorities placed the Harbin pork case under supervision, with public calls for a thorough investigation.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%AF%B9%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E%23&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E5%AE%98%E6%96%B9%E5%AF%B9%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "华春莹再任外交部发言人",
+     "title_en": "Hua Chunying returns as spokesperson",
+     "summary_zh": "国务院新闻办公布2027年新闻发言人名录，外交部副部长华春莹再度出任外交部新闻发言人。",
+     "summary_en": "China's State Council Information Office published the 2027 spokesperson list, with Vice Foreign Minister Hua Chunying returning as Foreign Ministry spokesperson.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116652239800629161",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "少年反抗霸凌被羁押336天",
+     "title_en": "Teen held 336 days over bullying case",
+     "summary_zh": "14岁少年蒋昊宇反抗霸凌被羁押336天，无罪释放后不接受检方道歉，引发对司法道歉标准的讨论。",
+     "summary_en": "A 14-year-old held 336 days for resisting bullying was acquitted and rejected prosecutors' apology, sparking debate on judicial apology standards.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2115145808836289870",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "人民日报谈加班常态化",
+     "title_en": "People's Daily on chronic overtime",
+     "summary_zh": "人民日报发文《倘若加班常态化，可能需反思》，指出有地方把“晚走”“亮灯”当作隐性考核标准。",
+     "summary_en": "People's Daily published a commentary on chronic overtime, noting some places treat staying late as an implicit assessment standard.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116813624744461271",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "演员荣梓杉被刑事拘留",
+     "title_en": "Actor Rong Zishan criminally detained",
+     "summary_zh": "警方通报演员荣梓杉案，已将犯罪嫌疑人荣某某、周某某抓获并依法刑事拘留。",
+     "summary_en": "Police said two suspects, including actor Rong Zishan, were arrested and criminally detained in a case involving him.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116969192071107224",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E8%8D%A3%E6%A2%93%E6%9D%89%E8%A2%AB%E5%88%91%E6%8B%98",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "特朗普否决爱泼斯坦文件法案",
+     "title_en": "Trump vetoes Epstein files bill",
+     "summary_zh": "特朗普在截止前数分钟否决了要求公开更多爱泼斯坦案文件的法案，国会将紧急投票试图推翻否决。",
+     "summary_en": "Trump vetoed a bill to release more Epstein files minutes before the deadline, setting up a congressional override vote.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E5%86%B3%E5%85%AC%E5%BC%80%E7%88%B1%E6%B3%A2%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E5%9B%BD%E4%BC%9A%E5%B0%86%E7%B4%A7%E6%80%A5%E6%8A%95%E7%A5%A8%E6%8E%A8%E7%BF%BB%E6%80%BB%E7%BB%9F%E7%9A%84%E5%90%A6%E5%86%B3",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=ncEhMg6mDn4",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/NvX59Vd4tnk",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国国家公园允许携枪入楼",
+     "title_en": "US national parks allow guns indoors",
+     "summary_zh": "美国国家公园管理局将允许人们在公共建筑内携带枪支。",
+     "summary_en": "The US National Park Service will now allow people to carry firearms in its public buildings.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/XLABMcXPrOs",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "曼达尼回避2028年参选问题",
+     "title_en": "Mamdani sidesteps 2028 question",
+     "summary_zh": "纽约市长曼达尼在与El-Sayed会面后被问及2028年参选问题，未作正面回应。",
+     "summary_en": "New York City Mayor Zohran Mamdani was asked about 2028 after meeting El-Sayed and sidestepped the question.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/cHi7g6RNFaM",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "空难应对法案送交白宫",
+     "title_en": "Air safety bill sent to White House",
+     "summary_zh": "回应华盛顿里根机场空难的空安法案已送交白宫。",
+     "summary_en": "An air safety bill responding to the DCA crash has been sent to the White House.",
+     "links": [
+      {
+       "url": "https://rollcall.com/2026/12/16/air-safety-bill-responding-to-dca-crash-goes-to-white-house",
+       "label_zh": "Roll Call",
+       "label_en": "Roll Call",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称亚马逊微软可签协议",
+     "title_en": "Trump: Amazon, Microsoft can sign accord",
+     "summary_zh": "特朗普表示亚马逊和微软将被允许签署白宫的“超级智能”协议。",
+     "summary_en": "Trump said Amazon and Microsoft will be allowed to sign the White House 'Super Intelligence' accord.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord",
+       "label_zh": "Fox Business",
+       "label_en": "Fox Business",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "哈尔滨猪肉事件挂牌督办",
+    "en": "Harbin pork case under supervision",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%AF%B9%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜、B站热搜",
+    "platforms_en": "Weibo, Bilibili"
+   },
+   {
+    "zh": "羊年春晚吉祥物与主题发布",
+    "en": "Goat Year Spring Festival Gala mascot and theme",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%98%9F%E6%98%9F%E4%BA%BA%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9%23&t=31&band_rank=4&Refer=top",
+    "platforms_zh": "微博热搜、B站热搜、知乎热榜",
+    "platforms_en": "Weibo, Bilibili, Zhihu"
+   },
+   {
+    "zh": "DeepSeek投资一位95后",
+    "en": "DeepSeek invests in a post-95s founder",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E6%8A%95%E8%B5%84%E4%BA%86%E4%B8%80%E4%BD%8D95%E5%90%8E%23&t=31&band_rank=20&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "我国团队刷新超导转变温度纪录",
+    "en": "Chinese team sets superconductivity temperature record",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2812337",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "霍震霆卸任港奥委会会长",
+    "en": "Timothy Fok steps down as HK Olympic chief",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E5%8D%B8%E4%BB%BB%E6%B8%AF%E5%A5%A5%E5%A7%94%E4%BC%9A%E4%BC%9A%E9%95%BF%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8E%A5%E6%A3%92%23&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "爱泼斯坦",
+    "en": "Epstein",
+    "note_zh": "特朗普否决公开爱泼斯坦案文件法案",
+    "note_en": "Trump vetoed the Epstein files bill",
+    "url": "https://x.com/search?q=Epstein",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "否决与推翻",
+    "en": "Vetoed / Override",
+    "note_zh": "国会将投票推翻特朗普否决",
+    "note_en": "Congress to vote on overriding Trump's veto",
+    "url": "https://x.com/search?q=Vetoed",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "H.R. 185 法案",
+    "en": "H.R. 185",
+    "note_zh": "呼吁阅读法案内容",
+    "note_en": "Calls to read the bill",
+    "url": "https://x.com/search?q=H.R.%20185",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "英国央行",
+    "en": "Bank of England",
+    "note_zh": "英国央行利率决议爆冷",
+    "note_en": "BOE rate decision surprises markets",
+    "url": "https://x.com/search?q=Bank%20of%20England",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "弹劾莎拉·杜特尔特",
+    "en": "Convict Sara Duterte",
+    "note_zh": "菲律宾副总统莎拉被弹劾",
+    "note_en": "Philippine VP Sara Duterte impeached",
+    "url": "https://x.com/search?q=%23ConvictSaraDuterte",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "openai/plugins",
+    "repo": "",
+    "url": "https://github.com/openai/plugins",
+    "lang": "JavaScript",
+    "desc_zh": "OpenAI 插件集合",
+    "desc_en": "OpenAI plugins collection",
+    "metric_zh": "今天 +1,238 星",
+    "metric_en": "+1,238 stars today"
+   },
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "面向工程师的实用技能集",
+    "desc_en": "Practical skills for real engineers",
+    "metric_zh": "今天 +1,341 星",
+    "metric_en": "+1,341 stars today"
+   },
+   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "repo": "",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "lang": "HTML",
+    "desc_zh": "Claude 智能体工程实践指南",
+    "desc_en": "Claude agentic engineering best practices",
+    "metric_zh": "今天 +1,270 星",
+    "metric_en": "+1,270 stars today"
+   },
+   {
+    "name": "google-gemini/gemini-skills",
+    "repo": "",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "lang": "Python",
+    "desc_zh": "Gemini API 与模型交互技能",
+    "desc_en": "Skills for Gemini API and model interactions",
+    "metric_zh": "今天 +242 星",
+    "metric_en": "+242 stars today"
+   },
+   {
+    "name": "danieldaeschle/rusty-teams",
+    "repo": "",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "lang": "Rust",
+    "desc_zh": "原生微软 Teams 聊天客户端",
+    "desc_en": "Fast native Microsoft Teams chat client",
+    "metric_zh": "今天 +669 星",
+    "metric_en": "+669 stars today"
+   },
+   {
+    "name": "gofiber/fiber",
+    "repo": "",
+    "url": "https://github.com/gofiber/fiber",
+    "lang": "Go",
+    "desc_zh": "Go 语言 Web 框架",
+    "desc_en": "Express-inspired web framework in Go",
+    "metric_zh": "今天 +388 星",
+    "metric_en": "+388 stars today"
+   },
+   {
+    "name": "commaai/openpilot",
+    "repo": "",
+    "url": "https://github.com/commaai/openpilot",
+    "lang": "Python",
+    "desc_zh": "机器人操作系统，升级驾驶辅助",
+    "desc_en": "Robotics OS upgrading driver assistance on 300+ cars",
+    "metric_zh": "今天 +359 星",
+    "metric_en": "+359 stars today"
+   },
+   {
+    "name": "aquasecurity/trivy",
+    "repo": "",
+    "url": "https://github.com/aquasecurity/trivy",
+    "lang": "Go",
+    "desc_zh": "扫描漏洞、配置错误与密钥",
+    "desc_en": "Scans for vulnerabilities, misconfigurations, secrets and SBOMs",
+    "metric_zh": "今天 +366 星",
+    "metric_en": "+366 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "walidboulanouar/freefall",
+    "repo": "",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "lang": "Python",
+    "desc_zh": "macOS 语音与屏幕智能体",
+    "desc_en": "Voice and screen agent for macOS, any model",
+    "metric_zh": "23,296 星",
+    "metric_en": "23,296 stars"
+   },
+   {
+    "name": "saadkamal/opensky",
+    "repo": "",
+    "url": "https://github.com/saadkamal/opensky",
+    "lang": "JavaScript",
+    "desc_zh": "跨平台语音桌面控制工具",
+    "desc_en": "Voice/text desktop control for macOS, Windows, Linux",
+    "metric_zh": "4,204 星",
+    "metric_en": "4,204 stars"
+   },
+   {
+    "name": "ACE-Music/ACE-Music-V1-Flash",
+    "repo": "",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "lang": "Python",
+    "desc_zh": "本地文本生成整首歌曲",
+    "desc_en": "Text-to-song generation running on your own computer",
+    "metric_zh": "3,684 星",
+    "metric_en": "3,684 stars"
+   },
+   {
+    "name": "anomalyco/blood",
+    "repo": "",
+    "url": "https://github.com/anomalyco/blood",
+    "lang": "",
+    "desc_zh": "无 unsafe 的安全系统编程语言",
+    "desc_en": "Safe systems language with zero unsafe and typed effects",
+    "metric_zh": "2,317 星",
+    "metric_en": "2,317 stars"
+   },
+   {
+    "name": "lostfnm/hotd0g",
+    "repo": "",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "lang": "Objective-C",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "2,261 星",
+    "metric_en": "2,261 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "调用 40+ 模型生成 AI 视频",
+    "desc_en": "Generate AI videos with 40+ models via CLI",
+    "metric_zh": "本周 26,000 次安装",
+    "metric_en": "26,000 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "定位并修复慢命令的性能工具",
+    "desc_en": "Profiles slow commands and proves time saved",
+    "metric_zh": "7,703 星",
+    "metric_en": "7,703 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用代码复刻热门视频视觉风格",
+    "desc_en": "Recreate viral YouTube 3D visual styles in code",
+    "metric_zh": "3,001 星",
+    "metric_en": "3,001 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "面向 AI 智能体的浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 22,700 次安装",
+    "metric_en": "22,700 installs this week"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "AI 游戏开发智能体工具",
+    "desc_en": "AI game agent for Unity and Unreal",
+    "metric_zh": "7,103 星",
+    "metric_en": "7,103 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 294,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 50,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
