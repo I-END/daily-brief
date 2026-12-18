@@ -1,0 +1,849 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T11:22:52-05:00",
+ "must_know": [
+  {
+   "zh": "日本政府正式通过新版安保三文件，中国外交部表示国际社会将密切关注日方后续行动。",
+   "en": "Japan formally adopted its revised three security documents, with China's Foreign Ministry saying the world will closely watch its follow-up actions.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.news.cn/world/20261218/aad31da808224d328ec9422c9aa787fe/c.html"
+  },
+  {
+   "zh": "日本央行一年内第三次加息，为近40年来首次，英欧日央行密集议息。",
+   "en": "The Bank of Japan raised rates for the third time this year, its first such run in nearly 40 years, in a busy week for major central banks.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://www.ifnews.com/article/2026/12/18/895589.html"
+  },
+  {
+   "zh": "消息称华为计划2027年AI芯片出货量翻番，美国参议院就英伟达芯片流向中国质询商务部长。",
+   "en": "Huawei reportedly plans to double AI chip shipments in 2027, as US senators grilled the commerce secretary over Nvidia chips reaching China.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261218-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB-%E5%8D%8E%E4%B8%BA%E8%AE%A1%E5%88%922027%E5%B9%B4ai%E8%8A%AF%E7%89%87%E5%87%BA%E8%B4%A7%E9%87%8F%E7%BF%BB%E7%95%AA%EF%BC%8C%E4%BD%86%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E7%9F%AD%E7%BC%BA%E6%81%90%E6%88%90%E5%85%B3%E9%94%AE%E7%93%B6%E9%A2%88"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "华为AI芯片出货翻番，美芯片出口争议",
+     "title_en": "Huawei AI chip output to double; US export scrutiny",
+     "summary_zh": "消息人士称华为计划2027年AI芯片出货量翻番，但存储芯片短缺成瓶颈；美财长贝森特称未来或向中国出售更先进芯片，参议院就英伟达芯片流向中国质询卢特尼克。",
+     "summary_en": "Huawei reportedly plans to double AI chip shipments in 2027 despite memory shortages; US Treasury Secretary Bessent said more advanced chips may be sold to China, as senators grilled Commerce Secretary Lutnick over Nvidia chip flows.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261218-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB-%E5%8D%8E%E4%B8%BA%E8%AE%A1%E5%88%922027%E5%B9%B4ai%E8%8A%AF%E7%89%87%E5%87%BA%E8%B4%A7%E9%87%8F%E7%BF%BB%E7%95%AA%EF%BC%8C%E4%BD%86%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E7%9F%AD%E7%BC%BA%E6%81%90%E6%88%90%E5%85%B3%E9%94%AE%E7%93%B6%E9%A2%88",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.facebook.com/deutschewellenews/videos/the-us-senate-banking-committee-grilled-commerce-secretary-howard-lutnick-over-c/3068016763562344/",
+       "label_zh": "Facebook",
+       "label_en": "Facebook",
+       "side": "us"
+      },
+      {
+       "url": "https://www.dw.com/zh/%E8%B7%AF%E9%80%8F%E5%8D%8E%E4%B8%BA%E6%8B%9F%E6%98%8E%E5%B9%B4%E5%B0%86ai%E8%8A%AF%E7%89%87%E5%87%BA%E8%B4%A7%E9%87%8F%E7%BF%BB%E7%95%AA%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E7%9F%AD%E7%BC%BA%E6%88%90%E7%93%B6%E9%A2%88/a-80262275",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "安卓版微信被曝零点击远程代码漏洞",
+     "title_en": "Android WeChat zero-click vulnerability disclosed",
+     "summary_zh": "多伦多大学公民实验室报告披露，安卓版微信存在只需发送好友申请即可执行恶意代码的零点击漏洞，腾讯已全量修复。",
+     "summary_en": "Citizen Lab reported a zero-click flaw in Android WeChat allowing malicious code execution via a friend request; Tencent has fully patched it.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117254855265993985",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "谷歌布林回归后Gemini反而更强",
+     "title_en": "Google's Gemini strengthens after Brin's return",
+     "summary_zh": "《金融时报》调查报道称，谷歌创始人布林回归后多位AI元老出走、诺奖团队被拆散，但Gemini表现反而越来越强。",
+     "summary_en": "An FT investigation says that after Sergey Brin's return, several AI veterans left and a Nobel-winning team was split, yet Gemini has grown stronger.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117209904180207647",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "ISC超算竞赛移除中国大陆高校队伍",
+     "title_en": "ISC supercomputing contest removes mainland China teams",
+     "summary_zh": "ISC 2027国际超算竞赛主办方静默移除所有入围的中国大陆高校队伍，引发公开信质疑。",
+     "summary_en": "Organizers of the ISC 2027 supercomputing contest quietly removed all shortlisted mainland Chinese university teams, prompting an open letter.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116569673982657921",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "AI引用造假与数学证明验证争议",
+     "title_en": "AI citation fabrication and proof verification concerns",
+     "summary_zh": "实验显示某AI模型生成的52条引用仅2条真实；数学家联名信批评AI证明猜想难以验证。",
+     "summary_en": "An experiment found only 2 of 52 AI-generated citations were real; mathematicians signed a letter criticizing hard-to-verify AI proofs of conjectures.",
+     "links": [
+      {
+       "url": "https://techxplore.com/news/2026-12-ai-citations-real.html",
+       "label_zh": "Tech Xplore",
+       "label_en": "Tech Xplore",
+       "side": "us"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E8%81%94%E5%90%8D%E4%BF%A1%E6%89%B9AI%E8%AF%81%E7%8C%9C%E6%83%B3%E9%9A%BE%E9%AA%8C%E8%AF%81",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "超级央行周：日本央行一年内三次加息",
+     "title_en": "Super central bank week: BOJ hikes third time this year",
+     "summary_zh": "日本央行近40年来首次一年内加息3次，英欧日密集议息，拉加德谈三次加息后欧洲经济走向。",
+     "summary_en": "The BOJ raised rates three times in a year for the first time in nearly 40 years, amid a busy week of central bank decisions in the UK, Europe and Japan.",
+     "links": [
+      {
+       "url": "https://www.ifnews.com/article/2026/12/18/895589.html",
+       "label_zh": "国际金融报",
+       "label_en": "国际金融报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cztv.com/newsDetail/924453",
+       "label_zh": "新蓝网",
+       "label_en": "新蓝网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=00zyr0qMcZk",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美光财报令市场失望，纳指期货下跌",
+     "title_en": "Micron earnings disappoint, Nasdaq futures fall",
+     "summary_zh": "美光财报未达投资者预期，纳指期货走低，并拖累整体AI交易；其营收同比翻两番但股价大跌。",
+     "summary_en": "Micron's earnings disappointed investors, pulling Nasdaq futures lower and weighing on the broader AI trade, even as revenue quadrupled year over year.",
+     "links": [
+      {
+       "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.openingbelldailynews.com/p/stock-market-outlook-micron-earnings-december-18-2026",
+       "label_zh": "Opening Bell Daily",
+       "label_en": "Opening Bell Daily",
+       "side": "us"
+      },
+      {
+       "url": "https://seekingalpha.com/news/4684253-sp500-nasdaq-dow-jones-outlook-stock-market",
+       "label_zh": "Seeking Alpha",
+       "label_en": "Seeking Alpha",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美第八轮经贸磋商达成多项共识",
+     "title_en": "China, US reach consensus in 8th trade talks",
+     "summary_zh": "商务部称中美第八轮经贸磋商达成多项共识；中方确认正与美方合作延长脆弱的贸易休战，1月10日为期限。",
+     "summary_en": "China's Commerce Ministry said the eighth round of US-China trade talks reached multiple consensuses; Beijing confirmed it is working with Washington to extend the fragile truce before a Jan. 10 deadline.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2492264",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+       "label_zh": "Fortune",
+       "label_en": "Fortune",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国股市AI热潮消退吸引力下降",
+     "title_en": "China stocks lose lustre as AI euphoria fades",
+     "summary_zh": "分析称随着AI热潮让位于现实，中国股市失去吸引力。",
+     "summary_en": "An analysis says Chinese stocks are losing their lustre as AI euphoria gives way to hard reality.",
+     "links": [
+      {
+       "url": "https://wtvbam.com/2026/12/18/analysis-china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality/",
+       "label_zh": "WTVB",
+       "label_en": "WTVB",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "日本通过新版安保三文件，中方回应",
+     "title_en": "Japan adopts new security documents; China responds",
+     "summary_zh": "日本政府正式通过新版安保三文件，中国外交部表示国际社会将密切关注日方后续行动；日本同时将军事开支增至创纪录的4100亿美元。",
+     "summary_en": "Japan formally adopted its revised three security documents; China's Foreign Ministry said the world will closely watch Japan's follow-up actions, as Tokyo raised military spending to a record $410 billion.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261218/aad31da808224d328ec9422c9aa787fe/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bjnews.com.cn/detail/1797604539129701.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美方称中方对特朗普涉台言论引用不准确",
+     "title_en": "US says China misquoted Trump on Taiwan",
+     "summary_zh": "华盛顿称中国有关特朗普涉台言论的引用不准确，相关言论在台湾引发不满。",
+     "summary_en": "Washington said China inaccurately quoted Trump's remarks on Taiwan, which had triggered outrage in Taiwan.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261218-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E7%A7%B0%E4%B8%AD%E5%9B%BD%E6%9C%89%E5%85%B3%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E8%A8%80%E8%AE%BA%E7%9A%84%E5%BC%95%E7%94%A8%E4%B8%8D%E5%87%86%E7%A1%AE",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+       "label_zh": "The Guardian",
+       "label_en": "The Guardian",
+       "side": "us"
+      },
+      {
+       "url": "https://china.kyodonews.net/articles/-/19846",
+       "label_zh": "共同网",
+       "label_en": "共同网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美关系：贸易破冰与元首会晤启示",
+     "title_en": "US-China ties: trade thaw and summit takeaways",
+     "summary_zh": "观察者网称美国出石油、中国搞炼化，中美贸易迎来破冰；人民日报钟声文章谈继续把稳中美关系航向。",
+     "summary_en": "Observers see a trade thaw as the US exports oil and China refines it; a People's Daily commentary urged keeping US-China relations on course.",
+     "links": [
+      {
+       "url": "https://www.guancha.cn/ChanJing/2026_12_18_913026.shtml",
+       "label_zh": "观察者网",
+       "label_en": "观察者网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.itaiwannews.cn/2026-12-18/0aa9f07c-1e30-47dc-8a73-f23dbf4ef39c.html",
+       "label_zh": "海峡飞虹",
+       "label_en": "海峡飞虹",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.peopleapp.com/column/30053798268-500007835783?nav_crystal=0&ref_aid=3645884",
+       "label_zh": "人民日报-有品质的新闻",
+       "label_en": "人民日报-有品质的新闻",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "意大利近海沉船致至少15名移民死亡",
+     "title_en": "Shipwreck off Italy kills at least 15 migrants",
+     "summary_zh": "意大利近海发生沉船事故，造成至少15名移民死亡。",
+     "summary_en": "A shipwreck off the Italian coast killed at least 15 migrants.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/5so2AqHaL9w",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "秘鲁山体滑坡致至少19人死亡",
+     "title_en": "Peru landslide kills at least 19",
+     "summary_zh": "秘鲁发生山体滑坡，掩埋20多所房屋，造成至少19人死亡。",
+     "summary_en": "A landslide in Peru buried more than 20 homes and killed at least 19 people.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/PuxBFt9qmqI",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "今冬首个暴雪橙色预警，武汉65年最大雪",
+     "title_en": "China issues first orange blizzard alert; Wuhan snow record",
+     "summary_zh": "中央气象台发布今冬首个暴雪橙色预警，湖北、湖南、江西、浙江等地有暴雪；武汉迎来65年来同期最大降雪。",
+     "summary_en": "China's meteorological center issued the winter's first orange blizzard alert for Hubei, Hunan, Jiangxi and Zhejiang; Wuhan saw its heaviest snow for the period in 65 years.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117215231445427970",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%A4%A7%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "日本北海道附近海域7.2级地震",
+     "title_en": "Magnitude 7.2 quake near Hokkaido, Japan",
+     "summary_zh": "日本北海道附近海域发生7.2级地震，最大震感为震度5强，震源深度约40公里。",
+     "summary_en": "A magnitude 7.2 earthquake struck off Hokkaido, Japan, with maximum intensity 5-strong and a depth of about 40 km.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117365101670036516",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87%23&t=31&band_rank=5&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2817386",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中央农村工作会议召开，部署三农工作",
+     "title_en": "Central rural work conference held on agriculture",
+     "summary_zh": "中央农村工作会议在京召开，习近平对做好“三农”工作作出重要指示；舆论关注2027年三农工作怎么干。",
+     "summary_en": "The Central Rural Work Conference was held in Beijing, with Xi Jinping issuing instructions on agriculture, rural areas and farmers; attention turns to rural work in 2027.",
+     "links": [
+      {
+       "url": "https://www.hmo.gov.cn/2026/12/18/ARTIqnPxOCEQeACpHF0ejt7I261218.shtml",
+       "label_zh": "国务院港澳事务办公室",
+       "label_en": "国务院港澳事务办公室",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2%23&t=31&band_rank=3&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "智神星一号完成垂直起降技术验证",
+     "title_en": "Zhishenxing-1 completes vertical takeoff-landing test",
+     "summary_zh": "智神星一号火箭完成垂直起降技术验证。",
+     "summary_en": "The Zhishenxing-1 rocket completed a vertical takeoff and landing technology verification.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2816439",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "大多数985高校已本研倒挂",
+     "title_en": "Most 985 universities have more grad students than undergrads",
+     "summary_zh": "话题称大多数985高校研究生人数已超过本科生。",
+     "summary_en": "A trending topic says most 985 universities now have more graduate than undergraduate students.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E5%A4%9A%E6%95%B0985%E9%AB%98%E6%A0%A1%E5%B7%B2%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82%23&t=31&band_rank=4&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "商务部长卢特尼克出席参议院质询",
+     "title_en": "Commerce Secretary Lutnick grilled at Senate hearing",
+     "summary_zh": "商务部长卢特尼克在参议院听证会上接受两党三小时质询，涉及英伟达芯片对华出口及黑名单延迟等问题，并将责任推给其他官员。",
+     "summary_en": "Commerce Secretary Howard Lutnick faced a three-hour bipartisan grilling over Nvidia chip exports to China and a delayed blacklisting, shifting blame to other officials.",
+     "links": [
+      {
+       "url": "https://www.facebook.com/deutschewellenews/videos/the-us-senate-banking-committee-grilled-commerce-secretary-howard-lutnick-over-c/3068016763562344/",
+       "label_zh": "Facebook",
+       "label_en": "Facebook",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/64bkofMCSVc",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/_U6pIaeOzdE",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "国会推翻特朗普对爱泼斯坦法案的否决",
+     "title_en": "Congress overrides Trump veto of Epstein bill",
+     "summary_zh": "美国会推翻特朗普对爱泼斯坦文件新法案的否决，司法部称仍将斗争；爱泼斯坦案幸存者依据新法起诉司法部长布兰奇。",
+     "summary_en": "Congress overrode Trump's veto of a new Epstein files bill, with the Justice Department vowing to keep fighting; Epstein survivors sued AG Blanche under the new law.",
+     "links": [
+      {
+       "url": "https://international.caixin.com/2026-12-18/102516754.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=7mBZBfdqS-o",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国移民72年来首现负增长",
+     "title_en": "US immigration posts first negative growth in 72 years",
+     "summary_zh": "美国移民72年来首次出现负增长，迁出移民首次超过迁入，人口增长率创有纪录以来最低。",
+     "summary_en": "US immigration shrank for the first time in 72 years, with emigrants exceeding immigrants and population growth at a record low.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751307.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普解雇副常驻联合国代表布鲁斯",
+     "title_en": "Trump fires deputy UN ambassador Tammy Bruce",
+     "summary_zh": "特朗普解雇了副常驻联合国代表塔米·布鲁斯。",
+     "summary_en": "President Trump fired Deputy UN Ambassador Tammy Bruce.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/w19yKvIpzpU",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "阿肯色州最高法院暂停首席大法官职务",
+     "title_en": "Arkansas Supreme Court suspends chief justice",
+     "summary_zh": "阿肯色州最高法院因涉嫌不当行为暂停首席大法官卡伦·贝克的职务。",
+     "summary_en": "The Arkansas Supreme Court suspended Chief Justice Karen Baker over alleged misconduct.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/B_kp9CXQw3E",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "日本北海道附近海域7.2级地震",
+    "en": "Magnitude 7.2 quake off Hokkaido, Japan",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87%23&t=31&band_rank=5&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜、抖音热榜、B站热搜",
+    "platforms_en": "Weibo, Zhihu, Douyin, Bilibili"
+   },
+   {
+    "zh": "日本正式通过新版安保三文件",
+    "en": "Japan adopts revised security documents",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2816440",
+    "platforms_zh": "抖音热榜、B站热搜、微博热搜",
+    "platforms_en": "Douyin, Bilibili, Weibo"
+   },
+   {
+    "zh": "今冬首个暴雪橙色预警，武汉65年最大雪",
+    "en": "First orange blizzard alert; Wuhan record snow",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2117215231445427970",
+    "platforms_zh": "知乎热榜、B站热搜",
+    "platforms_en": "Zhihu, Bilibili"
+   },
+   {
+    "zh": "中央农村工作会议部署三农工作",
+    "en": "Central rural work conference on agriculture",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "安卓版微信被曝零点击漏洞",
+    "en": "Android WeChat zero-click vulnerability",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2117254855265993985",
+    "platforms_zh": "知乎热榜",
+    "platforms_en": "Zhihu"
+   }
+  ],
+  "us": [
+   {
+    "zh": "耶稣受难日",
+    "en": "Good Friday",
+    "note_zh": "基督教纪念耶稣受难的节日",
+    "note_en": "Christian holiday marking Jesus's crucifixion",
+    "url": "https://x.com/search?q=Good%20Friday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "理查德·艾伦",
+    "en": "Richard Allen",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Richard%20Allen",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "红色星期五",
+    "en": "RED Friday",
+    "note_zh": "纪念并支持驻外军人的活动",
+    "note_en": "Campaign to remember and support deployed troops",
+    "url": "https://x.com/search?q=RED%20Friday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "路易吉·曼吉奥内",
+    "en": "Luigi Mangione",
+    "note_zh": "纽约联邦法院即将宣判",
+    "note_en": "Awaiting sentencing in New York federal court",
+    "url": "https://x.com/search?q=Luigi%20Mangione",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "任天堂直面会",
+    "en": "Nintendo Direct",
+    "note_zh": "任天堂游戏发布会",
+    "note_en": "Nintendo's game announcement showcase",
+    "url": "https://x.com/search?q=Nintendo%20Direct",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "工程师用的代理技能集",
+    "desc_en": "Agent skills for engineers, from the author's .agents directory.",
+    "metric_zh": "今天 +1,242 星",
+    "metric_en": "+1,242 stars today"
+   },
+   {
+    "name": "Leonxlnx/cinetic",
+    "repo": "",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "lang": "TypeScript",
+    "desc_zh": "用代码生成电影感发布短片",
+    "desc_en": "Generates cinematic launch films and motion design from code.",
+    "metric_zh": "今天 +768 星",
+    "metric_en": "+768 stars today"
+   },
+   {
+    "name": "openai/plugins",
+    "repo": "",
+    "url": "https://github.com/openai/plugins",
+    "lang": "JavaScript",
+    "desc_zh": "OpenAI 插件集合",
+    "desc_en": "OpenAI Plugins.",
+    "metric_zh": "今天 +1,117 星",
+    "metric_en": "+1,117 stars today"
+   },
+   {
+    "name": "php/php-src",
+    "repo": "",
+    "url": "https://github.com/php/php-src",
+    "lang": "C",
+    "desc_zh": "PHP 解释器源码",
+    "desc_en": "The PHP interpreter source code.",
+    "metric_zh": "今天 +17 星",
+    "metric_en": "+17 stars today"
+   },
+   {
+    "name": "google-gemini/gemini-skills",
+    "repo": "",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "lang": "Python",
+    "desc_zh": "Gemini API 与模型交互技能",
+    "desc_en": "Skills for Gemini API, SDK, and model/agent interactions.",
+    "metric_zh": "今天 +711 星",
+    "metric_en": "+711 stars today"
+   },
+   {
+    "name": "commaai/openpilot",
+    "repo": "",
+    "url": "https://github.com/commaai/openpilot",
+    "lang": "Python",
+    "desc_zh": "机器人操作系统，升级驾驶辅助",
+    "desc_en": "Operating system for robotics that upgrades driver assistance on 300+ cars.",
+    "metric_zh": "今天 +715 星",
+    "metric_en": "+715 stars today"
+   },
+   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "repo": "",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "lang": "HTML",
+    "desc_zh": "Claude Code 最佳实践指南",
+    "desc_en": "Best practices for Claude Code, from vibe coding to agentic engineering.",
+    "metric_zh": "今天 +1,179 星",
+    "metric_en": "+1,179 stars today"
+   },
+   {
+    "name": "obra/superpowers",
+    "repo": "",
+    "url": "https://github.com/obra/superpowers",
+    "lang": "Shell",
+    "desc_zh": "代理技能框架与开发方法论",
+    "desc_en": "Agentic skills framework and software development methodology.",
+    "metric_zh": "今天 +715 星",
+    "metric_en": "+715 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "walidboulanouar/freefall",
+    "repo": "",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "lang": "Python",
+    "desc_zh": "macOS 语音加屏幕代理",
+    "desc_en": "Voice and screen agent for macOS that works with any model.",
+    "metric_zh": "29,488 星",
+    "metric_en": "29,488 stars"
+   },
+   {
+    "name": "saadkamal/opensky",
+    "repo": "",
+    "url": "https://github.com/saadkamal/opensky",
+    "lang": "JavaScript",
+    "desc_zh": "跨平台语音控制桌面代理",
+    "desc_en": "Voice or text desktop control on macOS, Windows, and Linux, online or offline.",
+    "metric_zh": "5,489 星",
+    "metric_en": "5,489 stars"
+   },
+   {
+    "name": "lymvista/DeskDive",
+    "repo": "",
+    "url": "https://github.com/lymvista/DeskDive",
+    "lang": "Rust",
+    "desc_zh": "轻量 Rust 桌面语音代理",
+    "desc_en": "Small Rust desktop agent with fast capture and many model backends.",
+    "metric_zh": "2,975 星",
+    "metric_en": "2,975 stars"
+   },
+   {
+    "name": "anomalyco/blood",
+    "repo": "",
+    "url": "https://github.com/anomalyco/blood",
+    "lang": "",
+    "desc_zh": "安全系统编程语言",
+    "desc_en": "Safe systems language with typed effects and a self-hosting compiler.",
+    "metric_zh": "2,449 星",
+    "metric_en": "2,449 stars"
+   },
+   {
+    "name": "azakhary/humanoit",
+    "repo": "",
+    "url": "https://github.com/azakhary/humanoit",
+    "lang": "JavaScript",
+    "desc_zh": "开源 3D 角色编辑器",
+    "desc_en": "Open-source 3D character editor for sculpting, hair, garments, and animation.",
+    "metric_zh": "2,010 星",
+    "metric_en": "2,010 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "lang": "",
+    "desc_zh": "多模型 AI 视频生成命令行",
+    "desc_en": "CLI to generate AI videos with 40+ models.",
+    "metric_zh": "本周 26,100 次安装",
+    "metric_en": "26,100 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "定位并修复慢命令",
+    "desc_en": "Profiles a slow command, tries fixes, and proves time saved.",
+    "metric_zh": "7,869 星",
+    "metric_en": "7,869 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用代码复刻爆款视频风格",
+    "desc_en": "Recreates viral YouTube 3D and animation styles in Three.js and Canvas.",
+    "metric_zh": "3,520 星",
+    "metric_en": "3,520 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "AI 代理浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents to navigate and interact with sites.",
+    "metric_zh": "本周 22,800 次安装",
+    "metric_en": "22,800 installs this week"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "AI 游戏开发代理工具",
+    "desc_en": "Game agent tooling for Unity and Unreal across 20+ coding agents.",
+    "metric_zh": "7,192 星",
+    "metric_en": "7,192 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 299,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 51,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
