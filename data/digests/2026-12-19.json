@@ -1,0 +1,869 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T08:23:33-05:00",
+ "must_know": [
+  {
+   "zh": "特朗普称台湾制造的芯片是“中国制造”，台湾方面反驳，美方称中方曲解其言论。",
+   "en": "Trump called Taiwan-made chips 'made in China'; Taiwan pushed back and the US said China misquoted him.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84%E8%8A%AF%E7%89%87%E6%98%AF-%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E5%AF%B9%E5%8F%B0%E7%AB%8B%E5%9C%BA%E6%98%AF%E5%90%A6%E5%87%BA%E7%8E%B0%E8%BD%AC%E5%8F%98"
+  },
+  {
+   "zh": "路易吉·曼吉奥内因枪杀美医保巨头CEO被判处35年以上联邦监禁。",
+   "en": "Luigi Mangione was sentenced to more than 35 years in federal prison for killing a US health insurance CEO.",
+   "topic": "us",
+   "index": 0,
+   "url": "https://www.youtube.com/shorts/jxIt6NzrE_g"
+  },
+  {
+   "zh": "2027年考研初试开考，共347万人报名。",
+   "en": "The 2027 postgraduate entrance exam began with 3.47 million registered candidates.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2117653478730490865"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "OpenAI发布GPT-Live-1.2",
+     "title_en": "OpenAI releases GPT-Live-1.2",
+     "summary_zh": "OpenAI于12月19日推出GPT-Live-1.2模型，网络用户正测试其安全性与能力。",
+     "summary_en": "OpenAI launched GPT-Live-1.2 on Dec 19; users online are testing its security and capabilities.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/fkXF5JDHB40",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2117430332232418019",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "谷歌发布Gemini Helium模型",
+     "title_en": "Google launches Gemini Helium",
+     "summary_zh": "谷歌发布Gemini Helium模型，主打更快编程与高负载任务，取代此前版本。",
+     "summary_en": "Google released Gemini Helium, aimed at faster coding and high-volume workloads, replacing the earlier model.",
+     "links": [
+      {
+       "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-launches-gemini-helium-ai-model-for-faster-coding-and-high-volume-workloads/articleshow/136858677.cms",
+       "label_zh": "The Times of India",
+       "label_en": "The Times of India",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2117404292034343238",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "DeepSeek回应Claude Code跑分",
+     "title_en": "DeepSeek responds on Claude Code benchmark",
+     "summary_zh": "DeepSeek团队成员回应Claude Code跑分问题，称不会只适配自家产品。",
+     "summary_en": "A DeepSeek team member responded to Claude Code benchmark questions, saying it won't only adapt to its own products.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117543860473684943",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Anthropic发布编程语言Rattle",
+     "title_en": "Anthropic releases programming language Rattle",
+     "summary_zh": "Anthropic公司发布编程语言Rattle，项目已在GitHub上线。",
+     "summary_en": "Anthropic released the programming language Rattle, with the project available on GitHub.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117419187467559323",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "英伟达出租AI服务器并面临审查",
+     "title_en": "Nvidia rents AI servers amid scrutiny",
+     "summary_zh": "英伟达将以每小时5美元出租AI服务器以遏制走私，并披露白宫施压让其CEO复职的细节。",
+     "summary_en": "Nvidia will rent AI servers at $5 per GPU-hour to curb smuggling, and offered new details on White House pressure to reinstate its CEO.",
+     "links": [
+      {
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+       "label_zh": "Tom's Hardware",
+       "label_en": "Tom's Hardware",
+       "side": "us"
+      },
+      {
+       "url": "https://www.koreatimes.co.kr/world/20261219/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal",
+       "label_zh": "The Korea Times",
+       "label_en": "The Korea Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美股连续三日上涨",
+     "title_en": "US stocks rally for third day",
+     "summary_zh": "美股连续第三日上涨，纳指走高，标普500重回7300点，大型科技股交易推动本周涨势。",
+     "summary_en": "US stocks rose for a third straight day, with the Nasdaq up and the S&P 500 reclaiming 7,300, helped by Big Tech deals.",
+     "links": [
+      {
+       "url": "https://www.nasdaq.com/articles/stock-market-today-dec-18-stocks-surge-again-sp-500-reclaims-7300-can-rally-continue",
+       "label_zh": "Nasdaq",
+       "label_en": "Nasdaq",
+       "side": "us"
+      },
+      {
+       "url": "https://finimize.com/content/big-tech-deals-powered-stocks-higher-this-week",
+       "label_zh": "Finimize",
+       "label_en": "Finimize",
+       "side": "us"
+      },
+      {
+       "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美光创纪录财报后股价下跌",
+     "title_en": "Micron stock falls after record earnings",
+     "summary_zh": "美光公布创纪录财报与股票回购，但股价在财报后大跌。",
+     "summary_en": "Micron reported record earnings and a buyback, but its stock plunged after the results.",
+     "links": [
+      {
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/",
+       "label_zh": "The Motley Fool",
+       "label_en": "The Motley Fool",
+       "side": "us"
+      },
+      {
+       "url": "https://boisedev.com/news/2026/12/18/micron-reports-record-earnings-big-profit-stock-buyback-and-its-stock-drops/",
+       "label_zh": "BoiseDev",
+       "label_en": "BoiseDev",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "全球央行加息潮",
+     "title_en": "Global central banks hike rates",
+     "summary_zh": "全球央行出现加息潮，市场关注其影响。",
+     "summary_en": "A wave of rate hikes by global central banks is drawing attention to its impact.",
+     "links": [
+      {
+       "url": "https://dahecube.com/article/296372.html",
+       "label_zh": "大河财立方",
+       "label_en": "大河财立方",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "券商展望2027年A股走势",
+     "title_en": "Brokers outline 2027 A-share outlook",
+     "summary_zh": "多家券商发布2027年A股策略展望，市场关注全球资金是否转向A股。",
+     "summary_en": "Several brokerages released 2027 A-share strategy outlooks as investors watch whether global money shifts to A-shares.",
+     "links": [
+      {
+       "url": "https://www.jfdaily.com/news/detail?id=1233194",
+       "label_zh": "上观新闻",
+       "label_en": "上观新闻",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.forbes.com/sites/investor-hub/article/stock-market-outlook-2027-what-investors-can-expect-first-6-months/",
+       "label_zh": "Forbes",
+       "label_en": "Forbes",
+       "side": "us"
+      },
+      {
+       "url": "https://k.sina.com.cn/article_5952915705_162d248f906703v56v.html?from=finance",
+       "label_zh": "新浪网",
+       "label_en": "新浪网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国11月用电量同比增4.3%",
+     "title_en": "China Nov power use up 4.3%",
+     "summary_zh": "国家能源局数据显示，中国11月全社会用电量同比增长4.3%，为下半年最高增速。",
+     "summary_en": "China's November electricity consumption rose 4.3% year-on-year, the fastest growth in the second half, per the energy regulator.",
+     "links": [
+      {
+       "url": "https://es.tradingview.com/news/reuters.com,2026:newsml_L3S47U013:0/",
+       "label_zh": "TradingView",
+       "label_en": "TradingView",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "特朗普称台湾芯片为“中国制造”",
+     "title_en": "Trump calls Taiwan-made chips 'made in China'",
+     "summary_zh": "特朗普称台湾制造的芯片是“中国制造”，台湾外交部反驳称“台湾制造就是台湾制造”，美方称中方曲解其言论。",
+     "summary_en": "Trump called Taiwan-made chips 'made in China'; Taiwan's foreign ministry insisted 'Taiwan-made is Taiwan-made,' and the US said China misquoted him.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84%E8%8A%AF%E7%89%87%E6%98%AF-%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E5%AF%B9%E5%8F%B0%E7%AB%8B%E5%9C%BA%E6%98%AF%E5%90%A6%E5%87%BA%E7%8E%B0%E8%BD%AC%E5%8F%98",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-refers-to-china-as-top-chipmaker-in-slight-to-taiwan",
+       "label_zh": "Bloomberg",
+       "label_en": "Bloomberg",
+       "side": "us"
+      },
+      {
+       "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b264b1fe4b039a8e2f502e2&columnId=5b16573ae4b02a9fe2d558f9",
+       "label_zh": "北京日报",
+       "label_en": "北京日报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称中美关系历史最佳",
+     "title_en": "Trump says US-China ties best ever",
+     "summary_zh": "特朗普在G20迈阿密峰会后称当前中美关系处于历史最佳水平，分析人士关注其对东南亚的风险。",
+     "summary_en": "After the G20 Miami summit, Trump called US-China relations the best ever, while analysts flagged risks for Southeast Asia.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34741980",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.theglobeandmail.com/investing/markets/stocks/COMP/pressreleases/9345250/stock-market-investors-just-got-bad-news-about-president-trumps-economy-ahead-of-2027/",
+       "label_zh": "The Globe and Mail",
+       "label_en": "The Globe and Mail",
+       "side": "us"
+      },
+      {
+       "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_19_913122.shtml",
+       "label_zh": "观察者网",
+       "label_en": "观察者网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普警告削减驻韩美军",
+     "title_en": "Trump warns of cutting troops in Korea",
+     "summary_zh": "特朗普警告韩国若不付钱就撤军，将驻军规模作为对韩贸易谈判筹码，并称2027年将与金正恩会晤。",
+     "summary_en": "Trump warned he could withdraw troops from South Korea over payment, using troop levels as trade leverage, and said he would meet Kim Jong Un in 2027.",
+     "links": [
+      {
+       "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B02027%E5%B0%86%E4%B8%8E%E9%87%91%E6%AD%A3%E6%81%A9%E4%BC%9A%E6%99%A4-%E8%AD%A6%E5%91%8A%E5%89%8A%E5%87%8F%E9%A9%BB%E9%9F%A9%E7%BE%8E%E5%86%9B/a-80265834",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=GwR_81WbYxg",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2817922",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美法院令退还非法关税",
+     "title_en": "US court orders refund of illegal tariffs",
+     "summary_zh": "美法院下令60天内更新系统，向小型进口商退还非法征收的关税，美国政府同意扩大退款范围。",
+     "summary_en": "A US court ordered systems updated within 60 days to refund illegally collected tariffs to small importers; the government agreed to widen refunds.",
+     "links": [
+      {
+       "url": "https://www.zaobao.com.sg/news/world/story20261219-10179508",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      },
+      {
+       "url": "https://xinwen.bjd.com.cn/content/s6b264c25e4b039a8e2f502e5.html",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      },
+      {
+       "url": "https://dahecube.com/article/296359.html",
+       "label_zh": "大河财立方",
+       "label_en": "大河财立方",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美对加50%关税生效",
+     "title_en": "US 50% tariffs on Canada take effect",
+     "summary_zh": "特朗普对加拿大50%关税生效，卡尼誓言报复，主要经济体批评新关税“不公平”。",
+     "summary_en": "Trump's 50% tariffs on Canada took effect; Carney vowed retaliation and major economies criticized the new tariffs as unfair.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Business/trumps-proposed-tariffs-canada-hurtle-deadline-amid-trade/story?id=135833861",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.afp.com/pt/node/3854905",
+       "label_zh": "AFP.com",
+       "label_en": "AFP.com",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "2027考研初试开考",
+     "title_en": "2027 postgraduate exam begins",
+     "summary_zh": "2027年考研初试开考，共347万人报名，考生热议英语、政治与数学难度。",
+     "summary_en": "The 2027 postgraduate entrance exam began with 3.47 million registered candidates, who debated the difficulty of English, politics and math.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117653478730490865",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2817849",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%BA%8C&t=31&band_rank=14&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "西安赛格商场坠亡事件",
+     "title_en": "Fatal fall at Xi'an mall",
+     "summary_zh": "警方通报西安赛格商场坠亡事件。",
+     "summary_en": "Police issued a notice on a fatal fall at the Xi'an SEG mall.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E8%A5%BF%E5%AE%89%E8%B5%9B%E6%A0%BC%E5%95%86%E5%9C%BA%E5%9D%A0%E4%BA%A1%E4%BA%8B%E4%BB%B6&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "男子爬火山口坠亡",
+     "title_en": "Man dies after falling into volcano crater",
+     "summary_zh": "一名男子爬火山口时坠亡，坠落前双手紧扒岩壁。",
+     "summary_en": "A man died after falling into a volcano crater, reportedly gripping the rock wall with both hands before the fall.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E7%88%AC%E7%81%AB%E5%B1%B1%E5%8F%A3%E5%9D%A0%E4%BA%A1%E7%94%B7%E5%AD%90%E5%9D%A0%E8%90%BD%E5%89%8D%E5%8F%8C%E6%89%8B%E7%B4%A7%E6%89%92%E5%B2%A9%E5%A3%81%23&t=31&band_rank=29&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "病猪肉事件四部门约谈哈尔滨",
+     "title_en": "Four departments summon Harbin officials over sick pork",
+     "summary_zh": "病猪肉事件后续：四部门约谈哈尔滨有关负责人，大面积删稿引发民众不满。",
+     "summary_en": "After the sick pork incident, four departments summoned Harbin officials; mass deletion of posts drew public discontent.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261219-%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E5%90%8E%E7%BB%AD-%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E6%9C%89%E5%85%B3%E8%B4%9F%E8%B4%A3%E4%BA%BA%EF%BC%8C%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%88%A0%E7%A8%BF%E5%BC%95%E5%8F%91%E6%B0%91%E4%BC%97%E4%B8%8D%E6%BB%A1",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "孩子偷拿12700元买手机家长退费遭拒",
+     "title_en": "Parent denied refund after child buys phone",
+     "summary_zh": "孩子偷拿12700元买手机，家长要求退费遭拒。",
+     "summary_en": "A child took 12,700 yuan to buy a phone, and the parent's refund request was refused.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E5%81%B7%E6%8B%BF12700%E5%85%83%E4%B9%B0%E6%89%8B%E6%9C%BA%E5%AE%B6%E9%95%BF%E9%80%80%E8%B4%B9%E9%81%AD%E6%8B%92%23&t=31&band_rank=4&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "路易吉被判35年以上监禁",
+     "title_en": "Mangione sentenced to over 35 years",
+     "summary_zh": "因枪杀美医保巨头CEO汤普森，路易吉·曼吉奥内被判处35年以上联邦监禁，司法部作出回应。",
+     "summary_en": "Luigi Mangione was sentenced to more than 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson; the DOJ responded.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/jxIt6NzrE_g",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=QnhH19LcDSw",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2117518434930128048",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "国会推翻特朗普对爱泼斯坦法案否决",
+     "title_en": "Congress overrides Epstein files veto",
+     "summary_zh": "美国国会推翻特朗普对爱泼斯坦法案的否决，更多相关档案将依法公开，白宫内部出现分歧。",
+     "summary_en": "Congress overrode Trump's veto of the Epstein files bill, so more files will be released by law, amid White House divisions.",
+     "links": [
+      {
+       "url": "http://china.chinadaily.com.cn/a/202612/19/WS6b268023e4b0e14252fd26c8.html",
+       "label_zh": "China Daily",
+       "label_en": "China Daily",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
+       "label_zh": "CNN",
+       "label_en": "CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=EdT5KPV1ZPA",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "参议院通过五年农业法案",
+     "title_en": "Senate passes five-year farm bill",
+     "summary_zh": "美国参议院通过五年期农业法案，送交特朗普签署。",
+     "summary_en": "The US Senate approved a five-year farm bill and sent it to Trump to sign.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=bmEDwBMPMas",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "亚特兰大医院谋杀嫌犯逃脱",
+     "title_en": "Murder suspect escapes Atlanta hospital",
+     "summary_zh": "一名谋杀案嫌犯从亚特兰大一家医院逃脱。",
+     "summary_en": "A murder suspect escaped from an Atlanta hospital.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/2wmAAKnEGK8",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "死囚近30年后发声",
+     "title_en": "Death row inmate speaks after nearly 30 years",
+     "summary_zh": "一名在死囚牢房度过近30年的男子公开发声。",
+     "summary_en": "A man who spent nearly 30 years on death row spoke out.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/U-8wnechNDI",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "2027考研初试开考",
+    "en": "2027 postgraduate exam begins",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2817849",
+    "platforms_zh": "抖音热榜、知乎热榜、微博热搜、B站热搜",
+    "platforms_en": "Douyin, Zhihu, Weibo, Bilibili"
+   },
+   {
+    "zh": "西安赛格商场坠亡事件",
+    "en": "Fatal fall at Xi'an SEG mall",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E8%A5%BF%E5%AE%89%E8%B5%9B%E6%A0%BC%E5%95%86%E5%9C%BA%E5%9D%A0%E4%BA%A1%E4%BA%8B%E4%BB%B6&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "孩子偷拿12700元买手机退费遭拒",
+    "en": "Parent denied refund after child buys phone",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E5%81%B7%E6%8B%BF12700%E5%85%83%E4%B9%B0%E6%89%8B%E6%9C%BA%E5%AE%B6%E9%95%BF%E9%80%80%E8%B4%B9%E9%81%AD%E6%8B%92%23&t=31&band_rank=4&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "男子爬火山口坠亡",
+    "en": "Man dies after falling into volcano crater",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%88%AC%E7%81%AB%E5%B1%B1%E5%8F%A3%E5%9D%A0%E4%BA%A1%E7%94%B7%E5%AD%90%E5%9D%A0%E8%90%BD%E5%89%8D%E5%8F%8C%E6%89%8B%E7%B4%A7%E6%89%92%E5%B2%A9%E5%A3%81%23&t=31&band_rank=29&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "40.9%员工自费买AI工具",
+    "en": "40.9% of employees buy AI tools themselves",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=40.9%25%E5%91%98%E5%B7%A5%E8%87%AA%E8%B4%B9%E4%B9%B0AI%E5%B7%A5%E5%85%B7&t=31&band_rank=30&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "美好周六",
+    "en": "Good Saturday",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Good%20Saturday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "周六氛围",
+    "en": "#SaturdayVibes",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=%23SaturdayVibes",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "猫咪星期六",
+    "en": "Caturday",
+    "note_zh": "周六晒猫的网络传统",
+    "note_en": "Weekly tradition of posting cat photos on Saturday",
+    "url": "https://x.com/search?q=Caturday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "田纳西加油",
+    "en": "#GoVols",
+    "note_zh": "田纳西大学志愿者队助威标签",
+    "note_en": "Cheer tag for the Tennessee Volunteers",
+    "url": "https://x.com/search?q=%23GoVols",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "达赖喇嘛",
+    "en": "Dalai Lama",
+    "note_zh": "西藏流亡宗教领袖",
+    "note_en": "Tibetan exiled religious leader",
+    "url": "https://x.com/search?q=Dalai%20Lama",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "google/GNM",
+    "repo": "",
+    "url": "https://github.com/google/GNM",
+    "lang": "Python",
+    "desc_zh": "参数化人体模型与感知栈开放生态",
+    "desc_en": "Open ecosystem of parametric human models and perception stacks",
+    "metric_zh": "今天 +329 星",
+    "metric_en": "+329 stars today"
+   },
+   {
+    "name": "Leonxlnx/cinetic",
+    "repo": "",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "lang": "TypeScript",
+    "desc_zh": "用代码生成电影级发布短片与动效",
+    "desc_en": "Cinematic launch films and motion design generated from code",
+    "metric_zh": "今天 +1,319 星",
+    "metric_en": "+1,319 stars today"
+   },
+   {
+    "name": "sickn33/agentic-awesome-skills",
+    "repo": "",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "lang": "Python",
+    "desc_zh": "3800多个可复用AI智能体技能库",
+    "desc_en": "3,823+ reusable AI agent skills with catalog and CLI",
+    "metric_zh": "今天 +83 星",
+    "metric_en": "+83 stars today"
+   },
+   {
+    "name": "HiveForensics-AI/knolo-core",
+    "repo": "",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "lang": "JavaScript",
+    "desc_zh": "AI智能体间共享知识的开放框架",
+    "desc_en": "Open framework for AI agents to share verifiable knowledge",
+    "metric_zh": "今天 +12 星",
+    "metric_en": "+12 stars today"
+   },
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "面向工程师的AI智能体技能集",
+    "desc_en": "Agent skills for engineers, from a .agents directory",
+    "metric_zh": "今天 +1,170 星",
+    "metric_en": "+1,170 stars today"
+   },
+   {
+    "name": "commaai/openpilot",
+    "repo": "",
+    "url": "https://github.com/commaai/openpilot",
+    "lang": "Python",
+    "desc_zh": "开源机器人操作系统，升级驾驶辅助",
+    "desc_en": "Open-source robotics OS upgrading driver assistance on 300+ cars",
+    "metric_zh": "今天 +383 星",
+    "metric_en": "+383 stars today"
+   },
+   {
+    "name": "fastrepl/anarlog",
+    "repo": "",
+    "url": "https://github.com/fastrepl/anarlog",
+    "lang": "Rust",
+    "desc_zh": "本地优先的私密会议AI记事本",
+    "desc_en": "Local-first AI notepad for private meetings, no bot",
+    "metric_zh": "今天 +598 星",
+    "metric_en": "+598 stars today"
+   },
+   {
+    "name": "NVIDIA/physicsnemo",
+    "repo": "",
+    "url": "https://github.com/NVIDIA/physicsnemo",
+    "lang": "Python",
+    "desc_zh": "物理AI模型研究训练部署框架",
+    "desc_en": "Framework for researching, training and deploying physics-AI models",
+    "metric_zh": "今天 +305 星",
+    "metric_en": "+305 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "walidboulanouar/freefall",
+    "repo": "",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "lang": "Python",
+    "desc_zh": "macOS语音与屏幕控制智能体",
+    "desc_en": "Voice and screen agent for macOS working with any model",
+    "metric_zh": "32,473 星",
+    "metric_en": "32,473 stars"
+   },
+   {
+    "name": "anthropics/rattle",
+    "repo": "",
+    "url": "https://github.com/anthropics/rattle",
+    "lang": "Rust",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "16,395 星",
+    "metric_en": "16,395 stars"
+   },
+   {
+    "name": "saadkamal/opensky",
+    "repo": "",
+    "url": "https://github.com/saadkamal/opensky",
+    "lang": "JavaScript",
+    "desc_zh": "跨平台语音文本桌面控制工具",
+    "desc_en": "Voice or text desktop control across macOS, Windows and Linux",
+    "metric_zh": "5,984 星",
+    "metric_en": "5,984 stars"
+   },
+   {
+    "name": "jonathanmuller/NoModem",
+    "repo": "",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "lang": "C",
+    "desc_zh": "ESP32上无调制解调器的软件LTE",
+    "desc_en": "Software-defined LTE on ESP32 with no modem chip or SIM",
+    "metric_zh": "3,895 星",
+    "metric_en": "3,895 stars"
+   },
+   {
+    "name": "lymvista/DeskDive",
+    "repo": "",
+    "url": "https://github.com/lymvista/DeskDive",
+    "lang": "Rust",
+    "desc_zh": "轻量Rust桌面语音控制智能体",
+    "desc_en": "Lightweight Rust desktop control agent with fast capture and MCP",
+    "metric_zh": "3,761 星",
+    "metric_en": "3,761 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "react-best-practices",
+    "repo": "vercel-react-kit.surge.sh",
+    "url": "https://www.skills.sh/site/vercel-react-kit.surge.sh/react-best-practices",
+    "lang": "",
+    "desc_zh": "为AI智能体安装React最佳实践技能",
+    "desc_en": "Installs a React best-practices skill for your AI agent",
+    "metric_zh": "本周 37,500 次安装",
+    "metric_en": "37,500 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "定位慢代码并验证修复提速",
+    "desc_en": "Finds slow code, tests fixes, proves time saved",
+    "metric_zh": "7,925 星",
+    "metric_en": "7,925 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用代码复刻热门解说视频风格",
+    "desc_en": "Recreates viral YouTube explainer visual styles in code",
+    "metric_zh": "3,793 星",
+    "metric_en": "3,793 stars"
+   },
+   {
+    "name": "shadcn-ui",
+    "repo": "shadcn-tokens-ui.surge.sh",
+    "url": "https://www.skills.sh/site/shadcn-tokens-ui.surge.sh/shadcn-ui",
+    "lang": "",
+    "desc_zh": "为AI智能体安装shadcn-ui技能",
+    "desc_en": "Installs a shadcn-ui skill for your AI agent",
+    "metric_zh": "本周 33,400 次安装",
+    "metric_en": "33,400 installs this week"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "面向游戏开发的AI智能体工具",
+    "desc_en": "Game agent for Unity and Unreal across coding agents",
+    "metric_zh": "7,244 星",
+    "metric_en": "7,244 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 297,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 50,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
