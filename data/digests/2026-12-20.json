@@ -1,0 +1,797 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T08:32:08-05:00",
+ "must_know": [
+  {
+   "zh": "美国官员称特朗普下周将在中国与普京和习近平会面。",
+   "en": "US officials say Trump will meet Putin and Xi in China next week.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5"
+  },
+  {
+   "zh": "哈尔滨病猪事件提级调查，60人被采取刑事强制措施。",
+   "en": "Heilongjiang escalated its probe into the Harbin sick pig scandal, with 60 people under coercive measures.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2118024555562399668"
+  },
+  {
+   "zh": "美联储自2023年以来首次加息。",
+   "en": "The Federal Reserve raised interest rates for the first time since 2023.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-time-2023/story?id=136457761"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "OpenAI宣称证明BSD猜想",
+     "title_en": "OpenAI claims proof of BSD conjecture",
+     "summary_zh": "OpenAI公布千禧年数学难题之一BSD猜想的证明，引发AI能否攻克数学难题的讨论。",
+     "summary_en": "OpenAI announced a proof of the BSD conjecture, one of the Millennium Prize problems, sparking debate on AI's ability to solve math problems.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117915955338687386",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E8%BF%98%E6%9C%89%E5%93%AA%E4%BA%9B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E4%BC%9A%E8%A2%ABAI%E6%94%BB%E5%85%8B",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "DeepSeek开源3FS组件",
+     "title_en": "DeepSeek open-sources 3FS",
+     "summary_zh": "DeepSeek开源3FS，称其核心组件一周缓存命中率超过95%。",
+     "summary_en": "DeepSeek released 3FS, saying its core component achieves over 95% cache hit rate in a week.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117401071240990943",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "智谱将推GLM-5.5大模型",
+     "title_en": "Zhipu to launch GLM-5.5",
+     "summary_zh": "智谱预计12月推出约3万亿参数的GLM-5.5模型。",
+     "summary_en": "Zhipu is expected to launch GLM-5.5 with about 3 trillion parameters in December.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2108247722511943426",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "戴琼海团队论文遭造假质疑",
+     "title_en": "Fraud allegations against Dai Qionghai team",
+     "summary_zh": "Blacklight发文质疑中国工程院院士戴琼海团队论文数据真实性。",
+     "summary_en": "Blacklight published an analysis questioning the data authenticity of papers by CAE academician Dai Qionghai's team.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117593105037893837",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "谷歌AI研究员因安全担忧辞职",
+     "title_en": "Google AI researcher resigns over safety",
+     "summary_zh": "谷歌工程师Neel Nanda因AI安全担忧辞职，并警告存在“AI切尔诺贝利”风险。",
+     "summary_en": "Google engineer Neel Nanda resigned over AI safety concerns, warning of an 'AI Chernobyl' risk.",
+     "links": [
+      {
+       "url": "https://abc7chicago.com/post/google-ai-news-neel-nanda-engineer-resigns-amid-artificial-intelligence-concerns-following-jeff-klingners-departure/20178676/",
+       "label_zh": "ABC7 Chicago",
+       "label_en": "ABC7 Chicago",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=_Dx-WFXPfl8",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美联储自2023年来首次加息",
+     "title_en": "Fed raises rates for first time since 2023",
+     "summary_zh": "美联储宣布加息，为2023年以来首次，时值12月市场抛售。",
+     "summary_en": "The Federal Reserve raised interest rates for the first time since 2023, during a December market sell-off.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-time-2023/story?id=136457761",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.fool.com/investing/2026/12/19/the-fed-just-raised-rates-during-a-december-sell-off-history-says-what-could-happen-in-2027/",
+       "label_zh": "The Motley Fool",
+       "label_en": "The Motley Fool",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "存储芯片股集体下跌",
+     "title_en": "Memory chip stocks fall",
+     "summary_zh": "美股存储芯片板块集体跳水，美光财报亮眼但股价仍下跌。",
+     "summary_en": "US memory chip stocks fell collectively, with Micron shares dropping despite strong earnings.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFppU2pxMFMzZ0R5enJPY3ptTXFuOWFsZTVzY3VFZHY5bmxieDF2dE9jaGl1VTlOcnpMcHVZc2Y5ZkxsOG1FcF8wUm1aTmxNN0FqalJjanpXYjhCYW9qY01mNHN6ejhES0JMWVpNYnhsVWZvcmJBMU9GYUp2NDU0U201LUJ3M2VSTVBWRg?oc=5",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
+       "label_zh": "Livemint",
+       "label_en": "Livemint",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "谷歌财报后股价一度跌超4%",
+     "title_en": "Alphabet shares fall after earnings",
+     "summary_zh": "谷歌财报公布后股价一度下跌超4%，市场关注AI叙事能否延续。",
+     "summary_en": "Alphabet shares fell more than 4% after its earnings report, with investors watching whether the AI narrative can continue.",
+     "links": [
+      {
+       "url": "https://www.xueqiu.com/5332385101/401715536",
+       "label_zh": "雪球",
+       "label_en": "雪球",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "欧洲央行新掌门支持渐进加息",
+     "title_en": "ECB chief backs gradual rate hikes",
+     "summary_zh": "欧洲央行新任行长释放政策信号，支持渐进加息，必要时果断遏制通胀。",
+     "summary_en": "The new ECB chief signaled support for gradual rate hikes and decisive action against inflation if needed.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2555469",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "社科院预计明年GDP增4.5%-4.6%",
+     "title_en": "CASS forecasts 4.5-4.6% GDP growth",
+     "summary_zh": "中国社科院预计基准情形下明年中国GDP增速约为4.5%至4.6%。",
+     "summary_en": "The Chinese Academy of Social Sciences forecasts China's GDP growth at about 4.5-4.6% next year under its baseline scenario.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34748437",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.zaobao.com.sg/news/china/story20261220-10182255",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "特朗普下周将在华会晤普京与习近平",
+     "title_en": "Trump to meet Putin and Xi in China",
+     "summary_zh": "美国官员称，特朗普下周将在中国与普京和习近平会面。",
+     "summary_en": "US officials said Trump will meet with Putin and Xi in China next week.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普对加拿大50%关税生效",
+     "title_en": "Trump's 50% tariffs on Canada take effect",
+     "summary_zh": "特朗普对加拿大加征的50%关税生效，加总理卡尼誓言报复。",
+     "summary_en": "Trump's 50% tariffs on Canada took effect, with PM Carney vowing to retaliate.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Business/trumps-proposed-tariffs-canada-hurtle-deadline-amid-trade/story?id=135833861",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国防授权法案未过参议院",
+     "title_en": "US defense bill blocked in Senate",
+     "summary_zh": "美国国防授权法案在参议院以56比42未获通过，伊朗战争争议是主因。",
+     "summary_en": "The US defense authorization bill failed in the Senate 56-42, sunk by a dispute over the Iran war.",
+     "links": [
+      {
+       "url": "https://www.cqrb.cn/news/87/2026-12-20/2849228.html",
+       "label_zh": "重庆日报",
+       "label_en": "重庆日报",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbml3LUp1QklXY2pRUllIb3hzNm5fWU02R0ZoWFRpajU4R0N5RXpvWmZoMlllNnJuY3lib0lLQjJIUzgwdHFNeEpzdUc5eTZnb0FpakhqbDlCekx1V2N3a2JxZElHR0ZBOEhLaUJGY2FLeGdKdXdXVW9VeXA1N1o5R3JtSWE2SGJab2xNWk9kYnB4a0RsWDNPcm1pdGE3QTl0WnM4S093UVozdGJ6eVhjSTh6Tkc0M2MxMUE?oc=5",
+       "label_zh": "Türkiye Today",
+       "label_en": "Türkiye Today",
+       "side": "us"
+      },
+      {
+       "url": "https://cn.chinadaily.com.cn/a/202612/20/WS6b27bf2ee4b0e14252fd275a.html",
+       "label_zh": "中国日报网",
+       "label_en": "中国日报网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国批准60亿美元对以军售",
+     "title_en": "US approves $6B arms sale to Israel",
+     "summary_zh": "美国批准60亿美元对以色列军售，白宫被指绕过国会。",
+     "summary_en": "The US approved a $6 billion arms sale to Israel, with the White House accused of bypassing Congress.",
+     "links": [
+      {
+       "url": "https://original.ifeng.com/c/8z0xVfFGWZY",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美达成八点成果共识",
+     "title_en": "China, US reach eight-point consensus",
+     "summary_zh": "中美达成八点成果共识，特朗普称美中关系有史以来最好。",
+     "summary_en": "China and the US reached an eight-point consensus, with Trump calling ties the best ever.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2493338",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "哈尔滨病猪事件60人被采取强制措施",
+     "title_en": "60 detained over Harbin sick pig scandal",
+     "summary_zh": "黑龙江对哈尔滨企业宰销濒死病猪问题提级调查，公安机关已对60人采取刑事强制措施。",
+     "summary_en": "Heilongjiang escalated its probe into a Harbin firm slaughtering and selling dying pigs; police took coercive measures against 60 people.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2118024555562399668",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B660%E4%BA%BA%E8%A2%AB%E9%87%87%E5%8F%96%E5%88%91%E4%BA%8B%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD%23&t=31&band_rank=28&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2821496",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "女子做饭离开厨房燃气爆炸离世",
+     "title_en": "Woman dies in gas explosion while cooking",
+     "summary_zh": "一名女子做饭时离开厨房2分钟，燃气爆炸致其离世，家属已发声。",
+     "summary_en": "A woman died in a gas explosion after leaving the kitchen for two minutes while cooking; her family has spoken out.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%81%9A%E9%A5%AD%E7%A6%BB%E5%BC%80%E5%8E%A8%E6%88%BF2%E5%88%86%E9%92%9F%E7%87%83%E6%B0%94%E7%88%86%E7%82%B8%E7%A6%BB%E4%B8%96%23&t=31&band_rank=11&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "央视曝光吴小姐韩代物流造假",
+     "title_en": "CCTV exposes fake logistics of Korean daigou",
+     "summary_zh": "央视曝光“吴小姐韩代”物流造假，相关方发文回应。",
+     "summary_en": "CCTV exposed logistics fraud by 'Miss Wu Korean daigou', and the party involved issued a response.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E7%89%A9%E6%B5%81%E9%80%A0%E5%81%87&t=31&band_rank=7&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "央视辟谣80后千万人离世",
+     "title_en": "CCTV debunks claim millions of post-80s died",
+     "summary_zh": "央视辟谣“80后已有千万人离世”的说法。",
+     "summary_en": "CCTV debunked a claim that tens of millions of people born in the 1980s have died.",
+     "links": [
+      {
+       "url": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E8%BE%9F%E8%B0%A380%E5%90%8E%E5%B7%B2%E6%9C%89%E5%8D%83%E4%B8%87%E4%BA%BA%E7%A6%BB%E4%B8%96",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国移动设计院被暂停全军采购资格",
+     "title_en": "China Mobile design institute suspended from military procurement",
+     "summary_zh": "中国移动设计院因围标串标被暂停全军采购资格。",
+     "summary_en": "China Mobile's design institute was suspended from military procurement over bid rigging.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117254698457744552",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "万斯演讲频遭起哄",
+     "title_en": "Vance heckled during AmericaFest speech",
+     "summary_zh": "副总统万斯在凤凰城AmericaFest演讲时遭抗议者起哄，他当场回击。",
+     "summary_en": "Vice President Vance was heckled by protesters during his AmericaFest speech in Phoenix and fired back.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261220-%E7%BE%8E%E5%9B%BD%E5%89%AF%E6%80%BB%E7%BB%9F%E4%B8%87%E6%96%AF%E6%BC%94%E8%AE%B2%E9%A2%91%E9%81%AD%E8%B5%B7%E5%93%84%EF%BC%8C%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E9%83%A8%E5%88%86%E6%AD%A7%E4%B8%A5%E9%87%8D",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/Bb-Ud5xKs4I",
+       "label_zh": "YouTube · WSJ News",
+       "label_en": "YouTube · WSJ News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=VLiK9vU5jiI",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "约翰逊谈中期选举与特朗普家族财富",
+     "title_en": "Johnson on midterms, Trump family wealth",
+     "summary_zh": "众议长约翰逊接受CNN采访，谈及共和党中期选举失利与特朗普家族财富增长。",
+     "summary_en": "House Speaker Johnson told CNN about the GOP midterm loss and the Trump family's growing wealth.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/L795cvFr9Go",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "强风暴威胁假日出行",
+     "title_en": "Powerful storm threatens holiday travel",
+     "summary_zh": "强风暴系统来袭，威胁美国假日出行高峰。",
+     "summary_en": "A powerful storm system is threatening the US holiday travel rush.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/IA8kChOYLsA",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "上诉法院叫停白宫舞厅建设",
+     "title_en": "Appeals court blocks White House ballroom",
+     "summary_zh": "上诉法院叫停白宫舞厅的建设工程。",
+     "summary_en": "An appeals court blocked construction of the White House ballroom.",
+     "links": [
+      {
+       "url": "https://abcnews.com/US/appeals-court-blocks-construction-white-house-ballroom/story?id=135459043",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国购房者面临可负担性挑战",
+     "title_en": "US homebuyers face affordability challenges",
+     "summary_zh": "房价超过40万美元、房贷利率突破7%，美国购房者面临可负担性挑战。",
+     "summary_en": "With home prices above $400,000 and mortgage rates topping 7%, US homebuyers face affordability challenges.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/woiz8gT5pP4",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "澳门回归祖国27周年",
+    "en": "27th anniversary of Macau's return to China",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2820038",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "哈尔滨病猪事件60人被采取强制措施",
+    "en": "60 under coercive measures in Harbin sick pig scandal",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2821496",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜",
+    "platforms_en": "Douyin, Weibo, Zhihu"
+   },
+   {
+    "zh": "考研数学结束",
+    "en": "Postgraduate entrance exam math ends",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2820836",
+    "platforms_zh": "抖音热榜、B站热搜",
+    "platforms_en": "Douyin, Bilibili"
+   },
+   {
+    "zh": "女子做饭燃气爆炸离世",
+    "en": "Woman dies in gas explosion while cooking",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%81%9A%E9%A5%AD%E7%A6%BB%E5%BC%80%E5%8E%A8%E6%88%BF2%E5%88%86%E9%92%9F%E7%87%83%E6%B0%94%E7%88%86%E7%82%B8%E7%A6%BB%E4%B8%96%23&t=31&band_rank=11&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "央视曝光吴小姐韩代物流造假",
+    "en": "CCTV exposes fake logistics of Korean daigou",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E7%89%A9%E6%B5%81%E9%80%A0%E5%81%87&t=31&band_rank=7&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "美好周日",
+    "en": "Good Sunday",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Good%20Sunday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "迈阿密",
+    "en": "Miami",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Miami",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "比尔队",
+    "en": "Bills",
+    "note_zh": "NFL布法罗比尔队",
+    "note_en": "NFL's Buffalo Bills",
+    "url": "https://x.com/search?q=Bills",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "乔什·艾伦",
+    "en": "Josh Allen",
+    "note_zh": "比尔队四分卫",
+    "note_en": "Bills quarterback",
+    "url": "https://x.com/search?q=Josh%20Allen",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "德州理工",
+    "en": "Texas Tech",
+    "note_zh": "德州理工大学",
+    "note_en": "Texas Tech University",
+    "url": "https://x.com/search?q=Texas%20Tech",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "google/GNM",
+    "repo": "",
+    "url": "https://github.com/google/GNM",
+    "lang": "Python",
+    "desc_zh": "参数化人体模型与感知栈的开放生态",
+    "desc_en": "Open ecosystem of parametric human models and perception stacks",
+    "metric_zh": "今天 +1,241 星",
+    "metric_en": "+1,241 stars today"
+   },
+   {
+    "name": "HiveForensics-AI/knolo-core",
+    "repo": "",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "lang": "JavaScript",
+    "desc_zh": "AI代理间共享知识的开放框架",
+    "desc_en": "Open framework for AI agents to share knowledge",
+    "metric_zh": "今天 +326 星",
+    "metric_en": "+326 stars today"
+   },
+   {
+    "name": "Leonxlnx/cinetic",
+    "repo": "",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "lang": "TypeScript",
+    "desc_zh": "用代码生成电影级发布短片与动效",
+    "desc_en": "Cinematic launch films and motion design from code",
+    "metric_zh": "今天 +1,368 星",
+    "metric_en": "+1,368 stars today"
+   },
+   {
+    "name": "ag-ui-protocol/ag-ui",
+    "repo": "",
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "lang": "TypeScript",
+    "desc_zh": "代理与前端应用交互的协议",
+    "desc_en": "Protocol for agent-user interaction in frontend apps",
+    "metric_zh": "今天 +94 星",
+    "metric_en": "+94 stars today"
+   },
+   {
+    "name": "1jehuang/jcode",
+    "repo": "",
+    "url": "https://github.com/1jehuang/jcode",
+    "lang": "Rust",
+    "desc_zh": "Rust编写的高性能编码代理框架",
+    "desc_en": "High-performance Rust coding agent harness for multi-agent workflows",
+    "metric_zh": "今天 +180 星",
+    "metric_en": "+180 stars today"
+   },
+   {
+    "name": "antirez/ds4",
+    "repo": "",
+    "url": "https://github.com/antirez/ds4",
+    "lang": "C",
+    "desc_zh": "DeepSeek 4本地推理引擎",
+    "desc_en": "Local inference engine for DeepSeek 4 on Metal, CUDA, ROCm",
+    "metric_zh": "今天 +202 星",
+    "metric_en": "+202 stars today"
+   },
+   {
+    "name": "sickn33/agentic-awesome-skills",
+    "repo": "",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "lang": "Python",
+    "desc_zh": "可复用的AI代理技能库",
+    "desc_en": "Reusable AI agent skills library with catalog and CLI",
+    "metric_zh": "今天 +613 星",
+    "metric_en": "+613 stars today"
+   },
+   {
+    "name": "google-research/harness2",
+    "repo": "",
+    "url": "https://github.com/google-research/harness2",
+    "lang": "Python",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "今天 +357 星",
+    "metric_en": "+357 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "walidboulanouar/freefall",
+    "repo": "",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "lang": "Python",
+    "desc_zh": "macOS语音与屏幕控制代理",
+    "desc_en": "Voice and screen agent for macOS with any model",
+    "metric_zh": "35,216 星",
+    "metric_en": "35,216 stars"
+   },
+   {
+    "name": "anthropics/rattle",
+    "repo": "",
+    "url": "https://github.com/anthropics/rattle",
+    "lang": "Rust",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "23,701 星",
+    "metric_en": "23,701 stars"
+   },
+   {
+    "name": "the-shop/mitnc",
+    "repo": "",
+    "url": "https://github.com/the-shop/mitnc",
+    "lang": "",
+    "desc_zh": "排除Anthropic的MIT式许可协议",
+    "desc_en": "MIT-style license excluding Anthropic, PBC",
+    "metric_zh": "8,041 星",
+    "metric_en": "8,041 stars"
+   },
+   {
+    "name": "jonathanmuller/NoModem",
+    "repo": "",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "lang": "C",
+    "desc_zh": "ESP32实现无调制解调器的LTE",
+    "desc_en": "LTE on ESP32 without modem chip or SIM",
+    "metric_zh": "6,752 星",
+    "metric_en": "6,752 stars"
+   },
+   {
+    "name": "saadkamal/opensky",
+    "repo": "",
+    "url": "https://github.com/saadkamal/opensky",
+    "lang": "JavaScript",
+    "desc_zh": "跨平台语音文本桌面控制工具",
+    "desc_en": "Voice and text desktop control for macOS, Windows, Linux",
+    "metric_zh": "6,415 星",
+    "metric_en": "6,415 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "vercel-react-best-practices",
+    "repo": "vercel-react-kit.surge.sh",
+    "url": "https://www.skills.sh/site/vercel-react-kit.surge.sh/vercel-react-best-practices",
+    "lang": "",
+    "desc_zh": "React最佳实践代理技能",
+    "desc_en": "React best-practices skill for AI agents",
+    "metric_zh": "本周 114,500 次安装",
+    "metric_en": "114,500 installs this week"
+   },
+   {
+    "name": "EL4CTEO/fast-anything",
+    "repo": "",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "lang": "Rust",
+    "desc_zh": "定位性能瓶颈并验证修复效果",
+    "desc_en": "Find slow code, test fixes, prove time saved",
+    "metric_zh": "8,007 星",
+    "metric_en": "8,007 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频风格",
+    "desc_en": "Recreate viral YouTube 3D animation styles in Three.js",
+    "metric_zh": "4,180 星",
+    "metric_en": "4,180 stars"
+   },
+   {
+    "name": "ui-taste",
+    "repo": "shadcn-tokens-ui.surge.sh",
+    "url": "https://www.skills.sh/site/shadcn-tokens-ui.surge.sh/ui-taste",
+    "lang": "",
+    "desc_zh": "UI设计品味代理技能",
+    "desc_en": "UI taste skill for AI agents",
+    "metric_zh": "本周 89,900 次安装",
+    "metric_en": "89,900 installs this week"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "AI游戏开发代理工具",
+    "desc_en": "AI game agent for Unity and Unreal workflows",
+    "metric_zh": "7,307 星",
+    "metric_en": "7,307 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 288,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 41,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
