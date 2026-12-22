@@ -1,0 +1,857 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T11:57:39-05:00",
+ "must_know": [
+  {
+   "zh": "美国国会通过AI芯片出口管制法案，中方警告将采取反制措施。",
+   "en": "US Congress passed a bill tightening AI chip export controls, and China warned of countermeasures.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/simp"
+  },
+  {
+   "zh": "浏阳烟花厂爆炸事故调查报告公布，38人死亡，73名公职人员被问责。",
+   "en": "The Liuyang fireworks factory blast report was released: 38 died and 73 officials were held accountable.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2118754013613253505"
+  },
+  {
+   "zh": "京东集团宣布向追觅科技注资，帮助其走出困境。",
+   "en": "JD.com announced it will invest in Dreame Technology to help it out of its difficulties.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2118691188056384048"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "美国会通过AI芯片出口管制法案",
+     "title_en": "US Congress passes AI chip export curbs",
+     "summary_zh": "美国众议院全票通过法案收紧AI芯片出口管制，中国、欧盟和日本表示反对，中方警告将采取反制措施。",
+     "summary_en": "The US House unanimously passed a bill tightening AI chip export controls; China, the EU and Japan criticized it, and Beijing warned of countermeasures.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.voachinese.com/a/us-heightened-scrutiny-tw-chip-sullpers-face-higher-compliance-costs-and-obligations-to-prevent-chip-diversion-20261222/8238784.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI与DeepSeek等发布新模型",
+     "title_en": "OpenAI, DeepSeek and Moonshot launch new models",
+     "summary_zh": "OpenAI推出新模型GPT-Ada，DeepSeek发布开源新模型，月之暗面推出更便宜更快的模型；OpenAI还关闭了一个实验性模型。",
+     "summary_en": "OpenAI launched GPT-Ada and shut down an experimental model, while DeepSeek released a new open-weight model and Moonshot AI launched a cheaper, faster model.",
+     "links": [
+      {
+       "url": "https://www.caixin.com/2026-12-22/102517938.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "英特尔获中国AI芯片大单",
+     "title_en": "Intel wins major China AI chip commitments",
+     "summary_zh": "路透社报道英特尔赢得中国AI芯片重要承诺，英伟达处境不利；英伟达CEO黄仁勋在全员信中向员工道歉。",
+     "summary_en": "Reuters reported Intel won major China AI chip commitments as Nvidia falters; Nvidia CEO Jensen Huang apologized to employees in a companywide memo.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=KYyi_mAVsJg",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "博客园因AI软文被罚100万",
+     "title_en": "Cnblogs fined 1M yuan over AI spam",
+     "summary_zh": "博客园因滥发170万篇AI生成的GEO软文被罚款100万元，引发对信息污染治理的讨论。",
+     "summary_en": "Cnblogs was fined 1 million yuan for publishing 1.7 million AI-generated GEO spam posts, sparking debate on tackling information pollution.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2117893601418125503",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "苹果大幅收缩Vision Pro销售",
+     "title_en": "Apple scales back Vision Pro sales",
+     "summary_zh": "报道称苹果正大幅收缩Vision Pro头显的销售和研发，美国99%门店已无法到店取货。",
+     "summary_en": "Apple is reportedly sharply scaling back Vision Pro sales and development, with 99% of US stores no longer offering in-store pickup.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116839731929665614",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "京东决定向追觅科技注资",
+     "title_en": "JD.com to invest in Dreame",
+     "summary_zh": "京东集团宣布向追觅科技注资，帮助其走出困境；京东同时称追觅付出了沉重代价。",
+     "summary_en": "JD.com announced it will invest in Dreame Technology to help the company out of its difficulties, saying Dreame has paid a heavy price.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2118691188056384048",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2826765",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E7%A7%B0%E8%BF%BD%E8%A7%85%E4%BB%98%E5%87%BA%E6%B2%89%E9%87%8D%E4%BB%A3%E4%BB%B7%23&t=31&band_rank=8&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "耐克终止与杜兰特合作",
+     "title_en": "Nike ends Kevin Durant deal",
+     "summary_zh": "耐克突然终止与凯文·杜兰特的合作，杜兰特表示震惊和难过。",
+     "summary_en": "Nike abruptly terminated its deal with Kevin Durant, who said he was shocked and saddened.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/HFy5cRHa3Pg",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=lsvQHbasSyo",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2825313",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美股下跌 消费者信心降至92.2",
+     "title_en": "US stocks fall; consumer confidence drops",
+     "summary_zh": "美股下挫，纳斯达克跌300点，12月美国消费者信心降至92.2；黄金重回3600美元上方。",
+     "summary_en": "US stocks fell with the Nasdaq down 300 points, December consumer confidence dropped to 92.2, and gold climbed back above $3,600.",
+     "links": [
+      {
+       "url": "https://news.10jqka.com.cn/20261223/c683161286.shtml",
+       "label_zh": "同花顺财经",
+       "label_en": "同花顺财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://finance.biggo.com/news/6b1facb8-2060-4aa6-854d-1d1499c21b3b",
+       "label_zh": "BigGo Finance",
+       "label_en": "BigGo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.benzinga.com/markets/market-summary/26/12/64373794/nasdaq-down-300-points-paychex-shares-gain-after-upbeat-earnings",
+       "label_zh": "Benzinga",
+       "label_en": "Benzinga",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "字节23.32亿上海拿地",
+     "title_en": "ByteDance buys Shanghai land for 2.33B yuan",
+     "summary_zh": "字节跳动以23.32亿元在上海拿地。",
+     "summary_en": "ByteDance acquired land in Shanghai for 2.332 billion yuan.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%8223.32%E4%BA%BF%E4%B8%8A%E6%B5%B7%E6%8B%BF%E5%9C%B0%23&t=31&band_rank=5&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "麦当劳买回8年前出售的大陆业务",
+     "title_en": "McDonald's buys back China business",
+     "summary_zh": "麦当劳在出售中国大陆业务8年后将其买回。",
+     "summary_en": "McDonald's is buying back its mainland China business eight years after selling it.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E9%BA%A6%E5%BD%93%E5%8A%B38%E5%B9%B4%E5%89%8D%E5%8D%96%E5%A4%A7%E9%99%86%E4%B8%9A%E5%8A%A1%E5%8F%88%E4%B9%B0%E5%9B%9E&t=31&band_rank=19&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "欧盟就中国乳制品关税向WTO申诉",
+     "title_en": "EU files WTO complaint over China dairy tariffs",
+     "summary_zh": "欧盟就中国乳制品关税向世界贸易组织提起申诉。",
+     "summary_en": "The European Union filed a complaint at the WTO over China's dairy tariffs.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261222-%E6%AC%A7%E7%9B%9F%E5%B0%B1%E4%B8%AD%E5%9B%BD%E4%B9%B3%E5%88%B6%E5%93%81%E5%85%B3%E7%A8%8E%E5%90%91wto%E6%8F%90%E8%B5%B7%E7%94%B3%E8%AF%89",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中方警告美方停止干扰拉美关系",
+     "title_en": "China warns US over Latin America ties",
+     "summary_zh": "在美方吊销签证后，中国警告美国停止干扰其与拉美和加勒比国家的关系，并指责美方施压。",
+     "summary_en": "After US visa revocations, China warned Washington to stop disrupting its ties with Latin America and the Caribbean, accusing it of intimidation.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/china-warns-us-stop-disrupting-its-ties-with-latin-america-after-visa-2026-12-22/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3379011/china-accuses-us-intimidation-tactics-latin-american-caribbean-visa-row",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中俄贸易额预计再创新高",
+     "title_en": "China-Russia trade set for record high",
+     "summary_zh": "中国外交部表示，中俄双边贸易额预计再创历史新高。",
+     "summary_en": "China's Foreign Ministry said bilateral trade with Russia is expected to hit another record high.",
+     "links": [
+      {
+       "url": "https://finance.sina.cn/2026-12-22/detail-inkeyxxp7169498.d.html?vt=4&pos=108&his=0",
+       "label_zh": "新浪财经",
+       "label_en": "新浪财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "以色列新总理首访美国",
+     "title_en": "Israel's new PM visits Washington",
+     "summary_zh": "以色列新总理艾森科特首次访问美国并与特朗普会晤；以色列国内爆发反政府示威，内塔尼亚胡呼吁推翻新政府。",
+     "summary_en": "Israel's new Prime Minister Eisenkot met Trump in his first US visit, while protests against Israel's new government erupted in Tel Aviv.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34762409",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.al-monitor.com/zh-hans/originals/2026/12-45",
+       "label_zh": "Al-Monitor",
+       "label_en": "Al-Monitor",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=4AVQ6wCguxk",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "乌克兰称首次成功试射FP-7导弹",
+     "title_en": "Ukraine claims first FP-7 missile strike",
+     "summary_zh": "泽连斯基称乌克兰国产FP-7弹道导弹首次成功实施打击。",
+     "summary_en": "Zelensky said Ukraine's homegrown FP-7 ballistic missile carried out its first successful strike.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Gxx9sBxqPXs",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "浏阳烟花厂爆炸事故调查报告公布",
+     "title_en": "Liuyang fireworks blast report released",
+     "summary_zh": "浏阳烟花厂爆炸致38人死亡、62人受伤，调查报告认定直接原因为作业人员违章操作，73名公职人员被问责。",
+     "summary_en": "An investigation into the Liuyang fireworks factory blast that killed 38 and injured 62 blamed illegal operations, with 73 officials held accountable.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2118754013613253505",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2827334",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B873%E5%90%8D%E5%85%AC%E8%81%8C%E4%BA%BA%E5%91%98%E8%A2%AB%E9%97%AE%E8%B4%A3%23&t=31&band_rank=29&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "多地医保缴费年限延至男30女25",
+     "title_en": "Cities extend medical insurance payment years",
+     "summary_zh": "多地医保缴费年限延长至男性30年、女性25年。",
+     "summary_en": "Several places extended medical insurance contribution requirements to 30 years for men and 25 for women.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%9C%B0%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90%E5%BB%B6%E8%87%B3%E7%94%B730%E5%A5%B325&t=31&band_rank=16&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "哈尔滨问题猪肉丑闻震惊全国",
+     "title_en": "Harbin tainted pork scandal shocks China",
+     "summary_zh": "哈尔滨持牌屠宰场被曝以假耳标掩饰，将病重甚至垂死的猪低价购入并分销至多省，已有60人被当局处理。",
+     "summary_en": "A licensed Harbin slaughterhouse allegedly used fake ear tags to buy and distribute sick or dying pigs to multiple provinces; 60 people have been dealt with.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/2AmmnCxeEM4",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "西安41名员工替公司贷款5000万",
+     "title_en": "41 workers took out 50M yuan loans for firm",
+     "summary_zh": "西安庞大乐欣集团41名员工以个人名义替公司贷款5000万元，公司负责人失联后员工被银行追债。",
+     "summary_en": "Forty-one employees of Xi'an Pangda Lexin took out 50 million yuan in personal loans for the company; after its head vanished, banks pursued the workers.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2118660103784158077",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "深圳一学校被曝强制教师统一着装发型",
+     "title_en": "Shenzhen school accused of dress code for teachers",
+     "summary_zh": "深圳一公立学校被曝要求教师统一着装、强制指定发型，不达标将被通报，区教育局已要求整改。",
+     "summary_en": "A public school in Shenzhen was accused of forcing teachers into uniform dress and hairstyles with public notices for violations; the district education bureau ordered rectification.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2118637055458678140",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "美国政府同意出售红十字会总部",
+     "title_en": "US to sell Red Cross headquarters",
+     "summary_zh": "美国政府同意将华盛顿有百年历史的红十字会总部出售给特朗普图书馆基金会，红十字会希望与白宫会面。",
+     "summary_en": "The US government agreed to sell the century-old Red Cross headquarters in Washington to Trump's library foundation; the Red Cross wants a White House meeting.",
+     "links": [
+      {
+       "url": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/",
+       "label_zh": "The Washington Post",
+       "label_en": "The Washington Post",
+       "side": "us"
+      },
+      {
+       "url": "https://thehill.com/homenews/administration/6296838-gsa-white-house-meeting-scheduled/",
+       "label_zh": "The Hill",
+       "label_en": "The Hill",
+       "side": "us"
+      },
+      {
+       "url": "https://spectrumnews1.com/ky/bowling-green/politics/2026/12/22/red-cross-to-meet-with-white-house-headquarters-sale",
+       "label_zh": "Spectrum News",
+       "label_en": "Spectrum News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "博伯特提前辞去国会议员职务",
+     "title_en": "Boebert resigns from Congress early",
+     "summary_zh": "科罗拉多州共和党人劳伦·博伯特在任期结束前辞去国会议员职务。",
+     "summary_en": "Colorado Republican Lauren Boebert resigned from Congress before the end of her term.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/W-FXXar1i88",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "伊利诺伊州签署AI安全法案",
+     "title_en": "Illinois signs AI safety law",
+     "summary_zh": "伊利诺伊州州长普利兹克签署被称为全美最强的AI安全立法，要求对大型科技公司进行独立审计。",
+     "summary_en": "Illinois Governor Pritzker signed what is called the strongest AI safety legislation in the US, requiring independent audits of Big Tech.",
+     "links": [
+      {
+       "url": "https://www.benzinga.com/markets/tech/26/12/64366260/jb-pritzker-strongest-ai-safety-legislation-big-tech-illinois-tougher-ai-rules",
+       "label_zh": "Benzinga",
+       "label_en": "Benzinga",
+       "side": "us"
+      },
+      {
+       "url": "https://www.tradingview.com/news/benzinga:34d9850a9094b:0-jb-pritzker-signs-strongest-ai-safety-legislation-in-us-targets-big-tech-with-independent-audits-here-s-what-openai-google-and-anthropic-could-face/",
+       "label_zh": "TradingView",
+       "label_en": "TradingView",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国报告十多年来首例MERS病例",
+     "title_en": "China reports first MERS cases in a decade",
+     "summary_zh": "中国报告十多年来首例中东呼吸综合征病例，同时出现神秘的新冠病毒病例。",
+     "summary_en": "China reported its first MERS cases in over a decade, alongside mysterious new coronavirus cases.",
+     "links": [
+      {
+       "url": "https://www.washingtonpost.com/world/2026/12/22/china-reports-first-mers-virus-cases-over-decade/",
+       "label_zh": "The Washington Post",
+       "label_en": "The Washington Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫人事离职潮持续",
+     "title_en": "White House exodus continues",
+     "summary_zh": "报道称白宫在跛脚鸭时期离职潮加剧，预计将有更多新雇员加入。",
+     "summary_en": "Reports say the White House exodus is accelerating during the lame-duck period, with more new hires expected.",
+     "links": [
+      {
+       "url": "https://www.silive.com/politics/2026/12/white-house-exodus-picks-up-steam-under-lame-duck-hugely-unpopular-trump.html",
+       "label_zh": "SILive.com",
+       "label_en": "SILive.com",
+       "side": "us"
+      },
+      {
+       "url": "https://www.semafor.com/article/12/22/2026/more-new-white-house-hires-expected-as-miller-settles-in",
+       "label_zh": "Semafor",
+       "label_en": "Semafor",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "浏阳烟花厂爆炸事故调查报告公布",
+    "en": "Liuyang fireworks blast investigation report released",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2827334",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜、B站热搜",
+    "platforms_en": "Douyin, Weibo, Zhihu, Bilibili"
+   },
+   {
+    "zh": "京东决定向追觅科技注资",
+    "en": "JD.com to invest in Dreame Technology",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2826765",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜",
+    "platforms_en": "Douyin, Weibo, Zhihu"
+   },
+   {
+    "zh": "字节23.32亿上海拿地",
+    "en": "ByteDance buys Shanghai land for 2.33B yuan",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%8223.32%E4%BA%BF%E4%B8%8A%E6%B5%B7%E6%8B%BF%E5%9C%B0%23&t=31&band_rank=5&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "多地医保缴费年限延至男30女25",
+    "en": "Medical insurance payment years extended",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%9C%B0%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90%E5%BB%B6%E8%87%B3%E7%94%B730%E5%A5%B325&t=31&band_rank=16&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "博客园因AI软文被罚100万",
+    "en": "Cnblogs fined 1M yuan over AI spam",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2117893601418125503",
+    "platforms_zh": "知乎热榜",
+    "platforms_en": "Zhihu"
+   }
+  ],
+  "us": [
+   {
+    "zh": "塞尔达传说",
+    "en": "The Legend of Zelda",
+    "note_zh": "任天堂塞尔达系列相关话题",
+    "note_en": "Nintendo's Zelda franchise trending",
+    "url": "https://x.com/search?q=The%20Legend%20of%20Zelda",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "红十字会",
+    "en": "Red Cross",
+    "note_zh": "美政府拟出售其总部",
+    "note_en": "US plan to sell its headquarters",
+    "url": "https://x.com/search?q=Red%20Cross",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "山姆·尼尔",
+    "en": "Sam Neill",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Sam%20Neill",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Xbox Live",
+    "en": "Xbox Live",
+    "note_zh": "Xbox在线服务故障",
+    "note_en": "Xbox online service outage",
+    "url": "https://x.com/search?q=Xbox%20Live",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "马霍姆斯与NFL",
+    "en": "Mahomes and the NFL",
+    "note_zh": "NFL赛事相关话题",
+    "note_en": "NFL game-related chatter",
+    "url": "https://x.com/search?q=Mahomes",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "NVIDIA/NOCA",
+    "repo": "",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "lang": "Python",
+    "desc_zh": "桌面、浏览器与终端自动化代理",
+    "desc_en": "Computer-use agent and CLI for desktop, browser, and terminal workflows",
+    "metric_zh": "今天 +2,494 星",
+    "metric_en": "+2,494 stars today"
+   },
+   {
+    "name": "google/GNM",
+    "repo": "",
+    "url": "https://github.com/google/GNM",
+    "lang": "Python",
+    "desc_zh": "参数化人体模型与感知栈",
+    "desc_en": "Open parametric human models and perception stacks, starting with GNM Head",
+    "metric_zh": "今天 +2,300 星",
+    "metric_en": "+2,300 stars today"
+   },
+   {
+    "name": "deepseek-ai/3FS",
+    "repo": "",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "lang": "C++",
+    "desc_zh": "面向AI训练的高性能分布式文件系统",
+    "desc_en": "High-performance distributed file system for AI training and inference workloads",
+    "metric_zh": "今天 +568 星",
+    "metric_en": "+568 stars today"
+   },
+   {
+    "name": "kalil0321/reverse-api-engineer",
+    "repo": "",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "lang": "Python",
+    "desc_zh": "将网站逆向为类型化API客户端",
+    "desc_en": "Reverse engineers websites into typed API clients",
+    "metric_zh": "今天 +457 星",
+    "metric_en": "+457 stars today"
+   },
+   {
+    "name": "google/skills",
+    "repo": "",
+    "url": "https://github.com/google/skills",
+    "lang": "Python",
+    "desc_zh": "Google产品的AI代理技能集",
+    "desc_en": "Agent skills for Google products and technologies",
+    "metric_zh": "今天 +109 星",
+    "metric_en": "+109 stars today"
+   },
+   {
+    "name": "sickn33/agentic-awesome-skills",
+    "repo": "",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "lang": "Python",
+    "desc_zh": "可复用AI代理技能库与目录工具",
+    "desc_en": "Reusable AI agent skills with local catalog discovery and CLI",
+    "metric_zh": "今天 +826 星",
+    "metric_en": "+826 stars today"
+   },
+   {
+    "name": "HKUDS/Vibe-Trading",
+    "repo": "",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "lang": "Python",
+    "desc_zh": "个人交易代理",
+    "desc_en": "Personal trading agent",
+    "metric_zh": "今天 +829 星",
+    "metric_en": "+829 stars today"
+   },
+   {
+    "name": "NVIDIA/garak",
+    "repo": "",
+    "url": "https://github.com/NVIDIA/garak",
+    "lang": "Python",
+    "desc_zh": "LLM漏洞扫描器",
+    "desc_en": "LLM vulnerability scanner",
+    "metric_zh": "今天 +1,024 星",
+    "metric_en": "+1,024 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "anthropics/rattle",
+    "repo": "",
+    "url": "https://github.com/anthropics/rattle",
+    "lang": "Rust",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "31,197 星",
+    "metric_en": "31,197 stars"
+   },
+   {
+    "name": "the-shop/mitnc",
+    "repo": "",
+    "url": "https://github.com/the-shop/mitnc",
+    "lang": "",
+    "desc_zh": "排除Anthropic的MIT式许可协议",
+    "desc_en": "MIT-style license excluding Anthropic, PBC",
+    "metric_zh": "21,560 星",
+    "metric_en": "21,560 stars"
+   },
+   {
+    "name": "jonathanmuller/NoModem",
+    "repo": "",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "lang": "C",
+    "desc_zh": "ESP32-S3软件定义LTE手机",
+    "desc_en": "Software-defined LTE phone on ESP32-S3 with SoftSIM",
+    "metric_zh": "10,390 星",
+    "metric_en": "10,390 stars"
+   },
+   {
+    "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "repo": "",
+    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "lang": "C++",
+    "desc_zh": "OPPO平板刷macOS系统",
+    "desc_en": "Native macOS on OPPO Pad Mini with touch UX",
+    "metric_zh": "3,250 星",
+    "metric_en": "3,250 stars"
+   },
+   {
+    "name": "Bndrwe/bob",
+    "repo": "",
+    "url": "https://github.com/Bndrwe/bob",
+    "lang": "Python",
+    "desc_zh": "面向AI代理的3D建模渲染引擎",
+    "desc_en": "3D modeling, lighting and rendering engine for AI agents",
+    "metric_zh": "2,983 星",
+    "metric_en": "2,983 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "AI代理浏览器自动化命令行工具",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 27,500 次安装",
+    "metric_en": "27,500 installs this week"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "AI游戏开发代理工具",
+    "desc_en": "Super game agent for Unity and Unreal with coding agents",
+    "metric_zh": "7,459 星",
+    "metric_en": "7,459 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "复刻YouTube动画风格的视频技能",
+    "desc_en": "Recreates viral YouTube 3D and animation styles in Three.js",
+    "metric_zh": "5,304 星",
+    "metric_en": "5,304 stars"
+   },
+   {
+    "name": "ui-taste",
+    "repo": "uizze.sh",
+    "url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+    "lang": "",
+    "desc_zh": "Install the ui-taste skill for your AI agent. Published on uizze.sh.",
+    "desc_en": "Install the ui-taste skill for your AI agent. Published on uizze.sh.",
+    "metric_zh": "本周 20,300 次安装",
+    "metric_en": "20,300 installs this week"
+   },
+   {
+    "name": "scrolltide/ai-studio-skill",
+    "repo": "",
+    "url": "https://github.com/scrolltide/ai-studio-skill",
+    "lang": "JavaScript",
+    "desc_zh": "滚动动画网站制作技能",
+    "desc_en": "Claude skill for scroll-driven animated websites",
+    "metric_zh": "1,775 星",
+    "metric_en": "1,775 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 289,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 48,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
