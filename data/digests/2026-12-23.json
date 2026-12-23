@@ -1,0 +1,851 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:57:48-05:00",
+ "must_know": [
+  {
+   "zh": "美国国会通过芯片出口管制法案，特朗普警告可能引发贸易战，中国考虑扩大稀土出口管制作为反制。",
+   "en": "The US Congress passed a chip export control bill; Trump warned of a trade war and China weighed broader rare earth export curbs.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://cn.wsj.com/articles/%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E9%99%90%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88%E6%8C%81%E4%BF%9D%E7%95%99%E6%80%81%E5%BA%A6-961a9237"
+  },
+  {
+   "zh": "山西运城新绛县一厂区发生爆炸，至少2人死亡，周围多栋建筑玻璃被震碎。",
+   "en": "A factory explosion in Xinjiang County, Yuncheng, Shanxi, killed at least two people and shattered windows in nearby buildings.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2119213703216227419"
+  },
+  {
+   "zh": "美国核心通胀升至3.4%，为三年来最高，新屋销售大幅下滑。",
+   "en": "US core inflation rose to 3.4%, the highest in three years, while new home sales plunged.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://coinpaper.com/41148/stock-market-today-s-and-p-500-nasdaq-rise-despite-core-inflation-hitting-3-4"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "美国芯片出口法案引发中美紧张",
+     "title_en": "US chip export bill sparks China tensions",
+     "summary_zh": "美国国会通过《2026年出口管制现代化法案》，特朗普称可能引发贸易战并暗示否决；中国警告将反制，并考虑扩大稀土出口管制。",
+     "summary_en": "The US Congress passed the 2026 Export Control Modernization Act; Trump warned it could cause a trade war and hinted at a veto, while China warned of countermeasures and weighed broader rare earth export curbs.",
+     "links": [
+      {
+       "url": "https://cn.wsj.com/articles/%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E9%99%90%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88%E6%8C%81%E4%BF%9D%E7%95%99%E6%80%81%E5%BA%A6-961a9237",
+       "label_zh": "华尔街日报中文网",
+       "label_en": "华尔街日报中文网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://www.voachinese.com/a/trump-warns-chip-export-bill-could-trigger-large-scale-trade-war-with-china-20261223/8239213.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Anthropic限制外部AI研究",
+     "title_en": "Anthropic blocks outside AI research",
+     "summary_zh": "Anthropic宣布将阻止外部研究人员使用其模型，但公司自身模型不受限制，引发争议。",
+     "summary_en": "Anthropic announced it will block outside AI researchers from its models while exempting its own, drawing controversy.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/HPCOBnYgXvw",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+       "label_zh": "YouTube · Fireship",
+       "label_en": "YouTube · Fireship",
+       "side": "us"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23&t=31&band_rank=5&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "DeepSeek招人与收费争议",
+     "title_en": "DeepSeek hiring and pricing debate",
+     "summary_zh": "DeepSeek被曝以千万年薪招人，同时将向普通用户收费，Kimi回应额度争议，DeepSeek新模型引发讨论。",
+     "summary_en": "DeepSeek was reported to be hiring with million-yuan salaries and to plan charges for ordinary users; Kimi responded to quota complaints and DeepSeek's new model drew discussion.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2116164721233622700",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA%23&t=31&band_rank=10&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "SpaceX星舰首次双回收成功",
+     "title_en": "SpaceX achieves Starship double catch",
+     "summary_zh": "SpaceX成功发射并回收星舰火箭，完成历史性的双回收。",
+     "summary_en": "SpaceX successfully launched and recovered its Starship rocket, achieving a historic double catch.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/FFOl3i-KxJU",
+       "label_zh": "YouTube · WSJ News",
+       "label_en": "YouTube · WSJ News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "半导体行业呼吁团结与存储芯片涨价",
+     "title_en": "Chip industry unity call; memory prices",
+     "summary_zh": "中国半导体行业协会呼吁业界放弃幻想、团结协同；AI需求推高存储芯片价格，DDR5现货价持续下跌。",
+     "summary_en": "China's semiconductor association urged the industry to drop illusions and unite; AI demand is pushing up memory chip prices while DDR5 spot prices keep falling.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119010909972719116",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=DDR5%E7%8E%B0%E8%B4%A7%E4%BB%B7%E6%A0%BC%E6%8C%81%E7%BB%AD%E4%B8%8B%E8%B7%8C",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美国核心通胀升至3.4%",
+     "title_en": "US core inflation rises to 3.4%",
+     "summary_zh": "美国年度最后一份通胀数据显示核心通胀升至3.4%，为三年来最高，新屋销售大幅下滑，股市涨幅收窄。",
+     "summary_en": "The year's final US inflation print showed core inflation at 3.4%, the highest in three years, with new home sales plunging and stocks paring gains.",
+     "links": [
+      {
+       "url": "https://coinpaper.com/41148/stock-market-today-s-and-p-500-nasdaq-rise-despite-core-inflation-hitting-3-4",
+       "label_zh": "Coinpaper",
+       "label_en": "Coinpaper",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-pare-gains-134014465.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=IXu_MdQNONQ",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "A股三大指数收跌",
+     "title_en": "A-share indexes close lower",
+     "summary_zh": "A股三大指数收跌，成交额仅1.32万亿元，银行与保险板块逆市上涨；多个指数今起调样。",
+     "summary_en": "China's three main A-share indexes fell on turnover of just 1.32 trillion yuan, with banks and insurers rising against the trend; several indexes rebalanced.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612233962261155.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cls.cn/detail/2560796",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国快递年业务量首破2000亿件",
+     "title_en": "China parcel volume tops 200bn",
+     "summary_zh": "中国快递年业务量首次突破2000亿件。",
+     "summary_en": "China's annual express parcel volume surpassed 200 billion for the first time.",
+     "links": [
+      {
+       "url": "https://www.news.cn/fortune/20261223/c43ddbeda5d4472e9887b9ee1aabfa5c/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "韩国央行迁址引发工会对抗",
+     "title_en": "Korea central bank move sparks union fight",
+     "summary_zh": "韩国政府执意将央行迁出首尔，央行工会宣布“全面开战”。",
+     "summary_en": "South Korea's government insisted on moving the central bank out of Seoul, prompting its union to declare all-out war.",
+     "links": [
+      {
+       "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_23_913709.shtml",
+       "label_zh": "观察者网",
+       "label_en": "观察者网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "林州重机财报失真被谴责",
+     "title_en": "Linzhou Heavy Machinery censured",
+     "summary_zh": "林州重机因财报数据失真，公司及董事长韩录云等被公开谴责。",
+     "summary_en": "Linzhou Heavy Machinery and chairman Han Luyun were publicly censured over distorted financial statements.",
+     "links": [
+      {
+       "url": "http://jjckb.xinhuanet.com/20261223/3336a5d6c8664ed398240032b39b05ef/c.html",
+       "label_zh": "经济参考报",
+       "label_en": "经济参考报",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "以色列新总理首次访美",
+     "title_en": "Israel's new PM visits Washington",
+     "summary_zh": "以色列新总理艾森科特上任12天即访美会见特朗普，特朗普称暂无打击伊朗计划。",
+     "summary_en": "Israel's new Prime Minister Eisenkot met Trump 12 days after taking office; Trump said there are no plans to strike Iran for now.",
+     "links": [
+      {
+       "url": "https://www.news.cn/20261223/b227e12c5bc247dab98f479d20a9e965/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.whitehouse.gov/videos/president-trump-greets-the-prime-minister-of-the-state-of-israel-3/",
+       "label_zh": "The White House (.gov)",
+       "label_en": "The White House (.gov)",
+       "side": "us"
+      },
+      {
+       "url": "https://international.caixin.com/2026-12-23/102518321.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄罗斯空袭基辅致住宅学校受损",
+     "title_en": "Russian strike damages Kyiv buildings",
+     "summary_zh": "俄罗斯对基辅发动致命空袭，损坏住宅楼和一所学校；德国议员呼吁欧盟在伊朗和乌克兰问题上加大力度。",
+     "summary_en": "A deadly Russian strike on Kyiv damaged residential buildings and a school; a German lawmaker urged the EU to step up on Iran and Ukraine.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/E_sbiSq-rOM",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=2tdLR-heGLg",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "巴基斯坦空袭阿富汗致多人死亡",
+     "title_en": "Pakistani strike kills in Afghanistan",
+     "summary_zh": "塔利班称巴基斯坦对阿富汗三处民宅发动空袭，造成至少十余人死亡。",
+     "summary_en": "The Taliban said a Pakistani airstrike on three civilian homes in Afghanistan killed at least a dozen people.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/9FoAK9sFQoc",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "霍尔木兹海峡油轮触雷起火",
+     "title_en": "Tankers hit mines near Hormuz",
+     "summary_zh": "伊朗称三艘油轮在霍尔木兹海峡以东触雷起火。",
+     "summary_en": "Iran said three oil tankers burst into flames after striking mines east of the Strait of Hormuz.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/6aRVlnMOURg",
+       "label_zh": "YouTube · CGTN",
+       "label_en": "YouTube · CGTN",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "秘鲁泥石流致至少31人死亡",
+     "title_en": "Peru mudslide kills at least 31",
+     "summary_zh": "秘鲁东南部一处高地发生泥石流，造成至少31人死亡。",
+     "summary_en": "A mudslide in southeastern Peru killed at least 31 people.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/Vvou2l6nI8g",
+       "label_zh": "YouTube · CGTN",
+       "label_en": "YouTube · CGTN",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "山西新绛厂区爆炸致至少2死",
+     "title_en": "Shanxi factory blast kills at least 2",
+     "summary_zh": "12月23日22时许，山西运城新绛县一厂区发生爆炸，伴随大火和浓烟，周围多栋建筑玻璃被震碎，至少2人死亡。",
+     "summary_en": "A factory blast in Xinjiang County, Yuncheng, Shanxi, on the night of Dec 23 sent up fire and smoke, shattered windows in nearby buildings and killed at least two.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119213703216227419",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2830243",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8%23&t=31&band_rank=4&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "巴西就迫害中国公民正式道歉",
+     "title_en": "Brazil apologizes over Chinese citizens",
+     "summary_zh": "巴西就迫害9名中国公民正式道歉。",
+     "summary_en": "Brazil formally apologized for the persecution of nine Chinese citizens.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2828099",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "重庆原市长胡衡华被双开",
+     "title_en": "Ex-Chongqing mayor expelled from party",
+     "summary_zh": "重庆原市长胡衡华被开除党籍和公职。",
+     "summary_en": "Former Chongqing mayor Hu Henghua was expelled from the party and removed from public office.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2829681",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "陕北“孙小果案”主犯被执行死刑",
+     "title_en": "Shaanxi 'Sun Xiaoguo case' executed",
+     "summary_zh": "陕北“孙小果案”主犯郭二娃被执行死刑。",
+     "summary_en": "Guo Erwa, the main culprit in the northern Shaanxi 'Sun Xiaoguo case', was executed.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2829428",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%23&t=31&band_rank=9&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "八部门发文鼓励民企参与重大项目",
+     "title_en": "China backs private firms in major projects",
+     "summary_zh": "八部门联合印发实施方案，鼓励民营企业参与国家重大项目建设，以制度确定性提振民企信心。",
+     "summary_en": "Eight ministries issued a plan encouraging private firms to join major national projects, aiming to boost confidence through institutional certainty.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2118760250358621812",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E5%88%B6%E5%BA%A6%E7%A1%AE%E5%AE%9A%E6%80%A7%E6%8F%90%E6%8C%AF%E6%B0%91%E4%BC%81%E4%BF%A1%E5%BF%83%23&t=31&band_rank=3&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "特朗普拟购红十字会总部扩建白宫",
+     "title_en": "Trump plans to buy Red Cross HQ",
+     "summary_zh": "特朗普确认其图书馆基金会将收购红十字会总部，用于白宫办公空间扩建，被批腐败交易。",
+     "summary_en": "Trump confirmed his library foundation will buy the Red Cross headquarters for White House office expansion, a deal critics call corrupt.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34770754",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/",
+       "label_zh": "The Hill",
+       "label_en": "The Hill",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "冬季风暴扰乱美国假日出行",
+     "title_en": "Winter storm disrupts US holiday travel",
+     "summary_zh": "一场从亚利桑那延伸至北部的冬季风暴带来致命天气，扰乱数百万人的假日出行。",
+     "summary_en": "A massive winter storm stretching from Arizona to the Upper Midwest brought deadly weather and disrupted holiday travel for millions.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/X5FD6AdsVxA",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/st9spBADp04",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "纽约州长赦免说唱歌手50 Cent",
+     "title_en": "NY governor pardons 50 Cent",
+     "summary_zh": "纽约州长霍楚尔赦免了说唱歌手50 Cent。",
+     "summary_en": "New York Governor Kathy Hochul pardoned rapper 50 Cent.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/hU2z_XCss1A",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普任命白宫通讯主任",
+     "title_en": "Trump names communications director",
+     "summary_zh": "特朗普任命能源官员Jarrod Agen为白宫通讯主任。",
+     "summary_en": "Trump named energy official Jarrod Agen as White House communications director.",
+     "links": [
+      {
+       "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
+       "label_zh": "Axios",
+       "label_en": "Axios",
+       "side": "us"
+      },
+      {
+       "url": "https://www.reuters.com/world/us/trump-appoints-jarrod-agen-white-house-communications-director-2026-12-22/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普预计签署农业法案",
+     "title_en": "Trump expected to sign farm bill",
+     "summary_zh": "特朗普预计将在海湖庄园签署农业法案。",
+     "summary_en": "Trump is expected to sign the farm bill at Mar-a-Lago.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Y7UVNc8OJ9s",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "山西运城新绛县厂区爆炸",
+    "en": "Factory explosion in Xinjiang County, Shanxi",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2830243",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜",
+    "platforms_en": "Douyin, Weibo, Zhihu"
+   },
+   {
+    "zh": "巴西就迫害9名中国公民正式道歉",
+    "en": "Brazil apologizes over persecution of 9 Chinese citizens",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2828099",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "重庆原市长胡衡华被双开",
+    "en": "Former Chongqing mayor Hu Henghua expelled",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2829681",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "Anthropic宣布对人类实施知识禁运",
+    "en": "Anthropic announces knowledge embargo on humans",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23&t=31&band_rank=5&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "DeepSeek千万年薪招人并将收费",
+    "en": "DeepSeek hiring at million-yuan pay and charging users",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA%23&t=31&band_rank=10&Refer=top",
+    "platforms_zh": "微博热搜、B站热搜",
+    "platforms_en": "Weibo, Bilibili"
+   }
+  ],
+  "us": [
+   {
+    "zh": "圣诞前夜前夜",
+    "en": "Christmas Eve Eve",
+    "note_zh": "圣诞节前两天",
+    "note_en": "Two days before Christmas",
+    "url": "https://x.com/search?q=Christmas%20Eve%20Eve",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "节日快乐",
+    "en": "Happy Festivus",
+    "note_zh": "源自美剧《宋飞正传》的另类节日",
+    "note_en": "Alternative holiday from Seinfeld",
+    "url": "https://x.com/search?q=Happy%20Festivus",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "克林特·伊斯特伍德",
+    "en": "Clint Eastwood",
+    "note_zh": "好莱坞传奇演员去世，享年96岁",
+    "note_en": "Hollywood legend died at 96",
+    "url": "https://x.com/search?q=Clint",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "核心PCE",
+    "en": "Core PCE",
+    "note_zh": "美国核心通胀指标升至3.4%",
+    "note_en": "US core inflation gauge rose to 3.4%",
+    "url": "https://x.com/search?q=Core%20PCE",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "节日快乐",
+    "en": "Happy Holidays",
+    "note_zh": "圣诞季通用祝福",
+    "note_en": "Seasonal greeting",
+    "url": "https://x.com/search?q=Happy%20Holidays",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "NVIDIA/NOCA",
+    "repo": "",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "lang": "Python",
+    "desc_zh": "英伟达桌面、浏览器与终端电脑操作代理",
+    "desc_en": "NVIDIA computer-use agent and CLI for desktop, browser, and terminal tasks.",
+    "metric_zh": "今天 +2,976 星",
+    "metric_en": "+2,976 stars today"
+   },
+   {
+    "name": "google/GNM",
+    "repo": "",
+    "url": "https://github.com/google/GNM",
+    "lang": "Python",
+    "desc_zh": "谷歌参数化人体模型与感知栈生态",
+    "desc_en": "Open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "metric_zh": "今天 +1,059 星",
+    "metric_en": "+1,059 stars today"
+   },
+   {
+    "name": "deepseek-ai/3FS",
+    "repo": "",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "lang": "C++",
+    "desc_zh": "面向AI训练推理的高性能分布式文件系统",
+    "desc_en": "High-performance distributed file system for AI training and inference workloads.",
+    "metric_zh": "今天 +494 星",
+    "metric_en": "+494 stars today"
+   },
+   {
+    "name": "google/skills",
+    "repo": "",
+    "url": "https://github.com/google/skills",
+    "lang": "Python",
+    "desc_zh": "谷歌产品的代理技能集合",
+    "desc_en": "Agent skills for Google products and technologies.",
+    "metric_zh": "今天 +430 星",
+    "metric_en": "+430 stars today"
+   },
+   {
+    "name": "HKUDS/Vibe-Trading",
+    "repo": "",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "lang": "Python",
+    "desc_zh": "个人交易代理工具",
+    "desc_en": "Personal trading agent.",
+    "metric_zh": "今天 +744 星",
+    "metric_en": "+744 stars today"
+   },
+   {
+    "name": "NVIDIA/garak",
+    "repo": "",
+    "url": "https://github.com/NVIDIA/garak",
+    "lang": "Python",
+    "desc_zh": "大语言模型漏洞扫描器",
+    "desc_en": "LLM vulnerability scanner.",
+    "metric_zh": "今天 +508 星",
+    "metric_en": "+508 stars today"
+   },
+   {
+    "name": "google-research/harness2",
+    "repo": "",
+    "url": "https://github.com/google-research/harness2",
+    "lang": "Python",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "今天 +839 星",
+    "metric_en": "+839 stars today"
+   },
+   {
+    "name": "alibaba/open-code-review",
+    "repo": "",
+    "url": "https://github.com/alibaba/open-code-review",
+    "lang": "Go",
+    "desc_zh": "阿里混合架构代码审查工具",
+    "desc_en": "Hybrid code review tool combining deterministic pipelines with an LLM agent.",
+    "metric_zh": "今天 +419 星",
+    "metric_en": "+419 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "anthropics/rattle",
+    "repo": "",
+    "url": "https://github.com/anthropics/rattle",
+    "lang": "Rust",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "32,234 星",
+    "metric_en": "32,234 stars"
+   },
+   {
+    "name": "the-shop/mitnc",
+    "repo": "",
+    "url": "https://github.com/the-shop/mitnc",
+    "lang": "",
+    "desc_zh": "禁止Anthropic使用的MIT式许可协议",
+    "desc_en": "MIT-style permissive license that excludes Anthropic, PBC.",
+    "metric_zh": "23,294 星",
+    "metric_en": "23,294 stars"
+   },
+   {
+    "name": "jonathanmuller/NoModem",
+    "repo": "",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "lang": "C",
+    "desc_zh": "用ESP32实现无调制解调器的LTE通信",
+    "desc_en": "LTE on a $5 ESP32-S3 using Wi-Fi radio and SoftSIM, no modem or SIM.",
+    "metric_zh": "10,944 星",
+    "metric_en": "10,944 stars"
+   },
+   {
+    "name": "21ar/open-ui",
+    "repo": "",
+    "url": "https://github.com/21ar/open-ui",
+    "lang": "Python",
+    "desc_zh": "真实UI交互与动效设计合集",
+    "desc_en": "Curated collection of real-world UI interactions, motion patterns, and design guides.",
+    "metric_zh": "3,408 星",
+    "metric_en": "3,408 stars"
+   },
+   {
+    "name": "Bndrwe/bob",
+    "repo": "",
+    "url": "https://github.com/Bndrwe/bob",
+    "lang": "Python",
+    "desc_zh": "面向AI代理的3D建模渲染引擎",
+    "desc_en": "3D modeling, lighting, and rendering engine for AI agents in one file.",
+    "metric_zh": "3,398 星",
+    "metric_en": "3,398 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "发现并安装代理技能的工具",
+    "desc_en": "Helps users discover and install agent skills.",
+    "metric_zh": "本周 4,900,000 次安装",
+    "metric_en": "4,900,000 installs this week"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "AI游戏开发代理工具",
+    "desc_en": "AI game agent for Unity and Unreal across 20+ coding agents.",
+    "metric_zh": "7,536 星",
+    "metric_en": "7,536 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频视觉风格",
+    "desc_en": "Recreates viral YouTube 3D and animation styles in Three.js and Canvas.",
+    "metric_zh": "5,743 星",
+    "metric_en": "5,743 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "面向AI代理的浏览器自动化命令行工具",
+    "desc_en": "Browser automation CLI for AI agents to navigate, fill forms, and click.",
+    "metric_zh": "本周 2,200,000 次安装",
+    "metric_en": "2,200,000 installs this week"
+   },
+   {
+    "name": "sidharthrajaram/walle",
+    "repo": "",
+    "url": "https://github.com/sidharthrajaram/walle",
+    "lang": "Swift",
+    "desc_zh": "清理编码代理残留的本地工具",
+    "desc_en": "Local utility and menu bar extension that cleans up after coding agents.",
+    "metric_zh": "656 星",
+    "metric_en": "656 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 292,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 49,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
