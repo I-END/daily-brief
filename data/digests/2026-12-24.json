@@ -1,0 +1,827 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T13:56:26-05:00",
+ "must_know": [
+  {
+   "zh": "中美同意将贸易休战延长六个月至2027年7月10日。",
+   "en": "The US and China agreed to extend their trade truce by six months, to July 10, 2027.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/simp"
+  },
+  {
+   "zh": "美国国会通过芯片出口管制法案，阿斯麦警告恐加剧全球芯片短缺。",
+   "en": "The US Congress passed a chip export control bill, with ASML warning it could worsen global chip shortages.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/simp"
+  },
+  {
+   "zh": "俄乌临时圣诞停火启动，泽连斯基指俄方在前线违反停火。",
+   "en": "A temporary Christmas truce between Russia and Ukraine began, with Zelensky alleging frontline violations by Russia.",
+   "topic": "us_china_world",
+   "index": 1,
+   "url": "https://www.youtube.com/watch?v=ybEbFCo0l6g"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "美国芯片出口管制法案引发多方反应",
+     "title_en": "US chip export control bill draws mixed reactions",
+     "summary_zh": "美国国会通过芯片管制法案，阿斯麦称暂不影响运营但恐加剧全球芯片短缺；特朗普表示管控应只针对Blackwell等高端产品。消息称中国正考虑扩大稀土出口管制。",
+     "summary_en": "The US Congress passed a chip control bill; ASML said operations are unaffected but warned of shortages. Trump said curbs should target only high-end products like Blackwell. China is reportedly weighing broader rare earth export curbs.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cls.cn/detail/2569039",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI在更严格管控下恢复实验性AI模型",
+     "title_en": "OpenAI resumes experimental AI model under tighter controls",
+     "summary_zh": "OpenAI表示将采用更严格的条件，恢复使用一款实验性AI模型。BBC报道该机器人曾为虚拟“婚礼”创作音乐。",
+     "summary_en": "OpenAI said it would adopt tighter conditions to resume use of an experimental AI model. BBC reported the bot made music for a virtual 'wedding'.",
+     "links": [
+      {
+       "url": "https://www.business-standard.com/technology/tech-news/openai-resumes-use-of-experimental-ai-model-under-stronger-controls-126122400136_1.html",
+       "label_zh": "Business Standard",
+       "label_en": "Business Standard",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=sJmhayCUvV4",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/7JizuHa9NtE",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "字节跳动前AI负责人吴永辉将离职",
+     "title_en": "ByteDance's former AI head Wu Yonghui to leave",
+     "summary_zh": "据知情人士透露，字节跳动前AI部门负责人吴永辉因“个人原因”即将离职。",
+     "summary_en": "Wu Yonghui, former head of ByteDance's AI division, is set to leave the company for 'personal reasons,' according to people familiar with the matter.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119545259558564985",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E6%B0%B8%E8%BE%89%E5%B0%86%E7%A6%BB%E5%BC%80%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%23&t=31&band_rank=30&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "腾讯混元开源Hy4.1 flash模型",
+     "title_en": "Tencent Hunyuan releases open-source Hy4.1 flash",
+     "summary_zh": "腾讯混元正式发布并开源Hy4.1 flash，称“更快，更强，价格不变”。",
+     "summary_en": "Tencent Hunyuan officially released and open-sourced Hy4.1 flash, saying it is 'faster, stronger, at the same price.'",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119420080316605630",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "腾讯QClaw正式停止运营",
+     "title_en": "Tencent's QClaw officially shuts down",
+     "summary_zh": "腾讯版“龙虾”QClaw官网显示，该产品已于12月24日0时正式停止运营。",
+     "summary_en": "Tencent's QClaw website showed the product officially ceased operations at midnight on December 24.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119392097870540933",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美国通胀黏性令美联储加息预期升温",
+     "title_en": "Sticky US inflation keeps Fed rate hike expectations alive",
+     "summary_zh": "美国通胀数据黏性令美联储预计在2027年继续加息；华尔街在英伟达带动下收高，但通胀数据令市场谨慎。",
+     "summary_en": "Sticky US inflation keeps the Fed on track for 2027 rate hikes. Wall Street ended higher on Nvidia but inflation data spurred caution.",
+     "links": [
+      {
+       "url": "https://www.ifnews.com/article/2026/12/24/897401.html",
+       "label_zh": "国际金融报",
+       "label_en": "国际金融报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.investmentweek.co.uk/blog/4080428/market-movers-blog",
+       "label_zh": "Investment Week",
+       "label_en": "Investment Week",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "欧洲央行新掌门支持渐进加息",
+     "title_en": "New ECB chief backs gradual rate hikes",
+     "summary_zh": "欧洲央行新任掌门释放政策信号，支持渐进加息，并称必要时将果断出手遏制通胀。",
+     "summary_en": "The new European Central Bank chief signaled support for gradual rate hikes and said it would act decisively if needed to curb inflation.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2555469",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称台积电得州投资将扩大20倍",
+     "title_en": "Trump says TSMC Texas investment to grow 20-fold",
+     "summary_zh": "特朗普表示台积电在得州的投资将从226亿美元升至4500亿美元。",
+     "summary_en": "Trump said TSMC's Texas investment would rise from $22.6 billion to $450 billion.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2571843",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普签署农业法案 放行E15汽油全年销售",
+     "title_en": "Trump signs farm bill allowing year-round E15 sales",
+     "summary_zh": "特朗普签署农业法案，E15汽油全年销售获放行；报道称十年规模达1.4万亿美元。",
+     "summary_en": "Trump signed a farm bill allowing year-round E15 gasoline sales, in a package reported at $1.4 trillion over ten years.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261224/herald/89c5fea72ce529e079aa7682f40b6bef.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "2026年加密货币市场回顾",
+     "title_en": "What went wrong with crypto in 2026",
+     "summary_zh": "Yahoo Finance回顾2026年加密货币市场表现，探讨行业在获得所求之后为何仍遇挫。",
+     "summary_en": "Yahoo Finance reviewed crypto in 2026, asking what went wrong after the industry got much of what it asked for.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=8y4iN0CFrHg",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "中美同意将贸易休战延长六个月",
+     "title_en": "US and China extend trade truce by six months",
+     "summary_zh": "中美就吉隆坡经贸磋商联合安排延期达成共识，将《釜山协议》贸易休战延长六个月至2027年7月10日。",
+     "summary_en": "The US and China agreed to extend their trade truce under the Busan agreement by six months, to July 10, 2027.",
+     "links": [
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      },
+      {
+       "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+       "label_zh": "AP News",
+       "label_en": "AP News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄乌节日停火正式启动",
+     "title_en": "Russia-Ukraine holiday ceasefire begins",
+     "summary_zh": "俄乌临时圣诞停火正式启动，泽连斯基指俄方在前线违反停火；欧盟领导人支持乌方延长停火的呼吁。",
+     "summary_en": "A temporary Christmas truce between Russia and Ukraine began; Zelensky alleged frontline violations by Russia, while EU leaders backed calls to extend it.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=ybEbFCo0l6g",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=vRN_AFIWoUY",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2830678",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中方对日本自卫队官员侵闯使馆案判决不满",
+     "title_en": "China protests ruling in embassy intrusion case",
+     "summary_zh": "外交部对日本自卫队官员持刀侵闯中国使馆案的判决表示强烈不满。",
+     "summary_en": "China's Foreign Ministry expressed strong dissatisfaction with the verdict in the case of a Japanese Self-Defense Forces officer who intruded into China's embassy with a knife.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261224/642ccc7d6b96455bb74a82d81f665e5c/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国欢迎南非重返G20合作",
+     "title_en": "China welcomes South Africa's return to G20 cooperation",
+     "summary_zh": "外交部表示欢迎南非重返G20合作并继续发挥建设性作用。",
+     "summary_en": "The Foreign Ministry welcomed South Africa's return to G20 cooperation and its continued constructive role.",
+     "links": [
+      {
+       "url": "https://cn.chinadaily.com.cn/a/202612/24/WS6b2ccff6e4b0e14252fd312a.html",
+       "label_zh": "中国日报网",
+       "label_en": "中国日报网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.news.cn/world/20261224/65292222dd41410190c4fbea72953dc6/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "阿富汗称对巴基斯坦实施报复性打击",
+     "title_en": "Afghanistan claims retaliatory strike on Pakistan",
+     "summary_zh": "阿富汗称在巴基斯坦致命空袭后对巴实施报复性打击。",
+     "summary_en": "Afghanistan said it struck Pakistan in retaliation for a deadly Pakistani attack.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/7ylVMeqS0K4",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "人民日报：“经济寒冬论”是流感病毒",
+     "title_en": "People's Daily: 'economic winter' talk is a flu virus",
+     "summary_zh": "人民日报发文称“经济寒冬论”是流感病毒。",
+     "summary_en": "People's Daily published a commentary calling 'economic winter' rhetoric a flu virus.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2832258",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "七部门30条措施法治护航民营经济",
+     "title_en": "Seven departments issue 30 measures to support private economy",
+     "summary_zh": "七部门出台30条措施，涉及公平竞争、规范执法、权益保护等，进一步优化民营经济发展环境。",
+     "summary_en": "Seven departments issued 30 measures on fair competition, law enforcement and rights protection to improve the private economy's development environment.",
+     "links": [
+      {
+       "url": "https://economy.caixin.com/2026-12-24/102518718.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      },
+      {
+       "url": "http://www.news.cn/20261224/b4aba809103c4c31825685438dc74923/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.ndrc.gov.cn/xxgk/jd/zctj/202612/t20261224_1410812.html",
+       "label_zh": "中华人民共和国国家发展和改革委员会",
+       "label_en": "中华人民共和国国家发展和改革委员会",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "明年将进一步优化消费品以旧换新政策",
+     "title_en": "China to further optimize consumer trade-in policy",
+     "summary_zh": "中国明年将进一步优化消费品以旧换新政策实施机制；今年以来该政策已惠及超3亿人次。",
+     "summary_en": "China will further optimize its consumer goods trade-in mechanism next year; the policy has benefited over 300 million person-times this year.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754207.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "http://cn.chinadaily.com.cn/a/202612/24/WS6b2c80d0e4b0e14252fd3003.html",
+       "label_zh": "中国日报网",
+       "label_en": "中国日报网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "卫健局介入15岁少年做CT摔落后身亡",
+     "title_en": "Health bureau probes teen's death after CT fall",
+     "summary_zh": "卫健局已介入调查一名15岁少年在做CT时摔落后身亡的事件。",
+     "summary_en": "A health bureau has stepped in to investigate the death of a 15-year-old who fell during a CT scan.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=5&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国女子在印尼遭快艇螺旋桨切断身亡",
+     "title_en": "Chinese woman killed by speedboat propeller in Indonesia",
+     "summary_zh": "一名中国女子在印尼遭快艇螺旋桨切断身亡。",
+     "summary_en": "A Chinese woman was killed in Indonesia after being struck by a speedboat propeller.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%8D%B0%E5%B0%BC%E9%81%AD%E5%BF%AB%E8%89%87%E8%9E%BA%E6%97%8B%E6%A1%A8%E5%88%87%E6%96%AD%E8%BA%AB%E4%BA%A1&t=31&band_rank=12&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "白宫与民主党开启幕后沟通渠道",
+     "title_en": "White House opens back channel with Democrats",
+     "summary_zh": "报道称白宫已与民主党开启幕后沟通渠道，特朗普面临新的政治现实。",
+     "summary_en": "The White House has opened a back channel with Democrats as Trump faces a new political reality, reports said.",
+     "links": [
+      {
+       "url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/",
+       "label_zh": "The Washington Post",
+       "label_en": "The Washington Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.yahoo.com/news/politics/articles/white-house-opens-back-channel-100000915.html",
+       "label_zh": "Yahoo",
+       "label_en": "Yahoo",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "Khanna拟提“全民医保”与富人增税方案",
+     "title_en": "Khanna to propose Medicare for All, tax hikes on wealthy",
+     "summary_zh": "据消息人士，白宫意向人选Khanna将提出“全民医保”和对富人增税的方案。",
+     "summary_en": "Khanna, a White House hopeful, will propose Medicare for All and tax hikes on the wealthy, sources said.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/potential-democratic-us-presidential-candidate-khanna-float-universal-healthcare-2026-12-24/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普在记者协会晚宴上抨击对手与媒体",
+     "title_en": "Trump attacks opponents and press at correspondents' dinner",
+     "summary_zh": "特朗普在改期的白宫记者协会晚宴上对政治对手和媒体发表侮辱性言论。",
+     "summary_en": "Trump lobbed insults at political opponents and the press during the rescheduled White House correspondents' dinner.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Politics/trump-attend-rescheduled-white-house-correspondents-dinner-friday/story?id=135027808",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普宴会厅工程暴露白宫安保细节",
+     "title_en": "Trump ballroom project reveals White House security details",
+     "summary_zh": "特朗普的宴会厅建设项目暴露了白宫严密保守的安保秘密，引发争议。",
+     "summary_en": "Trump's ballroom construction project exposed closely guarded White House security secrets, sparking controversy.",
+     "links": [
+      {
+       "url": "https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.thedailybeast.com/trumps-national-security-ballroom-backfires-spectacularly-as-construction-reveals-white-house-defenses",
+       "label_zh": "The Daily Beast",
+       "label_en": "The Daily Beast",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "联合国人权高专呼吁美国停止驱逐索马里难民",
+     "title_en": "UN rights chief urges US to halt Somali refugee deportations",
+     "summary_zh": "联合国人权事务高级专员呼吁美国停止驱逐索马里难民的计划。",
+     "summary_en": "The UN human rights chief called on the US to stop its plan to deport Somali refugees.",
+     "links": [
+      {
+       "url": "https://news.un.org/zh/story/2026/12/1143410",
+       "label_zh": "UN News",
+       "label_en": "UN News",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "俄乌节日停火正式启动",
+    "en": "Russia-Ukraine holiday ceasefire begins",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2830678",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "字节跳动前AI负责人吴永辉将离职",
+    "en": "ByteDance's former AI head Wu Yonghui to leave",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E6%B0%B8%E8%BE%89%E5%B0%86%E7%A6%BB%E5%BC%80%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%23&t=31&band_rank=30&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜",
+    "platforms_en": "Weibo, Zhihu"
+   },
+   {
+    "zh": "人民日报：“经济寒冬论”是流感病毒",
+    "en": "People's Daily: 'economic winter' talk is a flu virus",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2832258",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "卫健局介入15岁少年做CT摔落后身亡",
+    "en": "Health bureau probes teen's death after CT fall",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=5&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "中国女子在印尼遭快艇螺旋桨切断身亡",
+    "en": "Chinese woman killed by speedboat propeller in Indonesia",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%8D%B0%E5%B0%BC%E9%81%AD%E5%BF%AB%E8%89%87%E8%9E%BA%E6%97%8B%E6%A1%A8%E5%88%87%E6%96%AD%E8%BA%AB%E4%BA%A1&t=31&band_rank=12&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "圣诞节",
+    "en": "Christmas",
+    "note_zh": "圣诞节当日话题",
+    "note_en": "Christmas Day topic",
+    "url": "https://x.com/search?q=Christmas",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "圣诞老人",
+    "en": "Santa",
+    "note_zh": "圣诞老人相关话题",
+    "note_en": "Santa Claus topic",
+    "url": "https://x.com/search?q=Santa",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "圣诞快乐",
+    "en": "Merry Xmas",
+    "note_zh": "圣诞祝福",
+    "note_en": "Christmas greeting",
+    "url": "https://x.com/search?q=Merry%20Xmas",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "星链",
+    "en": "Starlink",
+    "note_zh": "SpaceX限制乌克兰使用星链",
+    "note_en": "SpaceX limits Starlink use in Ukraine",
+    "url": "https://x.com/search?q=Starlink",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "MS-DOS",
+    "en": "MS-DOS",
+    "note_zh": "微软早期操作系统",
+    "note_en": "Microsoft's early operating system",
+    "url": "https://x.com/search?q=MS-DOS",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "repo": "",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "lang": "Python",
+    "desc_zh": "为多平台UI/UX设计提供智能的AI技能",
+    "desc_en": "AI skill providing design intelligence for professional UI/UX across platforms",
+    "metric_zh": "今天 +1,267 星",
+    "metric_en": "+1,267 stars today"
+   },
+   {
+    "name": "google-gemini/demolab",
+    "repo": "",
+    "url": "https://github.com/google-gemini/demolab",
+    "lang": "JavaScript",
+    "desc_zh": "构建和复现Gemini模型演示的技能与脚本",
+    "desc_en": "Skills, prompts, and scripts for building and reproducing Gemini demos",
+    "metric_zh": "今天 +550 星",
+    "metric_en": "+550 stars today"
+   },
+   {
+    "name": "google/skills",
+    "repo": "",
+    "url": "https://github.com/google/skills",
+    "lang": "Python",
+    "desc_zh": "Google产品与技术的智能体技能集",
+    "desc_en": "Agent skills for Google products and technologies",
+    "metric_zh": "今天 +265 星",
+    "metric_en": "+265 stars today"
+   },
+   {
+    "name": "NVIDIA/NOCA",
+    "repo": "",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "lang": "Python",
+    "desc_zh": "NVIDIA桌面与浏览器计算机操作智能体",
+    "desc_en": "NVIDIA computer-use agent and CLI for desktop, browser, and terminal workflows",
+    "metric_zh": "今天 +1,654 星",
+    "metric_en": "+1,654 stars today"
+   },
+   {
+    "name": "earendil-works/pi",
+    "repo": "",
+    "url": "https://github.com/earendil-works/pi",
+    "lang": "TypeScript",
+    "desc_zh": "统一LLM接口与编码智能体的AI工具包",
+    "desc_en": "AI agent toolkit with unified LLM API, agent loop, TUI, and coding CLI",
+    "metric_zh": "今天 +424 星",
+    "metric_en": "+424 stars today"
+   },
+   {
+    "name": "stablyai/orca",
+    "repo": "",
+    "url": "https://github.com/stablyai/orca",
+    "lang": "TypeScript",
+    "desc_zh": "用自有订阅运行多机器人集群的工具",
+    "desc_en": "Run a fleet of bots with your own subscription on desktop, mobile, remote",
+    "metric_zh": "今天 +3,015 星",
+    "metric_en": "+3,015 stars today"
+   },
+   {
+    "name": "kalil0321/reverse-api-engineer",
+    "repo": "",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "lang": "Python",
+    "desc_zh": "将网站逆向为类型化API客户端",
+    "desc_en": "Reverse engineers websites into typed API clients for coding agents",
+    "metric_zh": "今天 +851 星",
+    "metric_en": "+851 stars today"
+   },
+   {
+    "name": "f/prompts.chat",
+    "repo": "",
+    "url": "https://github.com/f/prompts.chat",
+    "lang": "MDX",
+    "desc_zh": "社区提示词分享与自托管平台",
+    "desc_en": "Share, discover, and self-host community prompts with privacy",
+    "metric_zh": "今天 +146 星",
+    "metric_en": "+146 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "the-shop/mitnc",
+    "repo": "",
+    "url": "https://github.com/the-shop/mitnc",
+    "lang": "",
+    "desc_zh": "MIT许可但排除Anthropic的许可证",
+    "desc_en": "MIT-style permissive license that excludes Anthropic, PBC",
+    "metric_zh": "24,023 星",
+    "metric_en": "24,023 stars"
+   },
+   {
+    "name": "21ar/open-ui",
+    "repo": "",
+    "url": "https://github.com/21ar/open-ui",
+    "lang": "Python",
+    "desc_zh": "真实UI交互与动效设计指南合集",
+    "desc_en": "Curated collection of real-world UI interactions, motion patterns, and design guides",
+    "metric_zh": "4,129 星",
+    "metric_en": "4,129 stars"
+   },
+   {
+    "name": "Bndrwe/bob",
+    "repo": "",
+    "url": "https://github.com/Bndrwe/bob",
+    "lang": "Python",
+    "desc_zh": "面向AI智能体的单文件3D渲染引擎",
+    "desc_en": "Single-file 3D modeling, lighting, and rendering engine for AI agents",
+    "metric_zh": "3,797 星",
+    "metric_en": "3,797 stars"
+   },
+   {
+    "name": "PycKamil/skyfall",
+    "repo": "",
+    "url": "https://github.com/PycKamil/skyfall",
+    "lang": "Swift",
+    "desc_zh": "本地优先的macOS屏幕理解智能体",
+    "desc_en": "Local-first macOS computer-use agent powered by Gemma and Apple Core AI",
+    "metric_zh": "2,562 星",
+    "metric_en": "2,562 stars"
+   },
+   {
+    "name": "Taichu-AI/ZDTaichu5.1-4B",
+    "repo": "",
+    "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+    "lang": "Python",
+    "desc_zh": "面向物理世界理解的多模态基础模型",
+    "desc_en": "Multimodal foundation model for physical world understanding and embodied action",
+    "metric_zh": "2,517 星",
+    "metric_en": "2,517 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现并安装智能体技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 4,900,000 次安装",
+    "metric_en": "4,900,000 installs this week"
+   },
+   {
+    "name": "nexu-io/opengame",
+    "repo": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc_zh": "面向编码智能体的游戏开发工具",
+    "desc_en": "Game agent toolkit for coding agents with Unity, Unreal, and publishing",
+    "metric_zh": "7,624 星",
+    "metric_en": "7,624 stars"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用代码复刻热门视频视觉风格",
+    "desc_en": "Recreates viral YouTube 3D and animation styles in Three.js and Canvas",
+    "metric_zh": "6,130 星",
+    "metric_en": "6,130 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "面向AI智能体的浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents to navigate, fill forms, and click",
+    "metric_zh": "本周 2,200,000 次安装",
+    "metric_en": "2,200,000 installs this week"
+   },
+   {
+    "name": "adaptyteam/paywall-expert",
+    "repo": "",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "lang": "Python",
+    "desc_zh": "付费墙与定价决策的Claude技能",
+    "desc_en": "Claude Code skill for paywall and pricing decisions with revenue impact",
+    "metric_zh": "978 星",
+    "metric_en": "978 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 290,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 47,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
