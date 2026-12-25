@@ -1,0 +1,729 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T09:53:57-05:00",
+ "must_know": [
+  {
+   "zh": "俄乌互指对方违反圣诞停火规定。",
+   "en": "Russia and Ukraine accuse each other of violating the Christmas ceasefire.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.youtube.com/shorts/pM-n9jTLhAw"
+  },
+  {
+   "zh": "特朗普表示将签署收紧芯片出口管制的法案，中国外交部作出回应。",
+   "en": "Trump says he will sign a bill tightening chip export controls, and China's foreign ministry responded.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.youtube.com/shorts/WvESmeTxsHs"
+  },
+  {
+   "zh": "中国央行表示将完善资本市场稳市机制。",
+   "en": "China's central bank said it will improve the capital market stabilization mechanism.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://www.douyin.com/hot/2834703"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "特朗普将签芯片出口管制法案",
+     "title_en": "Trump to sign chip export control bill",
+     "summary_zh": "特朗普表示将签署收紧芯片出口管制的法案，中国外交部对此作出回应。",
+     "summary_en": "President Trump indicates he will sign a bill tightening chip export controls; China's foreign ministry responded.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/WvESmeTxsHs",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=MjfxvXNzsLc",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2834166",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Anthropic被曝焚书训练AI",
+     "title_en": "Anthropic reportedly burns books to train AI",
+     "summary_zh": "Anthropic被曝在东亚收购超850吨图书，扫描后焚毁用于AI训练。",
+     "summary_en": "Anthropic reportedly bought over 850 tonnes of books in East Asia, scanned them and burned them for AI training.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119802131851101542",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "SK海力士承诺100亿美元AI基金",
+     "title_en": "SK Hynix commits $10B to AI fund",
+     "summary_zh": "SK海力士承诺向一只外部基金投入100亿美元，外界对2028年的疑问增加。",
+     "summary_en": "SK Hynix is committing $10 billion to an outside fund as questions grow over 2028.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=yki9mVN9xSs",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "苹果AI版Siri或2027年推出",
+     "title_en": "Apple's agentic Siri AI may arrive in 2027",
+     "summary_zh": "报道讨论苹果能否在2027年底前推出具备代理能力的Siri AI。",
+     "summary_en": "A report asks whether Apple can roll out an AI agent before the end of 2027.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/qhDEjm2mWAc",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "DeepSeek新模型与中国大模型优势",
+     "title_en": "DeepSeek's new AI and China's model edge",
+     "summary_zh": "DeepSeek发布新AI模型引发关注；知乎讨论中国大模型除价格外的核心竞争优势。",
+     "summary_en": "DeepSeek's new AI draws attention, while Zhihu discusses Chinese models' advantages beyond low prices.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+       "label_zh": "YouTube · Two Minute Papers",
+       "label_en": "YouTube · Two Minute Papers",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2119361979605439731",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "央行：完善资本市场稳市机制",
+     "title_en": "PBOC vows to improve market stabilization",
+     "summary_zh": "央行表示将完善资本市场稳市机制，并就股市发声。",
+     "summary_en": "China's central bank said it will improve the capital market stabilization mechanism and commented on the stock market.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2834703",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A1%8C%E5%B0%B1%E8%82%A1%E5%B8%82%E5%8F%91%E5%A3%B0%23&t=31&band_rank=27&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "标普500连续两周上涨",
+     "title_en": "S&P 500 posts back-to-back weekly gains",
+     "summary_zh": "美股收高，标普500指数自9月以来首次连续两周上涨。",
+     "summary_en": "US stocks closed higher, with the S&P 500 posting its first back-to-back winning weeks since September.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=gzBn5HX9-4I",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "京东2026年终奖计划曝光",
+     "title_en": "JD.com 2026 bonus plan reported",
+     "summary_zh": "网传京东发布2026年年终奖计划，采销全年平均26薪，约90%员工可拿全薪及以上。",
+     "summary_en": "A reported JD.com 2026 bonus plan says procurement and sales staff average 26 months' pay, with about 90% getting full pay or more.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119751514507964566",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "节日消费激增与慈善捐赠",
+     "title_en": "Holiday spending surges, giving back",
+     "summary_zh": "报道关注节日消费激增以及慈善家麦肯齐·斯科特的捐赠。",
+     "summary_en": "Coverage highlights surging holiday spending and philanthropist Mackenzie Scott's giving.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=LWmJj5miewE",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "俄乌互指违反停火规定",
+     "title_en": "Russia, Ukraine trade ceasefire violations",
+     "summary_zh": "俄乌互指对方违反停火规定；此前双方开始为期数日的圣诞停火。",
+     "summary_en": "Russia and Ukraine accuse each other of violating a temporary Christmas ceasefire that began earlier.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/pM-n9jTLhAw",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=frfNuRf-Oe8",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=6nSNI0Ydeos",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "古巴人在美国压力下过圣诞",
+     "title_en": "Cubans face anxious Christmas amid US pressure",
+     "summary_zh": "古巴面临美国日益增加的军事行动威胁，民众在焦虑中度过圣诞。",
+     "summary_en": "Cuba faces mounting US threats of military action as its people mark an anxious Christmas.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/rpo0oj26hEQ",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "刚果（金）金沙萨洪灾致115死",
+     "title_en": "Flash floods kill at least 115 in Kinshasa",
+     "summary_zh": "刚果（金）首都金沙萨发生山洪，至少115人死亡。",
+     "summary_en": "Flash floods in Kinshasa, capital of DR Congo, have killed at least 115 people.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/tJ8wLv65Lxg",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "孟加拉罗兴亚难民营火灾",
+     "title_en": "Fire destroys Rohingya camp shelters",
+     "summary_zh": "孟加拉国一处罗兴亚难民营发生火灾，摧毁大量住所。",
+     "summary_en": "A fire tore through a Rohingya refugee camp in Bangladesh, destroying shelters.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/djbijN4KA2g",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "以色列警方驱散反政府抗议",
+     "title_en": "Israeli police disperse Jerusalem protest",
+     "summary_zh": "以色列警方在耶路撒冷使用水炮和骑警驱散反政府抗议。",
+     "summary_en": "Israeli police used a water cannon and mounted officers to disperse an anti-government protest in Jerusalem.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=t5w7fp8YTCc",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "深圳警方通报华为女员工坠亡",
+     "title_en": "Shenzhen police report Huawei employee's fall death",
+     "summary_zh": "深圳警方通报一名22岁女子许某某高坠死亡，相关情况引发关注。",
+     "summary_en": "Shenzhen police reported the fall death of a 22-year-old woman surnamed Xu, drawing public attention.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2835046",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A522%E5%B2%81%E5%A5%B3%E5%AD%90%E8%AE%B8%E6%9F%90%E6%9F%90%E9%AB%98%E5%9D%A0%E6%AD%BB%E4%BA%A1%23&t=31&band_rank=6&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "人民日报评上海打车新规",
+     "title_en": "People's Daily comments on Shanghai taxi rules",
+     "summary_zh": "人民日报就上海打车新规发表评论。",
+     "summary_en": "People's Daily published commentary on Shanghai's new taxi-hailing regulations.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "北京移动将关闭境外来电短信",
+     "title_en": "Beijing Mobile to block overseas calls, texts",
+     "summary_zh": "北京移动将关闭境外来电和短信功能。",
+     "summary_en": "Beijing Mobile will shut off incoming overseas calls and text messages.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%E5%8C%97%E4%BA%AC%E7%A7%BB%E5%8A%A8%E5%B0%86%E5%85%B3%E9%97%AD%E5%A2%83%E5%A4%96%E6%9D%A5%E7%94%B5%E7%9F%AD%E4%BF%A1&t=31&band_rank=15&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "承德匿名举报信息被泄露",
+     "title_en": "Anonymous tipster's identity leaked in Chengde",
+     "summary_zh": "河北承德网友匿名举报学校后，个人信息被泄露至被举报单位。",
+     "summary_en": "An anonymous tipster in Chengde, Hebei, had personal information leaked to the school they reported.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119444355740128850",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "江西村支书被举报婚内出轨",
+     "title_en": "Jiangxi village chief accused of affair",
+     "summary_zh": "江西高安一村支书被情人举报婚内出轨并生育三胞胎，当地已开展联合调查。",
+     "summary_en": "A village party chief in Gao'an, Jiangxi, was reported by a lover for an affair and triplets; local authorities opened a joint investigation.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119696585475094216",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "达美航空客机滑出滑行道",
+     "title_en": "Delta plane slides off Minneapolis taxiway",
+     "summary_zh": "一架达美航空客机在明尼阿波利斯机场滑出滑行道，导致航班受影响。",
+     "summary_en": "A Delta Air Lines plane went off the taxiway at Minneapolis airport, disrupting flights.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/_MkaqZjmbAM",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普圣诞前夕与军人通话",
+     "title_en": "Trump speaks with troops on Christmas Eve",
+     "summary_zh": "特朗普在圣诞前夕与军人进行通话。",
+     "summary_en": "President Trump spoke with members of the military on a Christmas Eve call.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=dnUBp3i-Xrc",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "二战如何改变美国国际地位",
+     "title_en": "How WWII changed America's world standing",
+     "summary_zh": "PBS节目回顾二战如何促使美国不情愿地走上世界领导角色。",
+     "summary_en": "PBS examines how WWII pushed the United States reluctantly into a global leadership role.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/YJTvoXBx-24",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "特朗普将签芯片出口管制法案",
+    "en": "Trump to sign chip export control bill",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2834166",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "央行就股市发声",
+    "en": "PBOC comments on stock market",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2834703",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "深圳警方通报华为女员工坠亡",
+    "en": "Shenzhen police report Huawei employee's fall death",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2835046",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "俄乌互指违反停火规定",
+    "en": "Russia, Ukraine trade ceasefire violation claims",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2833762",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "人民日报评上海打车新规",
+    "en": "People's Daily comments on Shanghai taxi rules",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "圣诞快乐",
+    "en": "Merry Christmas",
+    "note_zh": "圣诞节祝福",
+    "note_en": "Christmas greeting",
+    "url": "https://x.com/search?q=Merry%20Christmas",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "耶稣生日快乐",
+    "en": "Happy Birthday Jesus",
+    "note_zh": "圣诞节宗教祝福",
+    "note_en": "Religious Christmas greeting",
+    "url": "https://x.com/search?q=Happy%20Birthday%20Jesus",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "圣诞快乐",
+    "en": "Merry Xmas",
+    "note_zh": "圣诞节祝福",
+    "note_en": "Christmas greeting",
+    "url": "https://x.com/search?q=Merry%20Xmas",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "哈利·波特",
+    "en": "Harry Potter",
+    "note_zh": "剧版哈利·波特引发讨论",
+    "note_en": "Discussion of the Harry Potter TV series",
+    "url": "https://x.com/search?q=Harry%20Potter",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "圣诞快乐（西语）",
+    "en": "Feliz Navidad",
+    "note_zh": "西班牙语圣诞祝福",
+    "note_en": "Spanish Christmas greeting",
+    "url": "https://x.com/search?q=Feliz%20Navidad",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "ccch1mneyyy/dsh-Go",
+    "repo": "",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "lang": "Dart",
+    "desc_zh": "手机上运行或远程控制电脑的AI代理工具",
+    "desc_en": "Run AI agents on your phone or remotely control your computer",
+    "metric_zh": "今天 +2,386 星",
+    "metric_en": "+2,386 stars today"
+   },
+   {
+    "name": "google-gemini/demolab",
+    "repo": "",
+    "url": "https://github.com/google-gemini/demolab",
+    "lang": "JavaScript",
+    "desc_zh": "构建和复现Gemini模型演示的技能与脚本",
+    "desc_en": "Skills, prompts, and scripts to build and reproduce Gemini demos",
+    "metric_zh": "今天 +882 星",
+    "metric_en": "+882 stars today"
+   },
+   {
+    "name": "alibaba/open-code-review",
+    "repo": "",
+    "url": "https://github.com/alibaba/open-code-review",
+    "lang": "Go",
+    "desc_zh": "混合架构代码审查工具，支持行级评论",
+    "desc_en": "Hybrid code review tool with line-level comments and rulesets",
+    "metric_zh": "今天 +455 星",
+    "metric_en": "+455 stars today"
+   },
+   {
+    "name": "mlflow/mlflow",
+    "repo": "",
+    "url": "https://github.com/mlflow/mlflow",
+    "lang": "Python",
+    "desc_zh": "开源AI工程平台，用于调试评估和监控模型",
+    "desc_en": "Open source platform to debug, evaluate, and monitor AI apps",
+    "metric_zh": "今天 +95 星",
+    "metric_en": "+95 stars today"
+   },
+   {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "repo": "",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "lang": "Python",
+    "desc_zh": "提供多平台UI/UX设计智能的AI技能",
+    "desc_en": "AI skill providing UI/UX design intelligence across platforms",
+    "metric_zh": "今天 +1,963 星",
+    "metric_en": "+1,963 stars today"
+   },
+   {
+    "name": "kalil0321/reverse-api-engineer",
+    "repo": "",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "lang": "Python",
+    "desc_zh": "将网站逆向为带类型的API客户端",
+    "desc_en": "Reverse engineers websites into typed API clients",
+    "metric_zh": "今天 +1,522 星",
+    "metric_en": "+1,522 stars today"
+   },
+   {
+    "name": "Gamer92000/echo-dot-assist",
+    "repo": "",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "lang": "C",
+    "desc_zh": "把Echo音箱变成本地Home Assistant语音卫星",
+    "desc_en": "Turns Amazon Echo devices into local Home Assistant voice satellites",
+    "metric_zh": "今天 +308 星",
+    "metric_en": "+308 stars today"
+   },
+   {
+    "name": "ccch1mneyyy/dsh-TUI",
+    "repo": "",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "lang": "TypeScript",
+    "desc_zh": "DSH高性能终端界面插件，含像素鲸鱼",
+    "desc_en": "High-performance TUI plugin for DSH with pixel whale",
+    "metric_zh": "今天 +55 星",
+    "metric_en": "+55 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "the-shop/mitnc",
+    "repo": "",
+    "url": "https://github.com/the-shop/mitnc",
+    "lang": "",
+    "desc_zh": "MIT许可，但禁止Anthropic使用",
+    "desc_en": "MIT-style license that excludes Anthropic, PBC",
+    "metric_zh": "24,584 星",
+    "metric_en": "24,584 stars"
+   },
+   {
+    "name": "21ar/open-ui",
+    "repo": "",
+    "url": "https://github.com/21ar/open-ui",
+    "lang": "Python",
+    "desc_zh": "真实UI交互与动效设计指南合集",
+    "desc_en": "Curated collection of UI interactions, motion patterns, and design guides",
+    "metric_zh": "4,483 星",
+    "metric_en": "4,483 stars"
+   },
+   {
+    "name": "yetone/alma",
+    "repo": "",
+    "url": "https://github.com/yetone/alma",
+    "lang": "Go",
+    "desc_zh": "AI代理运行框架及跨平台图形客户端",
+    "desc_en": "AI agent harness and cross-platform GUI client",
+    "metric_zh": "4,020 星",
+    "metric_en": "4,020 stars"
+   },
+   {
+    "name": "PycKamil/skyfall",
+    "repo": "",
+    "url": "https://github.com/PycKamil/skyfall",
+    "lang": "Swift",
+    "desc_zh": "本地运行的macOS屏幕理解与操作代理",
+    "desc_en": "Local-first macOS agent that understands your screen and proposes actions",
+    "metric_zh": "2,847 星",
+    "metric_en": "2,847 stars"
+   },
+   {
+    "name": "cvhris144/uncensored-ai-photo-video-generators",
+    "repo": "",
+    "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+    "lang": "",
+    "desc_zh": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+    "desc_en": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+    "metric_zh": "2,407 星",
+    "metric_en": "2,407 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现和安装代理技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 4,900,000 次安装",
+    "metric_en": "4,900,000 installs this week"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频视觉风格",
+    "desc_en": "Recreates viral YouTube visual styles in Three.js and Canvas",
+    "metric_zh": "6,346 星",
+    "metric_en": "6,346 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI代理使用的浏览器自动化命令行工具",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 2,300,000 次安装",
+    "metric_en": "2,300,000 installs this week"
+   },
+   {
+    "name": "Misakago/langcore-live2d-studio",
+    "repo": "",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc_zh": "开源WebGL2动画与面捕工作台",
+    "desc_en": "Open source WebGL2 animation and face capture studio",
+    "metric_zh": "4,057 星",
+    "metric_en": "4,057 stars"
+   },
+   {
+    "name": "adaptyteam/paywall-expert",
+    "repo": "",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "lang": "Python",
+    "desc_zh": "付费墙与定价决策的Claude Code技能",
+    "desc_en": "Claude Code skill for paywall and pricing decisions",
+    "metric_zh": "1,180 星",
+    "metric_en": "1,180 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 176,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 46,
+   "news:ai_tech:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:ai_tech:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:finance:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:finance:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:us_china_world:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:us_china_world:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:china:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:china:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:us:zh": "error: HTTP 503 for https://news.google.com/rss/search",
+   "news:us:en": "error: HTTP 503 for https://news.google.com/rss/search",
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [
+   "Google News"
+  ],
+  "failed_en": [
+   "Google News"
+  ]
+ }
+}
