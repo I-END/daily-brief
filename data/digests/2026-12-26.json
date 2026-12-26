@@ -1,0 +1,839 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T09:20:12-05:00",
+ "must_know": [
+  {
+   "zh": "特朗普表示将签署芯片出口管制法案，中国警告将坚决反制。",
+   "en": "Trump said he will sign a chip export control bill, and China warned of firm countermeasures.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%B9%E5%8F%A3%E7%A7%B0%E5%B0%86%E7%AD%BE%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94%E5%BF%85%E5%B0%86%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6/a-80295500"
+  },
+  {
+   "zh": "中美同意将贸易休战延长六个月。",
+   "en": "The US and China agreed to extend their trade truce for six months.",
+   "topic": "us_china_world",
+   "index": 1,
+   "url": "https://www.hepingribao.id/home/2026/12/26/%E4%B8%AD%E7%BE%8E%E5%90%8C%E6%84%8F%E5%B0%86%E8%B4%B8%E6%98%93%E6%88%98%E5%81%9C%E7%81%AB%E6%9C%9F%E9%99%90%E5%BB%B6%E9%95%BF%E5%85%AD%E4%B8%AA%E6%9C%88/"
+  },
+  {
+   "zh": "俄乌圣诞停火结束后，基辅遭俄罗斯导弹袭击，至少1人死亡、13人受伤。",
+   "en": "After the Christmas ceasefire ended, Russia struck Kyiv, killing at least one and injuring 13.",
+   "topic": "us_china_world",
+   "index": 2,
+   "url": "https://www.youtube.com/shorts/NF-q0b2tvMg"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "美拟签芯片出口管制法案 中方警告反制",
+     "title_en": "US chip export control bill draws China warning",
+     "summary_zh": "特朗普表示将签署芯片出口管制法案，中国外交部敦促美方不得推动法案落地，否则将坚决反制。美国国会已通过《出口管制现代化法案》，重构对华芯片与AI模型出口管制。",
+     "summary_en": "Trump said he will sign a chip export control bill; China's Foreign Ministry urged the US not to enact it and warned of firm countermeasures. Congress passed the Export Control Modernization Act, reshaping controls on chip and AI model exports to China.",
+     "links": [
+      {
+       "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%B9%E5%8F%A3%E7%A7%B0%E5%B0%86%E7%AD%BE%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94%E5%BF%85%E5%B0%86%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6/a-80295500",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.forbesmiddleeast.com/industry/economy/china-us-tech-tensions-escalate-over-new-semiconductor-export-restrictions",
+       "label_zh": "Forbes Middle East",
+       "label_en": "Forbes Middle East",
+       "side": "us"
+      },
+      {
+       "url": "https://www.voachinese.com/a/trump-says-he-will-sign-si-chip-restrictions-as-china-threatens-retaliation-20261225/8240115.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "DeepSeek评测得分被指大量假阳性",
+     "title_en": "DeepSeek benchmark score questioned over false positives",
+     "summary_zh": "独立验证发现DeepSeek V4.1 Flash在DeepSWE 1.1评测中80分有50分为假阳性，修正后得分不足GPT一半。",
+     "summary_en": "An independent verification found 50 of DeepSeek V4.1 Flash's 80 points on DeepSWE 1.1 were false positives, leaving it scoring less than half of GPT after correction.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119826990555517875",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美AI公司东亚收书超850吨训练大模型",
+     "title_en": "US AI firms buy 850 tons of books in East Asia",
+     "summary_zh": "为训练大模型，美国AI公司盯上实体书，在东亚收书超850吨，扫描后全部销毁。",
+     "summary_en": "To train large models, US AI companies have bought over 850 tons of physical books in East Asia, scanning them and then destroying them all.",
+     "links": [
+      {
+       "url": "https://focus.scol.com.cn/zgsz/202612/83381987.html",
+       "label_zh": "四川在线",
+       "label_en": "四川在线",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=AI%E5%85%AC%E5%8F%B8%E6%BB%A1%E4%B8%96%E7%95%8C%E6%8A%A2%E8%B4%AD%E4%BA%8C%E6%89%8B%E4%B9%A6",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "存储芯片价格暴涨300%",
+     "title_en": "Memory chip prices surge 300% on AI demand",
+     "summary_zh": "AI需求推动存储芯片价格暴涨300%。",
+     "summary_en": "AI demand has driven memory chip prices up 300%.",
+     "links": [
+      {
+       "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b2f24bee4b0e42f8f04a031",
+       "label_zh": "北京日报",
+       "label_en": "北京日报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI推出ChatGPT语音控制功能",
+     "title_en": "OpenAI rolls out voice-controlled ChatGPT feature",
+     "summary_zh": "OpenAI正在推出新的ChatGPT功能，允许用户通过语音控制；有评论称GPT 6.3 Astra越来越难控制。",
+     "summary_en": "OpenAI is rolling out a new ChatGPT feature letting users control it by voice; commentary says GPT 6.3 Astra is getting harder to control.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/2eCs-fs4nVE",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+       "label_zh": "YouTube · Two Minute Papers",
+       "label_en": "YouTube · Two Minute Papers",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "中美同意将贸易休战延长六个月",
+     "title_en": "US and China extend trade truce by six months",
+     "summary_zh": "中美同意将贸易战停火期限延长六个月，稀土供应仍与中国许可证挂钩。",
+     "summary_en": "The US and China agreed to extend their trade truce for six months, with rare earth supply still tied to Chinese licenses.",
+     "links": [
+      {
+       "url": "https://www.hepingribao.id/home/2026/12/26/%E4%B8%AD%E7%BE%8E%E5%90%8C%E6%84%8F%E5%B0%86%E8%B4%B8%E6%98%93%E6%88%98%E5%81%9C%E7%81%AB%E6%9C%9F%E9%99%90%E5%BB%B6%E9%95%BF%E5%85%AD%E4%B8%AA%E6%9C%88/",
+       "label_zh": "和平日报",
+       "label_en": "和平日报",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2JhaXZmT3pTZExRWkxvUV9ieU9memtNSUtSMGwtbE9wazdKdHFoVW5UYTV3X2VHRXlVMGRZTnRqSVNXanpvMzN3VVdVX1dGNnNmdTFrWDhTckJSTnBfdU9kNGQtWFlTUGxWVHNzbXpKQU9KNk1MLVlGbjY1VlMzcWtjSQ?oc=5",
+       "label_zh": "Barron's",
+       "label_en": "Barron's",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cruxinvestor.com/posts/us-china-truce-extension-leaves-rare-earth-supply-tied-to-chinese-licenses",
+       "label_zh": "Crux Investor",
+       "label_en": "Crux Investor",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "央行与财政部定调货币政策财政政策",
+     "title_en": "China central bank, finance ministry set policy tone",
+     "summary_zh": "央行货币政策委员会四季度例会提出完善资本市场稳市机制、提供充足流动性保障；证监会与央行、国资委等交流，加力发挥“国家队”稳市作用。",
+     "summary_en": "The PBOC's monetary policy committee called for improving market-stabilization mechanisms and ensuring ample liquidity; regulators discussed strengthening the 'national team' role in stabilizing markets.",
+     "links": [
+      {
+       "url": "https://weekly.caixin.com/2026-12-26/102519164.html",
+       "label_zh": "财新周刊",
+       "label_en": "财新周刊",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.cls.cn/detail/2560796",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      },
+      {
+       "url": "https://stock.stockstar.com/IG2026122600004462.shtml",
+       "label_zh": "证券之星",
+       "label_en": "证券之星",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美联储会议纪要主导假期缩短交易周",
+     "title_en": "Fed minutes dominate holiday-shortened week",
+     "summary_zh": "美联储会议纪要成为假期缩短交易周的焦点，提供通胀斗争的最新线索。",
+     "summary_en": "Federal Reserve minutes dominated the holiday-shortened week, offering insight into the inflation fight.",
+     "links": [
+      {
+       "url": "https://www.richmondregister.com/ap/business/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/article_69dd809d-47b2-5d03-8f20-4308a254a023.html",
+       "label_zh": "Richmond Register",
+       "label_en": "Richmond Register",
+       "side": "us"
+      },
+      {
+       "url": "https://www.henryherald.com/news/world_nation/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/article_79bc1395-94f8-55a7-ba9f-cd7aca72c394.html",
+       "label_zh": "Henry Herald",
+       "label_en": "Henry Herald",
+       "side": "us"
+      },
+      {
+       "url": "https://www.semissourian.com/business/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight-d3975d0e/",
+       "label_zh": "seMissourian",
+       "label_en": "seMissourian",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "韩国股市盈利创纪录但外资大举撤离",
+     "title_en": "Korea stocks see record profits but foreign outflows",
+     "summary_zh": "韩国股市盈利创纪录，但外资大举撤离，陷入资金困局。",
+     "summary_en": "South Korean stocks posted record profits, but foreign investors are pulling out, leaving the market in a funding squeeze.",
+     "links": [
+      {
+       "url": "https://xnews.jin10.com/details/235615",
+       "label_zh": "金十数据",
+       "label_en": "金十数据",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "欧洲央行新掌门支持渐进加息",
+     "title_en": "New ECB chief backs gradual rate hikes",
+     "summary_zh": "欧洲央行新一任掌门释放政策信号，支持渐进加息，必要时将果断出手遏制通胀。",
+     "summary_en": "The ECB's incoming chief signaled support for gradual rate hikes and readiness to act decisively against inflation if needed.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2555469",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "美拟签芯片出口管制法案 中方警告反制",
+     "title_en": "US chip export control bill draws China warning",
+     "summary_zh": "特朗普表示将签署芯片出口管制法案，中国外交部敦促美方不得推动法案落地，否则将坚决反制。美国国会已通过《出口管制现代化法案》，重构对华芯片与AI模型出口管制。",
+     "summary_en": "Trump said he will sign a chip export control bill; China's Foreign Ministry urged the US not to enact it and warned of firm countermeasures. Congress passed the Export Control Modernization Act, reshaping controls on chip and AI model exports to China.",
+     "links": [
+      {
+       "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%B9%E5%8F%A3%E7%A7%B0%E5%B0%86%E7%AD%BE%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94%E5%BF%85%E5%B0%86%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6/a-80295500",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.forbesmiddleeast.com/industry/economy/china-us-tech-tensions-escalate-over-new-semiconductor-export-restrictions",
+       "label_zh": "Forbes Middle East",
+       "label_en": "Forbes Middle East",
+       "side": "us"
+      },
+      {
+       "url": "https://www.voachinese.com/a/trump-says-he-will-sign-si-chip-restrictions-as-china-threatens-retaliation-20261225/8240115.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美同意将贸易休战延长六个月",
+     "title_en": "US and China extend trade truce by six months",
+     "summary_zh": "中美同意将贸易战停火期限延长六个月，稀土供应仍与中国许可证挂钩。",
+     "summary_en": "The US and China agreed to extend their trade truce for six months, with rare earth supply still tied to Chinese licenses.",
+     "links": [
+      {
+       "url": "https://www.hepingribao.id/home/2026/12/26/%E4%B8%AD%E7%BE%8E%E5%90%8C%E6%84%8F%E5%B0%86%E8%B4%B8%E6%98%93%E6%88%98%E5%81%9C%E7%81%AB%E6%9C%9F%E9%99%90%E5%BB%B6%E9%95%BF%E5%85%AD%E4%B8%AA%E6%9C%88/",
+       "label_zh": "和平日报",
+       "label_en": "和平日报",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2JhaXZmT3pTZExRWkxvUV9ieU9memtNSUtSMGwtbE9wazdKdHFoVW5UYTV3X2VHRXlVMGRZTnRqSVNXanpvMzN3VVdVX1dGNnNmdTFrWDhTckJSTnBfdU9kNGQtWFlTUGxWVHNzbXpKQU9KNk1MLVlGbjY1VlMzcWtjSQ?oc=5",
+       "label_zh": "Barron's",
+       "label_en": "Barron's",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cruxinvestor.com/posts/us-china-truce-extension-leaves-rare-earth-supply-tied-to-chinese-licenses",
+       "label_zh": "Crux Investor",
+       "label_en": "Crux Investor",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄乌圣诞停火结束 基辅遭袭",
+     "title_en": "Ukraine-Russia Christmas ceasefire ends with Kyiv strike",
+     "summary_zh": "俄乌为期两天的圣诞停火协议结束后，基辅遭俄罗斯导弹袭击，至少1人死亡、13人受伤。",
+     "summary_en": "After a two-day Christmas ceasefire ended, Russia struck Kyiv with missiles, killing at least one person and injuring 13.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/NF-q0b2tvMg",
+       "label_zh": "YouTube · DW 中文",
+       "label_en": "YouTube · DW 中文",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/SljOjC-VcTg",
+       "label_zh": "YouTube · BBC News",
+       "label_en": "YouTube · BBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/bc2bc1Wd5xg",
+       "label_zh": "YouTube · Al Jazeera English",
+       "label_en": "YouTube · Al Jazeera English",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美在古巴周边施压 特朗普称将决定是否动武",
+     "title_en": "US pressures Cuba; Trump to decide on military action",
+     "summary_zh": "特朗普称将在几周内决定是否对古巴采取军事行动，美国军舰出现在古巴附近海域，并计划在古巴领土周边军演。中国外交部表示坚决反对。",
+     "summary_en": "Trump said he will decide within weeks whether to take military action against Cuba; a US warship was spotted near Cuba and the US plans drills around Cuban territory. China's Foreign Ministry voiced firm opposition.",
+     "links": [
+      {
+       "url": "https://m.sohu.com/a/1120163372_163278?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+       "label_zh": "搜狐网",
+       "label_en": "搜狐网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.facebook.com/deutschewellenews/videos/passengers-of-a-cruise-ship-recorded-a-us-navy-warship-off-the-coast-of-cuba-ove/2253274172229085/",
+       "label_zh": "Facebook",
+       "label_en": "Facebook",
+       "side": "us"
+      },
+      {
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "洪都拉斯将派议员团访台",
+     "title_en": "Honduras to send delegation to Taiwan",
+     "summary_zh": "洪都拉斯将派议员团访台，外交部证实完成对华经济协议评估。",
+     "summary_en": "Honduras will send a delegation of lawmakers to Taiwan; the Foreign Ministry confirmed completion of an assessment of its economic agreement with China.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/honduras-s-foreign-ministry-confirms-completion-of-assessment-of-economic-agreement-reached-with-china-20251225/8240058.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "七部门出招给民企“撑腰”",
+     "title_en": "Seven departments move to support private firms",
+     "summary_zh": "七部门出台措施支持民营企业，财新观察呼吁加强政企沟通、优化民营经济发展环境。",
+     "summary_en": "Seven government departments issued measures to support private enterprises, as Caixin called for better government-business communication and a better environment for private business.",
+     "links": [
+      {
+       "url": "https://weekly.caixin.com/2026-12-26/102519164.html",
+       "label_zh": "财新周刊",
+       "label_en": "财新周刊",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2837155",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "四川泸州地震",
+     "title_en": "Earthquake hits Luzhou, Sichuan",
+     "summary_zh": "四川泸州发生地震。",
+     "summary_en": "An earthquake struck Luzhou in Sichuan province.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2835433",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "济滨高铁今天通车",
+     "title_en": "Jibin high-speed railway opens",
+     "summary_zh": "济滨高铁今天通车。",
+     "summary_en": "The Jibin high-speed railway opened to traffic today.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%B5%8E%E6%BB%A8%E9%AB%98%E9%93%81%E4%BB%8A%E5%A4%A9%E9%80%9A%E8%BD%A6%23&t=31&band_rank=3&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "麦当劳中国终止河南特许经营权",
+     "title_en": "McDonald's China ends Henan franchise rights",
+     "summary_zh": "河南市场麦当劳餐厅暂停营业，麦当劳中国回应称已启动终止迈乐加公司特许经营权。",
+     "summary_en": "McDonald's restaurants in Henan have suspended operations; McDonald's China said it has begun terminating the franchise rights of Mailejia.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2120075837743685781",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "豆包反复提醒男子就医查出颅内出血",
+     "title_en": "Doubao alerts lead to brain hemorrhage diagnosis",
+     "summary_zh": "豆包反复提醒一名男子就医，男子随后查出颅内出血。",
+     "summary_en": "The AI assistant Doubao repeatedly urged a man to see a doctor, after which he was diagnosed with intracranial hemorrhage.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80%23&t=31&band_rank=20&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "弗吉尼亚医生在医院停车场遭枪击",
+     "title_en": "Virginia doctor shot in hospital parking lot",
+     "summary_zh": "弗吉尼亚一名医院医生在停车场遭一名自称前患者的人枪击并殴打。",
+     "summary_en": "A Virginia hospital physician was shot and beaten in a parking lot by a person describing himself as a former patient.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=mkQdMBDScjY",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "冬季风暴致美国上万航班取消或延误",
+     "title_en": "Winter storm cancels or delays thousands of US flights",
+     "summary_zh": "冬季风暴导致美国上万架次航班取消或延误。",
+     "summary_en": "A winter storm caused more than ten thousand US flights to be canceled or delayed.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261226/4ff2e29a6ee745afa775e88716d95c37/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "爱泼斯坦文件新法引发民主党与司法部争执",
+     "title_en": "Epstein files law sparks Democrats-DOJ fight",
+     "summary_zh": "关于爱泼斯坦文件的新法律引发民主党与司法部之间的争执。",
+     "summary_en": "A new law on the Epstein files has sparked a fight between Democrats and the Justice Department.",
+     "links": [
+      {
+       "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "明尼阿波利斯移民执法行动一年后",
+     "title_en": "Minneapolis one year after immigration surge",
+     "summary_zh": "在ICE、边境巡逻队和“地铁行动”之后一年，明尼阿波利斯的情况受到关注。",
+     "summary_en": "One year after ICE, Border Patrol and Operation Metro Surge, Minneapolis is examined in the wake of the national headlines.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=zyi24IisSUo",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "卡纳计划提出21世纪“新政”",
+     "title_en": "Khanna plans 21st-century 'New Deal' pitch",
+     "summary_zh": "卡纳计划在考虑竞选白宫之际提出21世纪“新政”。",
+     "summary_en": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid.",
+     "links": [
+      {
+       "url": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
+       "label_zh": "PBS",
+       "label_en": "PBS",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "七部门出招给民企“撑腰”",
+    "en": "Seven departments move to support private firms",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2837155",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "四川泸州地震",
+    "en": "Earthquake hits Luzhou, Sichuan",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2835433",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "济滨高铁今天通车",
+    "en": "Jibin high-speed railway opens",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%B5%8E%E6%BB%A8%E9%AB%98%E9%93%81%E4%BB%8A%E5%A4%A9%E9%80%9A%E8%BD%A6%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "科学家发现幽门螺杆菌天然抗体",
+    "en": "Scientists find natural antibody against H. pylori",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E5%AD%A6%E5%AE%B6%E5%8F%91%E7%8E%B0%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E5%A4%A9%E7%84%B6%E6%8A%97%E4%BD%93%23&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "麦当劳中国终止河南特许经营权",
+    "en": "McDonald's China ends Henan franchise rights",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2120075837743685781",
+    "platforms_zh": "知乎热榜",
+    "platforms_en": "Zhihu"
+   }
+  ],
+  "us": [
+   {
+    "zh": "古巴",
+    "en": "Cuba",
+    "note_zh": "美国在古巴周边施压，特朗普称将决定是否动武",
+    "note_en": "US pressure on Cuba; Trump to decide on military action",
+    "url": "https://x.com/search?q=Cuba",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "节礼日",
+    "en": "Boxing Day",
+    "note_zh": "12月26日节礼日",
+    "note_en": "December 26 holiday",
+    "url": "https://x.com/search?q=Boxing%20Day",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "宽扎节快乐",
+    "en": "Happy Kwanzaa",
+    "note_zh": "非裔美国人宽扎节",
+    "note_en": "African American cultural holiday",
+    "url": "https://x.com/search?q=Happy%20Kwanzaa",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "圣斯蒂芬日",
+    "en": "St. Stephen",
+    "note_zh": "基督教圣斯蒂芬日",
+    "note_en": "Christian feast day",
+    "url": "https://x.com/search?q=St.%20Stephen",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "马尔代夫",
+    "en": "Maldives",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Maldives",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "Thysrael/Horizon",
+    "repo": "",
+    "url": "https://github.com/Thysrael/Horizon",
+    "lang": "Python",
+    "desc_zh": "AI新闻雷达，生成中英文每日简报",
+    "desc_en": "AI news radar that generates daily briefings in English and Chinese",
+    "metric_zh": "今天 +1,295 星",
+    "metric_en": "+1,295 stars today"
+   },
+   {
+    "name": "0x0funky/agent-sprite-forge",
+    "repo": "",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "lang": "Python",
+    "desc_zh": "把请求变成2D游戏美术的Agent技能",
+    "desc_en": "Agent skills that turn requests into 2D game art",
+    "metric_zh": "今天 +519 星",
+    "metric_en": "+519 stars today"
+   },
+   {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "repo": "",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "lang": "Python",
+    "desc_zh": "为多平台UI/UX设计提供智能的AI技能",
+    "desc_en": "AI skill offering design intelligence for multi-platform UI/UX",
+    "metric_zh": "今天 +1,280 星",
+    "metric_en": "+1,280 stars today"
+   },
+   {
+    "name": "google/or-tools",
+    "repo": "",
+    "url": "https://github.com/google/or-tools",
+    "lang": "C++",
+    "desc_zh": "谷歌运筹优化工具集",
+    "desc_en": "Google's operations research optimization tools",
+    "metric_zh": "今天 +127 星",
+    "metric_en": "+127 stars today"
+   },
+   {
+    "name": "kalil0321/reverse-api-engineer",
+    "repo": "",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "lang": "Python",
+    "desc_zh": "把网站逆向成带类型的API客户端",
+    "desc_en": "Reverse engineers websites into typed API clients",
+    "metric_zh": "今天 +1,377 星",
+    "metric_en": "+1,377 stars today"
+   },
+   {
+    "name": "anthropics/claude-code-action",
+    "repo": "",
+    "url": "https://github.com/anthropics/claude-code-action",
+    "lang": "TypeScript",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "今天 +251 星",
+    "metric_en": "+251 stars today"
+   },
+   {
+    "name": "thesysdev/openui",
+    "repo": "",
+    "url": "https://github.com/thesysdev/openui",
+    "lang": "TypeScript",
+    "desc_zh": "生成式UI的开放标准",
+    "desc_en": "Open standard for generative UI",
+    "metric_zh": "今天 +910 星",
+    "metric_en": "+910 stars today"
+   },
+   {
+    "name": "alibaba/open-code-review",
+    "repo": "",
+    "url": "https://github.com/alibaba/open-code-review",
+    "lang": "Go",
+    "desc_zh": "流水线加LLM的代码审查工具",
+    "desc_en": "Hybrid code review tool combining pipelines and LLM agents",
+    "metric_zh": "今天 +437 星",
+    "metric_en": "+437 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "yetone/alma",
+    "repo": "",
+    "url": "https://github.com/yetone/alma",
+    "lang": "Go",
+    "desc_zh": "AI Agent运行框架与多端GUI客户端",
+    "desc_en": "AI agent harness with GUI clients across platforms",
+    "metric_zh": "5,904 星",
+    "metric_en": "5,904 stars"
+   },
+   {
+    "name": "fursonek/smooth",
+    "repo": "",
+    "url": "https://github.com/fursonek/smooth",
+    "lang": "Rust",
+    "desc_zh": "Rust写的Windows 11任务栏与开始菜单",
+    "desc_en": "Rust-written taskbar, Start menu and window switcher for Windows 11",
+    "metric_zh": "5,006 星",
+    "metric_en": "5,006 stars"
+   },
+   {
+    "name": "21ar/open-ui",
+    "repo": "",
+    "url": "https://github.com/21ar/open-ui",
+    "lang": "Python",
+    "desc_zh": "真实UI交互与动效设计合集",
+    "desc_en": "Curated collection of real-world UI interactions and motion patterns",
+    "metric_zh": "4,846 星",
+    "metric_en": "4,846 stars"
+   },
+   {
+    "name": "anomalyco/bloodshot",
+    "repo": "",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "lang": "C",
+    "desc_zh": "用Blood语言写的代码化电影工作室",
+    "desc_en": "Code-first film studio written in Blood",
+    "metric_zh": "1,826 星",
+    "metric_en": "1,826 stars"
+   },
+   {
+    "name": "vunokfertoas/codex-jailbreak",
+    "repo": "",
+    "url": "https://github.com/vunokfertoas/codex-jailbreak",
+    "lang": "Python",
+    "desc_zh": "Codex破甲提示词与指令合集",
+    "desc_en": "Codex jailbreak prompts and instructions",
+    "metric_zh": "1,587 星",
+    "metric_en": "1,587 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现并安装Agent技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 4,900,000 次安装",
+    "metric_en": "4,900,000 installs this week"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频风格",
+    "desc_en": "Recreates viral YouTube 3D and animation styles in Three.js",
+    "metric_zh": "6,624 星",
+    "metric_en": "6,624 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI Agent使用的浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 2,300,000 次安装",
+    "metric_en": "2,300,000 installs this week"
+   },
+   {
+    "name": "Misakago/langcore-live2d-studio",
+    "repo": "",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc_zh": "开源WebGL2动画与面捕工作台",
+    "desc_en": "Open-source WebGL2 animation and face-capture studio",
+    "metric_zh": "4,105 星",
+    "metric_en": "4,105 stars"
+   },
+   {
+    "name": "adaptyteam/paywall-expert",
+    "repo": "",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "lang": "Python",
+    "desc_zh": "付费墙与定价决策的Claude技能",
+    "desc_en": "Claude skill for paywall and pricing decisions",
+    "metric_zh": "1,212 星",
+    "metric_en": "1,212 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 283,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 39,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
