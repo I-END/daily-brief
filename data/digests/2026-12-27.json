@@ -1,0 +1,833 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T12:26:29-05:00",
+ "must_know": [
+  {
+   "zh": "圣诞停火结束后，俄乌恢复互相袭击，俄导弹袭击基辅。",
+   "en": "After the Christmas truce ended, Russia and Ukraine resumed mutual strikes, with Russian missiles hitting Kyiv.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.youtube.com/shorts/QsY5E01vs6k"
+  },
+  {
+   "zh": "美国扩大古巴周边军事存在，古巴称已做好应对侵略准备。",
+   "en": "The US expanded its military presence around Cuba, and Havana said it is ready for aggression.",
+   "topic": "us_china_world",
+   "index": 1,
+   "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261227-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E9%87%87%E5%8F%96%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8-%E5%8A%A0%E5%8B%92%E6%AF%94%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%98%AF%E5%90%A6%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E5%86%B2%E7%AA%81"
+  },
+  {
+   "zh": "OpenAI发布8篇数学手稿，声称通过新的上同调理论证明完整BSD猜想。",
+   "en": "OpenAI posted eight math manuscripts claiming a proof of the full BSD conjecture via a new cohomology theory.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2120539458550358185"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "OpenAI发布数学手稿声称证明BSD猜想",
+     "title_en": "OpenAI posts math manuscripts claiming BSD proof",
+     "summary_zh": "OpenAI更新数学研究仓库，发布8篇手稿，声称通过新的上同调理论证明完整BSD猜想。",
+     "summary_en": "OpenAI updated its math research repository with eight manuscripts claiming a proof of the full BSD conjecture via a new cohomology theory.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2120539458550358185",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=AI%E8%87%AA%E5%88%9B%E6%95%B0%E5%AD%A6%E7%90%86%E8%AE%BA%E5%87%BB%E7%A0%B4%E5%BC%BABSD%E7%8C%9C%E6%83%B3",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "马斯克称SpaceX大模型训练大幅提速",
+     "title_en": "Musk says SpaceX model training sped up sharply",
+     "summary_zh": "马斯克表示，原本需要六个多月的任务现在约20天就能完成。",
+     "summary_en": "Musk said a task that originally took over six months can now be completed in about 20 days.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2573358",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "英特尔借英伟达受挫之机获中国客户大单",
+     "title_en": "Intel wins big China order amid Nvidia setback",
+     "summary_zh": "报道称，英特尔借英伟达受挫之机，中国客户承诺采购逾200万颗Crescent Island芯片。",
+     "summary_en": "Intel is reported to have secured a commitment from Chinese customers to buy more than 2 million Crescent Island chips amid Nvidia's setback.",
+     "links": [
+      {
+       "url": "https://www.dw.com/zh/%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9C%A8%E5%8D%8E%E5%8F%97%E6%8C%AB%E4%B9%8B%E9%99%85%E8%8B%B1%E7%89%B9%E5%B0%94%E8%8E%B7%E5%BE%97%E4%B8%AD%E5%9B%BDai%E8%8A%AF%E7%89%87%E5%A4%A7%E9%A2%9D%E9%87%87%E8%B4%AD%E6%89%BF%E8%AF%BA/a-80284611",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "深度求索首发华为昇腾",
+     "title_en": "DeepSeek debuts on Huawei Ascend",
+     "summary_zh": "报道称深度求索首发华为昇腾，并提及黄仁勋此前的警告。",
+     "summary_en": "Reports say DeepSeek made its debut on Huawei Ascend, citing an earlier warning from Jensen Huang.",
+     "links": [
+      {
+       "url": "https://k.sina.com.cn/article_7295052889_m1b2d1ac59033022ke4.html",
+       "label_zh": "新浪网",
+       "label_en": "新浪网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国威胁反制美国AI芯片出口法案",
+     "title_en": "China threatens retaliation over US AI chip bill",
+     "summary_zh": "美国最新芯片出口管制法案拟限制ASML为中国境内产品提供售后维护，中国威胁反制。",
+     "summary_en": "China threatened retaliation over a new US chip export bill that would restrict ASML from servicing products in China.",
+     "links": [
+      {
+       "url": "https://www.newsnationnow.com/world/china/china-threatens-retaliation-over-us-ai-chip-export-bill/",
+       "label_zh": "NewsNation",
+       "label_en": "NewsNation",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/DJYBb1p0XXQ",
+       "label_zh": "YouTube · DW 中文",
+       "label_en": "YouTube · DW 中文",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "央行：维护金融市场稳定运行",
+     "title_en": "PBOC vows to keep financial markets stable",
+     "summary_zh": "央行表示将维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障。",
+     "summary_en": "The People's Bank of China said it will keep financial markets stable, improve market-stabilization mechanisms and provide ample liquidity.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612263964720584.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "韩国股市熔断后暴力反弹",
+     "title_en": "South Korean stocks rebound sharply after circuit breaker",
+     "summary_zh": "韩国股市在熔断后出现暴涨。",
+     "summary_en": "South Korean stocks surged after a circuit breaker was triggered.",
+     "links": [
+      {
+       "url": "https://www.gelonghui.com/p/6171537",
+       "label_zh": "格隆汇",
+       "label_en": "格隆汇",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "高盛看好2027年欧洲和中国股市",
+     "title_en": "Goldman bullish on Europe, China stocks in 2027",
+     "summary_zh": "高盛展望2027年全球股市，看好欧洲和中国市场，称美联储政策转向为最大推动力。",
+     "summary_en": "Goldman Sachs' 2027 outlook favors European and Chinese markets, calling a Fed policy shift the biggest driver.",
+     "links": [
+      {
+       "url": "https://www.cls.cn/detail/2555725",
+       "label_zh": "财联社",
+       "label_en": "财联社",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美联储会议纪要聚焦通胀之战",
+     "title_en": "Fed minutes in focus in inflation fight",
+     "summary_zh": "美联储会议纪要成为假日缩短交易周焦点，华尔街押注1月可能再次加息。",
+     "summary_en": "Fed minutes dominated a holiday-shortened week as Wall Street weighed another possible rate hike in January.",
+     "links": [
+      {
+       "url": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060",
+       "label_zh": "Hürriyet Daily News",
+       "label_en": "Hürriyet Daily News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bhpioneer.com/national_news/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/article_9c491dae-2ec1-5d53-a275-27400013a197.html",
+       "label_zh": "Black Hills Pioneer",
+       "label_en": "Black Hills Pioneer",
+       "side": "us"
+      },
+      {
+       "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+       "label_zh": "Livemint",
+       "label_en": "Livemint",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "A股成交额创新低，机构激辩跨年行情",
+     "title_en": "A-share turnover hits low; debate on year-end rally",
+     "summary_zh": "岁末指数回调、成交额萎缩，机构对跨年行情成色看法不一，有卖方称阶段性底部或已不远。",
+     "summary_en": "A-share indices fell and turnover shrank at year-end, with institutions split on the year-end rally and some sellers seeing a bottom near.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261227/herald/60260d83412cddfdbbf6badd3f6480e1.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://finance.eastmoney.com/a/202612273965289527.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "俄乌停火结束恢复互袭",
+     "title_en": "Russia-Ukraine truce ends, strikes resume",
+     "summary_zh": "圣诞停火结束后，俄乌恢复互相袭击，俄导弹袭击基辅。",
+     "summary_en": "After the Christmas truce ended, Russia and Ukraine resumed mutual strikes, with Russian missiles hitting Kyiv.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/QsY5E01vs6k",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2838087",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国加大古巴周边军事活动",
+     "title_en": "US ramps up military activity near Cuba",
+     "summary_zh": "美国扩大古巴周边军事存在，古巴称已做好应对侵略准备；有报道称特朗普考虑对古巴动武，遭部分共和党人反对。",
+     "summary_en": "The US expanded its military presence around Cuba; Havana said it is ready for aggression, while reports of possible US action drew opposition from some Republicans.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261227-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E9%87%87%E5%8F%96%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8-%E5%8A%A0%E5%8B%92%E6%AF%94%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%98%AF%E5%90%A6%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E5%86%B2%E7%AA%81",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://emwap.eastmoney.com/a/202612273965308521.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "以色列再袭黎巴嫩，内塔尼亚胡支持者与警方冲突",
+     "title_en": "Israel strikes Lebanon; Netanyahu backers clash with police",
+     "summary_zh": "以色列对黎巴嫩发动新一轮打击，打死一名真主党高级指挥官；同时内塔尼亚胡支持者与警方冲突，真主党支持者封锁机场道路。",
+     "summary_en": "Israel launched renewed strikes on Lebanon, killing a senior Hezbollah commander, while Netanyahu supporters clashed with police and Hezbollah backers blocked Beirut airport roads.",
+     "links": [
+      {
+       "url": "https://eaworldview.com/2026/12/us-war-on-iran-beirut-israel-assassinates-senior-hezbollah-commander/",
+       "label_zh": "EA WorldView",
+       "label_en": "EA WorldView",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=PG0I-aBqJ8o",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=6H-lFLABj3c",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国试图控制台湾以东海域",
+     "title_en": "China seeks control of waters east of Taiwan",
+     "summary_zh": "圣诞节当天，台湾称一艘中国巡逻船通过无线电喊话，中国试图在台湾以东海域施加控制。",
+     "summary_en": "On Christmas Day, Taiwan said a Chinese patrol ship radioed a message as Beijing sought to exert control in waters east of Taiwan.",
+     "links": [
+      {
+       "url": "https://www.cnn.com/2026/12/27/world/video/china-attempts-to-exert-control-waters-east-of-taiwan-digvid-vrtc",
+       "label_zh": "CNN",
+       "label_en": "CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/r9UPEugTSBc",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国完成对美贸易壁垒调查但暂不公布结果",
+     "title_en": "China completes US trade-barrier probes, holds findings",
+     "summary_zh": "中国完成对美贸易壁垒调查，但暂未公布结果，美国农民对2027年出口前景感到不确定。",
+     "summary_en": "China completed its trade-barrier investigations into the US but held back the findings, leaving American farmers uncertain about 2027 exports.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.agrolatam.com/usa/news/china-completes-us-trade-probes-as-american-farmers-face-uncertainty-over-2027-exports/",
+       "label_zh": "AgroLatam",
+       "label_en": "AgroLatam",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+       "label_zh": "Bloomberg.com",
+       "label_en": "Bloomberg.com",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "蒙古国79%国土被积雪覆盖遭遇白灾",
+     "title_en": "Mongolia hit by white disaster, 79% snow-covered",
+     "summary_zh": "蒙古国21个省中11个省正遭遇白灾，79%国土被积雪覆盖，黄羊跳围栏涌入内蒙古。",
+     "summary_en": "Eleven of Mongolia's 21 provinces are hit by a white disaster, with 79% of the country snow-covered and antelopes crossing into Inner Mongolia.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119785047297467594",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E8%92%99%E5%8F%A4%E5%9B%BD%E7%99%BD%E7%81%BE%E9%BB%84%E7%BE%8A%E8%B7%B3%E5%9B%B4%E6%A0%8F%E6%B6%8C%E5%85%A5%E5%86%85%E8%92%99&t=31&band_rank=12&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "江西省委原常委任珠峰被查",
+     "title_en": "Former Jiangxi official Ren Zhufeng under investigation",
+     "summary_zh": "江西省委原常委任珠峰被查。",
+     "summary_en": "Ren Zhufeng, former standing committee member of the Jiangxi provincial party committee, is under investigation.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2839103",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "16岁女生持刀伤人被抓",
+     "title_en": "16-year-old girl detained over stabbing",
+     "summary_zh": "上海警方通报CP33漫展伤人事件，一未成年因索要周边未果持刀划伤摊主，已被当场控制。",
+     "summary_en": "Shanghai police said a minor was detained after stabbing a vendor at a comic convention following a dispute over merchandise.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2120614204596151377",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%2316%E5%B2%81%E5%A5%B3%E7%94%9F%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E8%A2%AB%E6%8A%93%23&t=31&band_rank=1&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "娃哈哈下沙基地通知员工返岗",
+     "title_en": "Wahaha Xiasha base orders staff back to work",
+     "summary_zh": "娃哈哈下沙基地通知员工返岗，逾期未返按旷工处理，降薪问题尚未解决。",
+     "summary_en": "Wahaha's Xiasha base ordered employees to return to work, with absence treated as absenteeism, while a pay-cut dispute remains unresolved.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2120515237803775123",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "捷龙三号海上发射任务圆满成功",
+     "title_en": "Smart Dragon-3 sea launch succeeds",
+     "summary_zh": "捷龙三号海上发射任务圆满成功。",
+     "summary_en": "The Smart Dragon-3 sea launch mission was completed successfully.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2837881",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "新泽西美国梦商场枪击人群逃离",
+     "title_en": "Gunfire at New Jersey's American Dream mall",
+     "summary_zh": "新泽西美国梦商场发生枪击，人群逃离，警方正在搜捕三名男子。",
+     "summary_en": "Gunfire broke out at New Jersey's American Dream mall, sending crowds fleeing as police searched for three men.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/bpGWbmPmxUw",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "桑德斯呼吁国会立即监管AI",
+     "title_en": "Sanders calls for immediate AI regulation",
+     "summary_zh": "参议员桑德斯呼吁国会立即对AI进行监管；白宫与民主党将在新一届国会就AI政策交锋。",
+     "summary_en": "Senator Bernie Sanders called for immediate AI regulation in Congress, as the White House and Democrats prepare to clash over AI policy.",
+     "links": [
+      {
+       "url": "https://www.livingstonparishnews.com/stories/white-house-democrats-to-clash-over-ai-policy-in-120th-congress,242593",
+       "label_zh": "Livingston Parish News",
+       "label_en": "Livingston Parish News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/ftfomuhuPwo",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "中期选举后美国民众抢购枪械",
+     "title_en": "Americans rush to buy guns after midterms",
+     "summary_zh": "中期选举后，美国民众带着不安情绪大量抢购枪械弹药，生存类物资销量同步走高。",
+     "summary_en": "After the midterms, Americans anxious about 2027 bought guns, ammunition and survival supplies in large quantities.",
+     "links": [
+      {
+       "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_27_914189.shtml",
+       "label_zh": "观察者网",
+       "label_en": "观察者网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34799115",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国新一届国会即将就职",
+     "title_en": "New US Congress set to be sworn in",
+     "summary_zh": "距离新一届国会就职还有7天，新一批议员将前往国会山。",
+     "summary_en": "Seven days before the new Congress is sworn in, a new wave of lawmakers is heading to Capitol Hill.",
+     "links": [
+      {
+       "url": "https://weekly.caixin.com/2026-12-26/102519230.html",
+       "label_zh": "财新周刊",
+       "label_en": "财新周刊",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/QO7mIqgCVXU",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "小特朗普谈接班问题",
+     "title_en": "Donald Trump Jr. on succession question",
+     "summary_zh": "小特朗普谈“谁来接班特朗普”，称没人能直接“加冕”。",
+     "summary_en": "Donald Trump Jr. said no one can simply be 'crowned' as Trump's successor.",
+     "links": [
+      {
+       "url": "https://news.ifeng.com/c/8zCmJ7ADMLS",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "俄乌停火结束恢复互袭",
+    "en": "Russia-Ukraine truce ends, strikes resume",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2838087",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "江西省委原常委任珠峰被查",
+    "en": "Former Jiangxi official Ren Zhufeng under investigation",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2839103",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "蒙古国白灾黄羊涌入内蒙",
+    "en": "Mongolia white disaster; antelopes cross into Inner Mongolia",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E8%92%99%E5%8F%A4%E5%9B%BD%E7%99%BD%E7%81%BE%E9%BB%84%E7%BE%8A%E8%B7%B3%E5%9B%B4%E6%A0%8F%E6%B6%8C%E5%85%A5%E5%86%85%E8%92%99&t=31&band_rank=12&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜",
+    "platforms_en": "Weibo, Zhihu"
+   },
+   {
+    "zh": "16岁女生持刀伤人被抓",
+    "en": "16-year-old girl detained over stabbing",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%2316%E5%B2%81%E5%A5%B3%E7%94%9F%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E8%A2%AB%E6%8A%93%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜",
+    "platforms_en": "Weibo, Zhihu"
+   },
+   {
+    "zh": "古巴称已做好应对侵略准备",
+    "en": "Cuba says ready to face aggression",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2838074",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   }
+  ],
+  "us": [
+   {
+    "zh": "Frank Ocean",
+    "en": "Frank Ocean",
+    "note_zh": "美国歌手",
+    "note_en": "American singer",
+    "url": "https://x.com/search?q=frank%20ocean",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "NFL周日",
+    "en": "NFL Sunday",
+    "note_zh": "NFL比赛日",
+    "note_en": "NFL game day",
+    "url": "https://x.com/search?q=NFL%20Sunday",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Chris Christie",
+    "en": "Chris Christie",
+    "note_zh": "美国政治人物",
+    "note_en": "US politician",
+    "url": "https://x.com/search?q=Chris%20Christie",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "古巴人",
+    "en": "Cubans",
+    "note_zh": "古巴局势相关",
+    "note_en": "Related to Cuba tensions",
+    "url": "https://x.com/search?q=Cubans",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Terrifier",
+    "en": "Terrifier",
+    "note_zh": "恐怖电影系列",
+    "note_en": "Horror film franchise",
+    "url": "https://x.com/search?q=Terrifier",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "Thysrael/Horizon",
+    "repo": "",
+    "url": "https://github.com/Thysrael/Horizon",
+    "lang": "Python",
+    "desc_zh": "自建AI新闻雷达，生成中英文每日简报",
+    "desc_en": "Build your own AI news radar with daily bilingual briefings",
+    "metric_zh": "今天 +1,578 星",
+    "metric_en": "+1,578 stars today"
+   },
+   {
+    "name": "0x0funky/agent-sprite-forge",
+    "repo": "",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "lang": "Python",
+    "desc_zh": "把需求变成2D游戏美术与可玩游戏",
+    "desc_en": "Turns requests into 2D game art and playable browser games",
+    "metric_zh": "今天 +770 星",
+    "metric_en": "+770 stars today"
+   },
+   {
+    "name": "Panniantong/Agent-Reach",
+    "repo": "",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "lang": "Python",
+    "desc_zh": "让AI代理读取搜索各大社交平台",
+    "desc_en": "Gives AI agents one CLI to read and search social platforms",
+    "metric_zh": "今天 +1,925 星",
+    "metric_en": "+1,925 stars today"
+   },
+   {
+    "name": "sergebulaev/linkedin-skills",
+    "repo": "",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "lang": "Python",
+    "desc_zh": "用Claude技能撰写领英帖子与评论",
+    "desc_en": "Claude skills for writing LinkedIn posts, comments, and cadence",
+    "metric_zh": "今天 +679 星",
+    "metric_en": "+679 stars today"
+   },
+   {
+    "name": "google/or-tools",
+    "repo": "",
+    "url": "https://github.com/google/or-tools",
+    "lang": "C++",
+    "desc_zh": "谷歌运筹优化工具集",
+    "desc_en": "Google's operations research optimization tools",
+    "metric_zh": "今天 +645 星",
+    "metric_en": "+645 stars today"
+   },
+   {
+    "name": "opendatalab/MinerU",
+    "repo": "",
+    "url": "https://github.com/opendatalab/MinerU",
+    "lang": "Python",
+    "desc_zh": "把复杂文档转成LLM可读的Markdown",
+    "desc_en": "Converts complex documents into LLM-ready Markdown and JSON",
+    "metric_zh": "今天 +962 星",
+    "metric_en": "+962 stars today"
+   },
+   {
+    "name": "google-gemini/demolab",
+    "repo": "",
+    "url": "https://github.com/google-gemini/demolab",
+    "lang": "JavaScript",
+    "desc_zh": "构建和复现Gemini模型演示的技能与脚本",
+    "desc_en": "Skills, prompts, and scripts for building Gemini model demos",
+    "metric_zh": "今天 +505 星",
+    "metric_en": "+505 stars today"
+   },
+   {
+    "name": "openai/whisper",
+    "repo": "",
+    "url": "https://github.com/openai/whisper",
+    "lang": "Python",
+    "desc_zh": "大规模弱监督的稳健语音识别",
+    "desc_en": "Robust speech recognition via large-scale weak supervision",
+    "metric_zh": "今天 +249 星",
+    "metric_en": "+249 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "fursonek/smooth",
+    "repo": "",
+    "url": "https://github.com/fursonek/smooth",
+    "lang": "Rust",
+    "desc_zh": "Windows 11的Rust任务栏与窗口切换器",
+    "desc_en": "Rust bar, start menu, and window switcher for Windows 11",
+    "metric_zh": "8,196 星",
+    "metric_en": "8,196 stars"
+   },
+   {
+    "name": "yetone/alma",
+    "repo": "",
+    "url": "https://github.com/yetone/alma",
+    "lang": "Go",
+    "desc_zh": "AI代理运行框架与跨平台图形客户端",
+    "desc_en": "AI agent harness and cross-platform GUI client",
+    "metric_zh": "6,727 星",
+    "metric_en": "6,727 stars"
+   },
+   {
+    "name": "21ar/open-ui",
+    "repo": "",
+    "url": "https://github.com/21ar/open-ui",
+    "lang": "Python",
+    "desc_zh": "真实UI交互与动效设计合集",
+    "desc_en": "Curated collection of real-world UI interactions and motion patterns",
+    "metric_zh": "5,330 星",
+    "metric_en": "5,330 stars"
+   },
+   {
+    "name": "anomalyco/bloodshot",
+    "repo": "",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "lang": "C",
+    "desc_zh": "用Blood语言编写的代码优先电影工作室",
+    "desc_en": "Code-first film studio written in Blood",
+    "metric_zh": "4,139 星",
+    "metric_en": "4,139 stars"
+   },
+   {
+    "name": "context-dot-dev/blood-browser",
+    "repo": "",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "lang": "JavaScript",
+    "desc_zh": "用Blood从零写的无头浏览器",
+    "desc_en": "Headless browser written from scratch in Blood",
+    "metric_zh": "3,013 星",
+    "metric_en": "3,013 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现并安装AI代理技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 4,900,000 次安装",
+    "metric_en": "4,900,000 installs this week"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频视觉风格",
+    "desc_en": "Recreates viral YouTube 3D and animation styles in Three.js",
+    "metric_zh": "7,019 星",
+    "metric_en": "7,019 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI代理使用的浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 2,300,000 次安装",
+    "metric_en": "2,300,000 installs this week"
+   },
+   {
+    "name": "Misakago/langcore-live2d-studio",
+    "repo": "",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc_zh": "开源WebGL2动画与面捕工作台",
+    "desc_en": "Open-source WebGL2 animation and face-capture workbench",
+    "metric_zh": "4,146 星",
+    "metric_en": "4,146 stars"
+   },
+   {
+    "name": "adaptyteam/paywall-expert",
+    "repo": "",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "lang": "Python",
+    "desc_zh": "付费墙与定价决策的Claude技能",
+    "desc_en": "Claude skill for paywall and pricing decisions",
+    "metric_zh": "1,235 星",
+    "metric_en": "1,235 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 280,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 35,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
