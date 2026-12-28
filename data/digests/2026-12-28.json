@@ -1,0 +1,807 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T17:42:09-05:00",
+ "must_know": [
+  {
+   "zh": "美国空袭古巴哈瓦那军事设施，古巴宣布与美国断交并称将军事回应。",
+   "en": "The US struck military facilities in Havana, and Cuba severed diplomatic ties and vowed a military response.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b324360e4b0e42f8f04b699&columnId=5b16573ae4b02a9fe2d558f9"
+  },
+  {
+   "zh": "特朗普允许芯片管制法案在不签署的情况下生效，中国谴责并称将反制。",
+   "en": "Trump let the chip control bill become law without signing it; China condemned the move and vowed countermeasures.",
+   "topic": "us_china_world",
+   "index": 1,
+   "url": "https://cn.nytimes.com/usa/20261228/trump-says-he-will-not-sign-ai-chip-bills/"
+  },
+  {
+   "zh": "谷歌在与美国政府沟通后限制Gemini进行部分数学研究。",
+   "en": "Google restricted Gemini from some math research after talks with the US government.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.chosun.com/english/industry-en/2026/12/29/U5HEXA4RJRDQ7PN7FOLHY4SO5M/"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "谷歌限制Gemini数学研究",
+     "title_en": "Google limits Gemini math research",
+     "summary_zh": "Google DeepMind称在与美国政府沟通后，开始限制Gemini进行部分数学研究，如P=NP等千禧年难题；开发者对此表示反对。",
+     "summary_en": "Google DeepMind said that after talks with the US government it began restricting Gemini from some math research, such as P=NP millennium problems; developers are pushing back.",
+     "links": [
+      {
+       "url": "https://www.chosun.com/english/industry-en/2026/12/29/U5HEXA4RJRDQ7PN7FOLHY4SO5M/",
+       "label_zh": "조선일보",
+       "label_en": "조선일보",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2120802897441060862",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "新加坡起诉Megaspeed走私",
+     "title_en": "Singapore charges Megaspeed over smuggling",
+     "summary_zh": "新加坡就1.62亿美元AI服务器走私阴谋起诉前英伟达客户Megaspeed，该公司面临最高两倍于涉案所得的罚款。",
+     "summary_en": "Singapore charged former Nvidia customer Megaspeed over a $162 million AI server smuggling conspiracy; the firm faces fines up to twice the alleged proceeds.",
+     "links": [
+      {
+       "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+       "label_zh": "Tom's Hardware",
+       "label_en": "Tom's Hardware",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "蚂蚁集团发布新AI模型",
+     "title_en": "Ant Group releases new AI model",
+     "summary_zh": "蚂蚁集团发布新AI模型，称其错误更少但知识量增加有限。",
+     "summary_en": "China's Ant Group released an AI model that errs less but knows barely more.",
+     "links": [
+      {
+       "url": "https://www.techtimes.com/articles/333012/20261227/chinas-ant-group-releases-ai-model-that-errs-less-knows-barely-more.htm",
+       "label_zh": "Tech Times",
+       "label_en": "Tech Times",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "英伟达进军AI模型市场",
+     "title_en": "Nvidia takes on OpenAI, Anthropic",
+     "summary_zh": "英伟达在AI模型市场与OpenAI和Anthropic展开竞争。",
+     "summary_en": "Nvidia is taking on OpenAI and Anthropic in the AI model market.",
+     "links": [
+      {
+       "url": "https://universemagazine.com/en/nvidia-takes-on-openai-and-anthropic-in-the-ai-model-market/",
+       "label_zh": "Universe Space Tech",
+       "label_en": "Universe Space Tech",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "AI成科技业裁员重要因素",
+     "title_en": "AI a big part of tech layoffs",
+     "summary_zh": "TechRadar称AI已成为裁员的重要因素，并梳理了2026年受科技裁员冲击最严重的国家。",
+     "summary_en": "TechRadar said AI is now a big part of layoffs and listed the countries hit hardest by tech layoffs in 2026.",
+     "links": [
+      {
+       "url": "https://www.techradar.com/pro/ai-is-now-a-big-part-of-layoffs-these-were-the-countries-hit-hardest-by-tech-layoffs-in-2026",
+       "label_zh": "TechRadar",
+       "label_en": "TechRadar",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美股牛市面临2027年压力",
+     "title_en": "US bull market faces 2027 pressure",
+     "summary_zh": "路透社称美股牛市在2027年开局之际承压，盈利冲击可能令股市大跌；高盛认为一大障碍不足为惧。",
+     "summary_en": "Reuters said the US stock bull market is under pressure as 2027 begins, with an earnings shock possibly sending stocks tumbling; Goldman isn't sweating one big hurdle.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/business/finance/us-stock-bull-market-under-pressure-2027-kicks-off-2026-12-28/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://clb.org.hk/en/business/US-stock-bull-market-faces-headwinds-as-2027-begins-caa133",
+       "label_zh": "China Labour Bulletin",
+       "label_en": "China Labour Bulletin",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/markets/article/the-bull-market-looks-strong-but-an-earnings-shock-could-send-stocks-tumbling-212800122.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美联储会议纪要成焦点",
+     "title_en": "Fed minutes dominate holiday week",
+     "summary_zh": "美联储会议纪要将主导假期缩短的一周，为通胀之战提供线索。",
+     "summary_en": "Federal Reserve minutes dominate the holiday-shortened week, offering insight into the inflation fight.",
+     "links": [
+      {
+       "url": "https://hagadonenewsnetwork.com/news/2026/dec/28/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/",
+       "label_zh": "Hagadone News Network",
+       "label_en": "Hagadone News Network",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "公募转向2027年A股策略",
+     "title_en": "Funds shift 2027 A-share strategy",
+     "summary_zh": "公募基金2027年A股策略转向，认为估值底已现，“哑铃”策略换手；基金经理偏好A股资产。",
+     "summary_en": "Public funds shifted their 2027 A-share strategy, saying the valuation bottom has appeared and rotating a 'barbell' approach; managers favor A-share assets.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261229/3fa255d81027c37ad68ffdc54e0633da.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://emwap.eastmoney.com/a/202612293966076897.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://finance.caixin.com/2026-12-28/102519703.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "2027年货币政策延续宽松",
+     "title_en": "China monetary policy to stay loose",
+     "summary_zh": "21财经称2027年中国货币政策将延续宽松，更重实效。",
+     "summary_en": "21st Century Business Herald said China's monetary policy will remain accommodative in 2027, with more emphasis on effectiveness.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261229/1836a409f6a14504eb52728386ab01a4.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美贫富消费差距收窄",
+     "title_en": "US spending gap narrows",
+     "summary_zh": "达拉斯联储研究发现，美国高收入与低收入人群的消费差距正在收窄。",
+     "summary_en": "Dallas Fed research found the spending gap between wealthy and lower-income Americans is narrowing.",
+     "links": [
+      {
+       "url": "https://fortworthinc.com/news/dallas-fed-research-finds-spending-gap-narrowing-between-wea/",
+       "label_zh": "Fort Worth Inc.",
+       "label_en": "Fort Worth Inc.",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "美国空袭古巴 古巴宣布断交",
+     "title_en": "US strikes Cuba; Havana severs ties",
+     "summary_zh": "美军空袭哈瓦那军事设施和海军船厂，特朗普称打击“完全成功”并警告可能进一步行动。古巴宣布与美国断交并称将军事回应，多国谴责，联合国秘书长也予以谴责。",
+     "summary_en": "The US struck military facilities and a naval shipyard in Havana; Trump called it a 'complete success' and warned of more action. Cuba severed diplomatic ties and vowed a military response, drawing condemnation from many countries and the UN chief.",
+     "links": [
+      {
+       "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b324360e4b0e42f8f04b699&columnId=5b16573ae4b02a9fe2d558f9",
+       "label_zh": "北京日报",
+       "label_en": "北京日报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
+       "label_zh": "Axios",
+       "label_en": "Axios",
+       "side": "us"
+      },
+      {
+       "url": "https://app.xinhuanet.com/news/article.html?articleId=20261228b29118fbc3fa4380882b07193d72b663",
+       "label_zh": "新华网客户端",
+       "label_en": "新华网客户端",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普放行芯片管制法案",
+     "title_en": "Trump lets China chip curbs become law",
+     "summary_zh": "特朗普称不会签署《出口管制现代化法案》但允许其生效，中国外交部谴责此举严重损害双边关系并称将坚决反制。",
+     "summary_en": "Trump said he will not sign the Export Control Modernization Act but will let it take effect; China's Foreign Ministry condemned it as seriously harming bilateral ties and vowed countermeasures.",
+     "links": [
+      {
+       "url": "https://cn.nytimes.com/usa/20261228/trump-says-he-will-not-sign-ai-chip-bills/",
+       "label_zh": "纽约时报中文网",
+       "label_en": "纽约时报中文网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.theglobeandmail.com/investing/markets/stocks/MU-Q/pressreleases/9455361/warren-buffett-s-playbook-for-stock-market-crashes-how-to-apply-it-to-ai-stocks/",
+       "label_zh": "The Globe and Mail",
+       "label_en": "The Globe and Mail",
+       "side": "us"
+      },
+      {
+       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E4%B8%AD%E5%9B%BD%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AB%8B%E6%B3%95-%E4%B8%A5%E9%87%8D%E6%8D%9F%E5%AE%B3%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB-%E9%87%8D%E7%94%B3-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称台湾是中国一部分",
+     "title_en": "Trump calls Taiwan part of China",
+     "summary_zh": "特朗普表示台湾是中国的一部分，外交部作出回应；《纽约时报》称其言论暗示重大政策转变。",
+     "summary_en": "Trump said Taiwan is part of China, prompting a Foreign Ministry response; the New York Times said his remarks hint at a major policy shift.",
+     "links": [
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34802452",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.forbes.com/sites/conormurray/2026/12/28/trump-shocks-by-calling-taiwan-part-of-china-diplomatic-malpractice/",
+       "label_zh": "Forbes",
+       "label_en": "Forbes",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "伊朗拒绝与美国直接谈判",
+     "title_en": "Iran rejects direct US talks",
+     "summary_zh": "伊朗拒绝美国提出的就战争问题直接谈判的提议。",
+     "summary_en": "Iran rejected a US move for direct negotiations over the war.",
+     "links": [
+      {
+       "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美拟对加拿大汽车加征关税",
+     "title_en": "US may hike Canadian auto tariffs",
+     "summary_zh": "CNBC报道，特朗普可能自1月1日起将加拿大汽车及零部件关税提高至50%。",
+     "summary_en": "CNBC reported Trump could raise tariffs on Canadian vehicles and auto parts to 50% starting Jan. 1.",
+     "links": [
+      {
+       "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "明年起调整部分商品关税",
+     "title_en": "China to adjust some tariffs in 2027",
+     "summary_zh": "中国宣布自2027年1月1日起调整部分商品关税税率税目，官方称旨在促发展、惠民生。",
+     "summary_en": "China will adjust tariff rates and categories on some goods from Jan. 1, 2027, in a move officials say aims to promote development and benefit livelihoods.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612283965630387.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://epaper.tianjinwe.com/tjrb/html/2026-12/29/content_143082_4155800.htm",
+       "label_zh": "天津日报",
+       "label_en": "天津日报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.bjnews.com.cn/detail/1798461798129137.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "外交部提醒暂勿前往古巴",
+     "title_en": "China advises against travel to Cuba",
+     "summary_zh": "在美国对古巴发动打击后，中国外交部提醒中国公民近期暂勿前往古巴。",
+     "summary_en": "After the US strikes on Cuba, China's Foreign Ministry advised Chinese citizens not to travel to Cuba in the near term.",
+     "links": [
+      {
+       "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b324360e4b0e42f8f04b699&columnId=5b16573ae4b02a9fe2d558f9",
+       "label_zh": "北京日报",
+       "label_en": "北京日报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "围堵女教师事件学生停课",
+     "title_en": "Students suspended over teacher incident",
+     "summary_zh": "围堵女教师事件的涉事学生被停课，家长道歉。",
+     "summary_en": "Students involved in surrounding a female teacher were suspended, and their parents apologized.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%9B%B4%E5%A0%B5%E5%A5%B3%E6%95%99%E5%B8%88%E6%B6%89%E4%BA%8B%E5%AD%A6%E7%94%9F%E5%81%9C%E8%AF%BE%E5%AE%B6%E9%95%BF%E9%81%93%E6%AD%89%23&t=31&band_rank=12&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "多地宣布结婚发钱",
+     "title_en": "Multiple regions offer marriage subsidies",
+     "summary_zh": "中国多地宣布向结婚新人发放补贴。",
+     "summary_en": "Several regions in China announced cash subsidies for newlyweds.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E4%BA%86%23&t=31&band_rank=21&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "黑土地体检指标不断转优",
+     "title_en": "Black soil health indicators improving",
+     "summary_zh": "中国黑土地的体检指标不断转优。",
+     "summary_en": "Health indicators for China's black soil are continuing to improve.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E9%BB%91%E5%9C%9F%E5%9C%B0%E4%BD%93%E6%A3%80%E6%8C%87%E6%A0%87%E4%B8%8D%E6%96%AD%E8%BD%AC%E4%BC%98%23&t=31&band_rank=3&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "国会两党质疑对古巴打击",
+     "title_en": "Congress split over Cuba strikes",
+     "summary_zh": "民主党议员称对古巴打击“违宪”，参议员质疑法律依据；共和党议员则称这是古巴人“起义”的机会。民主党誓言约束特朗普但选项有限。",
+     "summary_en": "Democratic lawmakers called the Cuba strikes 'unconstitutional' and senators questioned the legal basis, while a Republican lawmaker called it a chance for Cubans to 'rise up.' Democrats vowed to rein in Trump but have limited options.",
+     "links": [
+      {
+       "url": "https://www.wypr.org/wypr-news/2026-12-28/top-maryland-democrats-vow-to-hold-white-house-accountable-over-cuba-strikes",
+       "label_zh": "WYPR",
+       "label_en": "WYPR",
+       "side": "us"
+      },
+      {
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+       "label_zh": "NPR",
+       "label_en": "NPR",
+       "side": "us"
+      },
+      {
+       "url": "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/",
+       "label_zh": "Time Magazine",
+       "label_en": "Time Magazine",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称美联储是最大敌人",
+     "title_en": "Trump calls Fed 'most dangerous enemy'",
+     "summary_zh": "特朗普将美联储称为美国“最大、最危险的敌人”，而美联储主席沃什面临更大难题。",
+     "summary_en": "Trump labeled the Federal Reserve the country's 'biggest, most dangerous enemy,' while Fed Chair Kevin Warsh faces bigger problems.",
+     "links": [
+      {
+       "url": "https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://www.fool.com/investing/2026/12/28/president-donald-trump-just-labeled-the-federal-reserve-as-the-country-s-most-dangerous-enemy-but-fed-chair-kevin-warsh-has-bigger-problems-to-deal-with/",
+       "label_zh": "The Motley Fool",
+       "label_en": "The Motley Fool",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "债务上限之争待明年",
+     "title_en": "Debt ceiling fight awaits next year",
+     "summary_zh": "债务上限之争将在明年摆到民主党与白宫面前。",
+     "summary_en": "A debt ceiling fight awaits Democrats and the White House next year.",
+     "links": [
+      {
+       "url": "https://news.bgov.com/bloomberg-government-news/debt-ceiling-fight-awaits-democrats-and-white-house-next-year",
+       "label_zh": "Bloomberg Government News",
+       "label_en": "Bloomberg Government News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫拟改革药品监管机构",
+     "title_en": "White House eyes drug regulator overhaul",
+     "summary_zh": "《经济学人》报道，白宫希望全面改革美国药品监管机构。",
+     "summary_en": "The Economist reported the White House wants to overhaul America's drugs regulator.",
+     "links": [
+      {
+       "url": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
+       "label_zh": "The Economist",
+       "label_en": "The Economist",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "美国打击古巴",
+    "en": "US strikes on Cuba",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2840673",
+    "platforms_zh": "抖音热榜、微博热搜、B站热搜",
+    "platforms_en": "Douyin, Weibo, Bilibili"
+   },
+   {
+    "zh": "古巴宣布与美国断交",
+    "en": "Cuba severs ties with US",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2841641",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "古巴称将军事回应",
+    "en": "Cuba vows military response",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2841419",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "山姆499元羊毛大衣断货",
+    "en": "Sam's Club wool coat sells out",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "黑土地体检指标转优",
+    "en": "Black soil health improves",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E9%BB%91%E5%9C%9F%E5%9C%B0%E4%BD%93%E6%A3%80%E6%8C%87%E6%A0%87%E4%B8%8D%E6%96%AD%E8%BD%AC%E4%BC%98%23&t=31&band_rank=3&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "古巴",
+    "en": "Cuba",
+    "note_zh": "美国空袭古巴引发关注",
+    "note_en": "US strikes on Cuba dominate discussion",
+    "url": "https://x.com/search?q=Cuba",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "哈瓦那",
+    "en": "Havana",
+    "note_zh": "美军空袭哈瓦那设施",
+    "note_en": "US strikes hit Havana facilities",
+    "url": "https://x.com/search?q=Havana",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "特朗普总统",
+    "en": "President Trump",
+    "note_zh": "称对古巴打击完全成功",
+    "note_en": "Calls Cuba strikes a complete success",
+    "url": "https://x.com/search?q=President%20Trump",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "委内瑞拉",
+    "en": "Venezuela",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Venezuela",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "卡斯特罗",
+    "en": "Castro",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Castro",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "0x0funky/agent-sprite-forge",
+    "repo": "",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "lang": "Python",
+    "desc_zh": "把请求变成2D游戏美术的智能体技能",
+    "desc_en": "Agent skills that turn requests into 2D game art",
+    "metric_zh": "今天 +1,490 星",
+    "metric_en": "+1,490 stars today"
+   },
+   {
+    "name": "Thysrael/Horizon",
+    "repo": "",
+    "url": "https://github.com/Thysrael/Horizon",
+    "lang": "Python",
+    "desc_zh": "用AI构建的个性化新闻雷达",
+    "desc_en": "Personal AI news radar with less noise and more signal",
+    "metric_zh": "今天 +1,851 星",
+    "metric_en": "+1,851 stars today"
+   },
+   {
+    "name": "thisnick/agent-wechat",
+    "repo": "",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "lang": "Rust",
+    "desc_zh": "开源微信客户端，支持桌面、命令行和API",
+    "desc_en": "Open source WeChat client for desktop, CLI, API and agents",
+    "metric_zh": "今天 +873 星",
+    "metric_en": "+873 stars today"
+   },
+   {
+    "name": "BitterSecurity/Decepticon",
+    "repo": "",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "lang": "Python",
+    "desc_zh": "面向红队的自主黑客智能体",
+    "desc_en": "Autonomous hacking agent for red team operations",
+    "metric_zh": "今天 +1,547 星",
+    "metric_en": "+1,547 stars today"
+   },
+   {
+    "name": "NVIDIA/warp",
+    "repo": "",
+    "url": "https://github.com/NVIDIA/warp",
+    "lang": "Python",
+    "desc_zh": "GPU加速仿真、机器人与机器学习的Python框架",
+    "desc_en": "Python framework for GPU-accelerated simulation, robotics and machine learning",
+    "metric_zh": "今天 +680 星",
+    "metric_en": "+680 stars today"
+   },
+   {
+    "name": "lusor-ai/lusor",
+    "repo": "",
+    "url": "https://github.com/lusor-ai/lusor",
+    "lang": "TypeScript",
+    "desc_zh": "在云端大规模部署真实手机供智能体使用",
+    "desc_en": "Deploy real iPhones and Android devices in the cloud for agents",
+    "metric_zh": "今天 +922 星",
+    "metric_en": "+922 stars today"
+   },
+   {
+    "name": "google/or-tools",
+    "repo": "",
+    "url": "https://github.com/google/or-tools",
+    "lang": "C++",
+    "desc_zh": "谷歌运筹优化工具集",
+    "desc_en": "Google's operations research tools",
+    "metric_zh": "今天 +604 星",
+    "metric_en": "+604 stars today"
+   },
+   {
+    "name": "yushui2022/Moltskin-Browser",
+    "repo": "",
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "lang": "Python",
+    "desc_zh": "基于Chromium的防检测指纹浏览器",
+    "desc_en": "Anti-detect fingerprint browser with isolated profiles and proxies for AI agents",
+    "metric_zh": "今天 +532 星",
+    "metric_en": "+532 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "fursonek/smooth",
+    "repo": "",
+    "url": "https://github.com/fursonek/smooth",
+    "lang": "Rust",
+    "desc_zh": "Windows 11 的 Rust 任务栏与开始菜单",
+    "desc_en": "Rust bar, start panel and window switcher for Windows 11",
+    "metric_zh": "10,569 星",
+    "metric_en": "10,569 stars"
+   },
+   {
+    "name": "yetone/alma",
+    "repo": "",
+    "url": "https://github.com/yetone/alma",
+    "lang": "Go",
+    "desc_zh": "AI智能体框架及跨平台图形客户端",
+    "desc_en": "AI agent harness and GUI client for multiple platforms",
+    "metric_zh": "7,658 星",
+    "metric_en": "7,658 stars"
+   },
+   {
+    "name": "anomalyco/bloodshot",
+    "repo": "",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "lang": "C",
+    "desc_zh": "用Blood语言编写的代码优先电影工作室",
+    "desc_en": "Code-first film studio written in Blood",
+    "metric_zh": "5,820 星",
+    "metric_en": "5,820 stars"
+   },
+   {
+    "name": "context-dot-dev/blood-browser",
+    "repo": "",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "lang": "JavaScript",
+    "desc_zh": "用Blood从零编写的无头浏览器",
+    "desc_en": "Headless browser written from scratch in Blood",
+    "metric_zh": "4,224 星",
+    "metric_en": "4,224 stars"
+   },
+   {
+    "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "repo": "",
+    "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+    "lang": "",
+    "desc_zh": "AI伴侣与图像视频生成平台评测对比",
+    "desc_en": "Reviews and comparisons of AI companion and image/video generator platforms",
+    "metric_zh": "2,613 星",
+    "metric_en": "2,613 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现并安装智能体技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 4,900,000 次安装",
+    "metric_en": "4,900,000 installs this week"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频视觉风格",
+    "desc_en": "Recreate viral YouTube 3D and animation styles in Three.js",
+    "metric_zh": "7,427 星",
+    "metric_en": "7,427 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI智能体使用的浏览器自动化命令行工具",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 2,300,000 次安装",
+    "metric_en": "2,300,000 installs this week"
+   },
+   {
+    "name": "Misakago/langcore-live2d-studio",
+    "repo": "",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc_zh": "开源WebGL2动画与面捕工作台",
+    "desc_en": "Open source WebGL2 animation and face capture studio",
+    "metric_zh": "4,195 星",
+    "metric_en": "4,195 stars"
+   },
+   {
+    "name": "adaptyteam/paywall-expert",
+    "repo": "",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "lang": "Python",
+    "desc_zh": "付费墙与定价决策的Claude技能",
+    "desc_en": "Claude skill for paywall and pricing decisions",
+    "metric_zh": "1,257 星",
+    "metric_en": "1,257 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 296,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 48,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
