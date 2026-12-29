@@ -1,0 +1,803 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T08:42:10-05:00",
+ "must_know": [
+  {
+   "zh": "美国对古巴哈瓦那军事设施发动空袭，特朗普称行动全面成功，多国表示反对或关切。",
+   "en": "The US launched airstrikes on military facilities in Havana, with Trump calling the operation fully successful and many countries voicing opposition or concern.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.dw.com/zh/%E7%8E%8B%E6%AF%85%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%90%8C%E6%97%B6%E7%A7%B0%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%85%B7%E5%8E%86%E5%8F%B2%E6%80%A7/a-80312982"
+  },
+  {
+   "zh": "特朗普两度公开将台湾与中国连结并拒签晶片管制法案，引发美国对台政策转向的担忧。",
+   "en": "Trump twice publicly linked Taiwan with China and refused to sign a chip control bill, raising concerns of a shift in US Taiwan policy.",
+   "topic": "us_china_world",
+   "index": 1,
+   "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261229-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%A4%E5%BA%A6%E5%85%AC%E5%BC%80%E5%B0%86%E5%8F%B0%E6%B9%BE%E4%B8%8E%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%BB%93-%E7%BA%BD%E6%97%B6-%E8%AD%A6%E5%91%8A%E7%BE%8E%E8%BF%91%E5%8D%8A%E4%B8%96%E7%BA%AA%E5%AF%B9%E5%8F%B0%E6%94%BF%E7%AD%96%E6%81%90%E8%BF%8E%E9%87%8D%E5%A4%A7%E8%BD%AC%E5%8F%98"
+  },
+  {
+   "zh": "“鸿茅药酒事件”当事人谭秦东因心衰引发多器官衰竭去世，年仅47岁。",
+   "en": "Tan Qindong, the doctor at the center of the Hongmao medicinal liquor case, died at 47 from multi-organ failure.",
+   "topic": "china",
+   "index": 1,
+   "url": "https://www.zhihu.com/question/2121255493725316972"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "摩尔线程发布消费级显卡S180",
+     "title_en": "Moore Threads unveils consumer GPU S180",
+     "summary_zh": "摩尔线程在MUSA开发者大会上发布新一代消费级全功能显卡S180，引发对国产通用GPU产业路线的讨论。",
+     "summary_en": "Moore Threads launched its new consumer full-function GPU S180 at its MUSA developer conference, sparking discussion on the path for domestic general-purpose GPUs.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121200531624544102",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "京东启动“涅槃计划”保员工岗位",
+     "title_en": "JD.com launches 'Nirvana Plan' to protect jobs",
+     "summary_zh": "京东宣布在宿迁落地全球首个智能体全球运控中心，并启动“涅槃计划”，希望在AI时代尽可能保住员工岗位。",
+     "summary_en": "JD.com announced the world's first agent global operations center in Suqian and launched a 'Nirvana Plan' aimed at preserving employee jobs in the AI era.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121281641649922051",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "新加坡起诉Megaspeed涉英伟达芯片转运",
+     "title_en": "Singapore charges Megaspeed over Nvidia chip diversion",
+     "summary_zh": "新加坡对Megaspeed提起刑事指控，该公司被指成为英伟达芯片流向中国的渠道。",
+     "summary_en": "Singapore brought criminal charges against Megaspeed, which is accused of being a conduit for Nvidia chips flowing to China.",
+     "links": [
+      {
+       "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/JCXGiVJ41yw",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "ChatGPT输入框可预测用户下一句话",
+     "title_en": "ChatGPT input box can predict next sentence",
+     "summary_zh": "OpenAI在Codex中测试输入框预测功能，可猜测用户要修改的内容，引发讨论。",
+     "summary_en": "OpenAI is testing input-box predictions in Codex that guess what users want to edit, prompting discussion.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2120977077507847315",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "DeepSeek同预算发现更多安全漏洞",
+     "title_en": "DeepSeek finds more security flaws on same budget",
+     "summary_zh": "报道称DeepSeek在相同预算下发现的安全漏洞数量是前沿模型的三倍。",
+     "summary_en": "A report says DeepSeek found three times more security flaws than frontier models on the same budget.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=LRYsGi1WNaw",
+       "label_zh": "YouTube · Yahoo Finance",
+       "label_en": "YouTube · Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "明年起调整部分商品关税税率税目",
+     "title_en": "China to adjust tariffs on some goods from next year",
+     "summary_zh": "中国宣布自明年1月1日起调整部分商品关税税率税目，媒体解读其对消费的实惠与便利。",
+     "summary_en": "China announced adjustments to tariff rates and categories on some goods starting January 1, with media explaining the benefits for consumers.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612283965630387.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.thepaper.cn/newsDetail_forward_34808749",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "四类贷款贴息政策延长至2027年底",
+     "title_en": "Four loan subsidy policies extended to end-2027",
+     "summary_zh": "中国将四类贷款贴息政策延长至2027年底。",
+     "summary_en": "China extended four categories of loan interest subsidy policies through the end of 2027.",
+     "links": [
+      {
+       "url": "https://www.zaobao.com.sg/news/china/story20261229-10220314",
+       "label_zh": "联合早报",
+       "label_en": "联合早报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "央行法二审写入宏观审慎目标",
+     "title_en": "Central bank law revision adds macroprudential goal",
+     "summary_zh": "央行法二审稿写入宏观审慎目标，为防范化解系统性风险提供法律依据。",
+     "summary_en": "The second review of the central bank law added a macroprudential objective, providing a legal basis for preventing systemic risks.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261229/herald/8f176748dcb7b12f15b3f1f3fca2eeaf.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "56%新兴市场主动基金超配A股港股",
+     "title_en": "56% of EM active funds overweight A-shares, HK",
+     "summary_zh": "报道称56%的新兴市场主动基金超配A股和港股，外资正在重估中国资产。",
+     "summary_en": "A report says 56% of emerging-market active funds are overweight A-shares and Hong Kong stocks as foreign investors reassess Chinese assets.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261229/herald/d69d1d46ead023f4190035c022c9ef48.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "永泰能源股价首次低于1元",
+     "title_en": "Yongtai Energy stock falls below 1 yuan",
+     "summary_zh": "永泰能源A股股票首次低于1元，存在可能被终止上市的风险。",
+     "summary_en": "Yongtai Energy's A-share price fell below 1 yuan for the first time, raising the risk of delisting.",
+     "links": [
+      {
+       "url": "https://wap.eastmoney.com/a/202612293966958685.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "美国空袭古巴哈瓦那军事设施",
+     "title_en": "US launches airstrikes on Cuba",
+     "summary_zh": "特朗普下令对古巴哈瓦那军事设施及海军造船厂发动“精准打击”，称行动全面成功；古巴示威，多国抗议，中国、英国等表示反对或无法支持。",
+     "summary_en": "Trump ordered 'precision strikes' on military facilities and a naval shipyard in Havana, calling the operation fully successful; Cuba protested, global demonstrations followed, and China and the UK voiced opposition or inability to support it.",
+     "links": [
+      {
+       "url": "https://www.dw.com/zh/%E7%8E%8B%E6%AF%85%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%90%8C%E6%97%B6%E7%A7%B0%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%85%B7%E5%8E%86%E5%8F%B2%E6%80%A7/a-80312982",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.whitehouse.gov/videos/president-trump-takes-action-to-eliminate-cubas-drone-missile-threat-to-the-american-homeland/",
+       "label_zh": "The White House (.gov)",
+       "label_en": "The White House (.gov)",
+       "side": "us"
+      },
+      {
+       "url": "https://china.chinadaily.com.cn/a/202612/29/WS6b336c05e4b0e14252fd3eff.html",
+       "label_zh": "China Daily",
+       "label_en": "China Daily",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普涉台表态引发政策转向担忧",
+     "title_en": "Trump's Taiwan remarks raise policy shift concerns",
+     "summary_zh": "特朗普两度公开将台湾与中国连结，并拒签晶片管制法案，《纽时》警告美对台政策恐迎重大转变。",
+     "summary_en": "Trump twice publicly linked Taiwan with China and refused to sign a chip control bill, prompting warnings of a major shift in US Taiwan policy.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261229-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%A4%E5%BA%A6%E5%85%AC%E5%BC%80%E5%B0%86%E5%8F%B0%E6%B9%BE%E4%B8%8E%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%BB%93-%E7%BA%BD%E6%97%B6-%E8%AD%A6%E5%91%8A%E7%BE%8E%E8%BF%91%E5%8D%8A%E4%B8%96%E7%BA%AA%E5%AF%B9%E5%8F%B0%E6%94%BF%E7%AD%96%E6%81%90%E8%BF%8E%E9%87%8D%E5%A4%A7%E8%BD%AC%E5%8F%98",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中美延长贸易休战六个月",
+     "title_en": "US and China extend trade truce by six months",
+     "summary_zh": "中美将贸易休战延长六个月，但更严格的美国芯片出口管制考验两国关系。",
+     "summary_en": "The US and China extended their trade truce for another six months, while tougher US chip export controls test the relationship.",
+     "links": [
+      {
+       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      },
+      {
+       "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+       "label_zh": "PBS",
+       "label_en": "PBS",
+       "side": "us"
+      },
+      {
+       "url": "https://mykn.kuehne-nagel.com/news/article/us-and-china-extend-trade-truce-for-another",
+       "label_zh": "Kuehne+Nagel",
+       "label_en": "Kuehne+Nagel",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "王毅称2026年是中美关系标志性年份",
+     "title_en": "Wang Yi calls 2026 historic year for US-China ties",
+     "summary_zh": "王毅表示2026年是中美关系史上具有历史性、标志性的年份，同时谴责美国对古巴动武。",
+     "summary_en": "Wang Yi said 2026 was a historic and landmark year in US-China relations, while condemning the US strike on Cuba.",
+     "links": [
+      {
+       "url": "https://www.bjnews.com.cn/detail/1798535640129758.html",
+       "label_zh": "新京报",
+       "label_en": "新京报",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      },
+      {
+       "url": "https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "普京承认俄导弹误入芬兰领空",
+     "title_en": "Putin admits Russian missile entered Finnish airspace",
+     "summary_zh": "普京承认俄制巡航导弹因技术故障偏离航线进入芬兰领空，芬兰总统与普京通话讨论此事。",
+     "summary_en": "Putin acknowledged a Russian cruise missile deviated into Finnish airspace due to a technical fault, and Finland's president discussed it with him by phone.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121162524976603849",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "网传南大碎尸案疑告破",
+     "title_en": "Reports say Nanjing dismemberment case may be solved",
+     "summary_zh": "网传“南大碎尸案”疑似告破、一名91岁男子被捕，警方称以官方通报为准。",
+     "summary_en": "Online reports say the Nanjing dismemberment case may be solved with a 91-year-old man arrested; police said to refer to official announcements.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121283716538557485",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "鸿茅药酒事件当事人谭秦东去世",
+     "title_en": "Tan Qindong of Hongmao case dies at 47",
+     "summary_zh": "“鸿茅药酒事件”当事人谭秦东因心衰引发多器官衰竭去世，年仅47岁；此前其求职被拒引发关注。",
+     "summary_en": "Tan Qindong, the doctor at the center of the Hongmao medicinal liquor case, died at 47 from multi-organ failure; his earlier job rejection had drawn attention.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121255493725316972",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%B1%82%E8%81%8C%E6%B0%91%E8%90%A5%E5%8C%BB%E9%99%A2%E8%A2%AB%E6%8B%92%E4%B9%8B%E9%97%A8%E5%A4%96&t=31&band_rank=13&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "2027年“两新”政策与国补细则发布",
+     "title_en": "China unveils 2027 'two new' policies and subsidies",
+     "summary_zh": "2027年“两新”政策发布，突出精准化精细化要求，汽车补贴细则及以旧换新服务机构遴选结果同步公布。",
+     "summary_en": "China released its 2027 'two new' policies emphasizing precision, along with auto subsidy rules and selected trade-in service agencies.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261229_3346605.shtml",
+       "label_zh": "中国经济网",
+       "label_en": "中国经济网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13133214.html",
+       "label_zh": "深圳政府在线",
+       "label_en": "深圳政府在线",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "国资委重磅发声",
+     "title_en": "SASAC makes major statement",
+     "summary_zh": "国资委发布重要表态，具体内容未在条目中展开。",
+     "summary_en": "China's state-owned assets regulator made a major statement; details were not specified in the item.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%B5%84%E5%A7%94%E9%87%8D%E7%A3%85%E5%8F%91%E5%A3%B0%23&t=31&band_rank=25&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "抗癌核药关键原料镭226成功提炼",
+     "title_en": "Key material for cancer nuclear medicine extracted",
+     "summary_zh": "抗癌核药关键原料镭226被成功提炼。",
+     "summary_en": "Radium-226, a key raw material for cancer nuclear medicine, has been successfully extracted.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E6%8A%97%E7%99%8C%E6%A0%B8%E8%8D%AF%E5%85%B3%E9%94%AE%E5%8E%9F%E6%96%99%E9%95%AD226%E8%A2%AB%E6%88%90%E5%8A%9F%E6%8F%90%E7%82%BC%23&t=31&band_rank=30&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "白宫拟改革美国药品监管机构",
+     "title_en": "White House seeks to overhaul US drug regulator",
+     "summary_zh": "报道称白宫希望全面改革美国药品监管机构。",
+     "summary_en": "The White House wants to overhaul America's drugs regulator, according to a report.",
+     "links": [
+      {
+       "url": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
+       "label_zh": "The Economist",
+       "label_en": "The Economist",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "民主党最高法院改革推动获中期选举势头",
+     "title_en": "Democrats' Supreme Court reform push gains momentum",
+     "summary_zh": "民主党推动最高法院改革的努力在中期选举前获得势头。",
+     "summary_en": "Democrats' push to reform the Supreme Court is gaining momentum ahead of the midterms.",
+     "links": [
+      {
+       "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
+       "label_zh": "Axios",
+       "label_en": "Axios",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "霍姆斯律师出庭寻求推翻定罪",
+     "title_en": "Holmes lawyers seek to overturn conviction",
+     "summary_zh": "Theranos创始人伊丽莎白·霍姆斯的律师出庭，试图推翻其定罪。",
+     "summary_en": "Lawyers for Theranos founder Elizabeth Holmes went to court seeking to throw out her conviction.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=NjoqhFcGNDE",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "得州火车脱轨致高速公路关闭",
+     "title_en": "Texas train derailment shuts down highway",
+     "summary_zh": "美国得克萨斯州发生火车脱轨事故，导致一条高速公路关闭。",
+     "summary_en": "A train derailment in Texas shut down a highway.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/Z2KpSpmsIu4",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国东北部风暴致至少五人死亡",
+     "title_en": "Northeast storm kills at least five",
+     "summary_zh": "美国东北部一场风暴造成至少五人死亡。",
+     "summary_en": "A storm in the northeastern US killed at least five people.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=AlDWUS9C8JM",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "美顺与长生",
+    "en": "Meishun and Changsheng",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜、抖音热榜",
+    "platforms_en": "Weibo, Zhihu, Douyin"
+   },
+   {
+    "zh": "2027春晚分会场发布",
+    "en": "2027 Spring Festival Gala venues announced",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%232027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%8F%91%E5%B8%83%23&t=31&band_rank=19&Refer=top",
+    "platforms_zh": "微博热搜、抖音热榜",
+    "platforms_en": "Weibo, Douyin"
+   },
+   {
+    "zh": "谭秦东去世",
+    "en": "Tan Qindong dies",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%B1%82%E8%81%8C%E6%B0%91%E8%90%A5%E5%8C%BB%E9%99%A2%E8%A2%AB%E6%8B%92%E4%B9%8B%E9%97%A8%E5%A4%96&t=31&band_rank=13&Refer=top",
+    "platforms_zh": "微博热搜、知乎热榜",
+    "platforms_en": "Weibo, Zhihu"
+   },
+   {
+    "zh": "2027国补汽车补贴细则",
+    "en": "2027 auto subsidy rules",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=2027%E5%9B%BD%E8%A1%A5%E6%B1%BD%E8%BD%A6%E8%A1%A5%E8%B4%B4%E7%BB%86%E5%88%99&t=31&band_rank=12&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "C罗呼吁停止战争",
+    "en": "Ronaldo urges end to wars",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2842116",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   }
+  ],
+  "us": [
+   {
+    "zh": "古巴",
+    "en": "Cuba",
+    "note_zh": "美国空袭古巴引发关注",
+    "note_en": "US airstrikes on Cuba",
+    "url": "https://x.com/search?q=Cuba",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "特朗普",
+    "en": "Trump",
+    "note_zh": "下令打击古巴并发表讲话",
+    "note_en": "Ordered Cuba strikes, gave remarks",
+    "url": "https://x.com/search?q=Trump",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "哈瓦那",
+    "en": "Havana",
+    "note_zh": "古巴首都遭美国空袭",
+    "note_en": "Cuban capital hit by US strikes",
+    "url": "https://x.com/search?q=Havana",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "俄罗斯",
+    "en": "Russia",
+    "note_zh": "克宫回应特朗普是否告知普京",
+    "note_en": "Kremlin responds on Cuba strike briefing",
+    "url": "https://x.com/search?q=Russia",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "委内瑞拉",
+    "en": "Venezuela",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://x.com/search?q=Venezuela",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "0x0funky/agent-sprite-forge",
+    "repo": "",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "lang": "Python",
+    "desc_zh": "将需求转为2D游戏美术与可玩游戏的技能",
+    "desc_en": "Agent skills that turn requests into 2D game art and playable games",
+    "metric_zh": "今天 +2,028 星",
+    "metric_en": "+2,028 stars today"
+   },
+   {
+    "name": "BitterSecurity/Decepticon",
+    "repo": "",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "lang": "Python",
+    "desc_zh": "面向红队的自主黑客智能体",
+    "desc_en": "Autonomous hacking agent for red team operations",
+    "metric_zh": "今天 +2,514 星",
+    "metric_en": "+2,514 stars today"
+   },
+   {
+    "name": "Thysrael/Horizon",
+    "repo": "",
+    "url": "https://github.com/Thysrael/Horizon",
+    "lang": "Python",
+    "desc_zh": "用AI构建的个人新闻雷达",
+    "desc_en": "Personal AI news radar that filters noise for signal",
+    "metric_zh": "今天 +1,223 星",
+    "metric_en": "+1,223 stars today"
+   },
+   {
+    "name": "thisnick/agent-wechat",
+    "repo": "",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "lang": "Rust",
+    "desc_zh": "开源微信桌面客户端，支持CLI与API",
+    "desc_en": "Open source WeChat desktop client with CLI, API and agent support",
+    "metric_zh": "今天 +1,875 星",
+    "metric_en": "+1,875 stars today"
+   },
+   {
+    "name": "shinyobjectz/raea",
+    "repo": "",
+    "url": "https://github.com/shinyobjectz/raea",
+    "lang": "TypeScript",
+    "desc_zh": "用AI生成视频、动效、3D与游戏的渲染引擎",
+    "desc_en": "Render engine turning AI prompts into videos, motion graphics, 3D and games",
+    "metric_zh": "今天 +222 星",
+    "metric_en": "+222 stars today"
+   },
+   {
+    "name": "infiniflow/ragflow",
+    "repo": "",
+    "url": "https://github.com/infiniflow/ragflow",
+    "lang": "Go",
+    "desc_zh": "面向智能体的检索增强生成数据库",
+    "desc_en": "Agent-native retrieval-augmented generation database and context infrastructure",
+    "metric_zh": "今天 +273 星",
+    "metric_en": "+273 stars today"
+   },
+   {
+    "name": "Panniantong/Agent-Reach",
+    "repo": "",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "lang": "Python",
+    "desc_zh": "让智能体读取搜索多个社交平台的命令行工具",
+    "desc_en": "CLI giving agents read and search access to social platforms",
+    "metric_zh": "今天 +1,682 星",
+    "metric_en": "+1,682 stars today"
+   },
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "面向工程师的智能体技能集合",
+    "desc_en": "Collection of agent skills for engineers",
+    "metric_zh": "今天 +1,073 星",
+    "metric_en": "+1,073 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "fursonek/smooth",
+    "repo": "",
+    "url": "https://github.com/fursonek/smooth",
+    "lang": "Rust",
+    "desc_zh": "用Rust写的Windows 11任务栏与开始菜单",
+    "desc_en": "Rust-written bar, home panel, Start menu and window switcher for Windows 11",
+    "metric_zh": "11,543 星",
+    "metric_en": "11,543 stars"
+   },
+   {
+    "name": "yetone/alma",
+    "repo": "",
+    "url": "https://github.com/yetone/alma",
+    "lang": "Go",
+    "desc_zh": "AI智能体运行框架与跨平台图形客户端",
+    "desc_en": "AI agent harness and GUI client for multiple platforms",
+    "metric_zh": "7,965 星",
+    "metric_en": "7,965 stars"
+   },
+   {
+    "name": "anomalyco/bloodshot",
+    "repo": "",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "lang": "C",
+    "desc_zh": "用Blood语言编写的代码优先电影工作室",
+    "desc_en": "Code-first film studio written in Blood",
+    "metric_zh": "6,464 星",
+    "metric_en": "6,464 stars"
+   },
+   {
+    "name": "context-dot-dev/blood-browser",
+    "repo": "",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "lang": "JavaScript",
+    "desc_zh": "用Blood从零编写的无头浏览器",
+    "desc_en": "Headless browser written from scratch in Blood",
+    "metric_zh": "4,652 星",
+    "metric_en": "4,652 stars"
+   },
+   {
+    "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "repo": "",
+    "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+    "lang": "",
+    "desc_zh": "AI伴侣与图像视频生成平台评测对比",
+    "desc_en": "Reviews and comparisons of AI companion and image/video generator platforms",
+    "metric_zh": "3,151 星",
+    "metric_en": "3,151 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现并安装智能体技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 4,900,000 次安装",
+    "metric_en": "4,900,000 installs this week"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频频道视觉风格",
+    "desc_en": "Recreates viral YouTube channel visual styles in Three.js and Canvas",
+    "metric_zh": "7,648 星",
+    "metric_en": "7,648 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI智能体使用的浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 2,300,000 次安装",
+    "metric_en": "2,300,000 installs this week"
+   },
+   {
+    "name": "Misakago/langcore-live2d-studio",
+    "repo": "",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc_zh": "开源WebGL2动画与面捕工作台",
+    "desc_en": "Open source WebGL2 animation and face capture workbench",
+    "metric_zh": "4,224 星",
+    "metric_en": "4,224 stars"
+   },
+   {
+    "name": "superdesk-one/superdesk",
+    "repo": "",
+    "url": "https://github.com/superdesk-one/superdesk",
+    "lang": "",
+    "desc_zh": "浏览器内的股票与加密市场雷达",
+    "desc_en": "Browser-based tokenized stock prices and crypto/stock market radars",
+    "metric_zh": "2,050 星",
+    "metric_en": "2,050 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 293,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 47,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
