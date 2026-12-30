@@ -1,0 +1,873 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T17:05:00-05:00",
+ "must_know": [
+  {
+   "zh": "美国空袭古巴，古巴宣布断交并在联合国谴责，白宫称因中俄伊朗在古巴活动。",
+   "en": "The US struck Cuba; Havana cut ties and condemned it at the UN, while the White House cited Chinese, Russian and Iranian activity there.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://cn.chinadaily.com.cn/a/202612/30/WS6b350827e4b0e14252fd4390.html"
+  },
+  {
+   "zh": "美联储12月会议纪要显示官员强烈倾向2027年进一步加息，美股下跌。",
+   "en": "Fed December minutes show officials strongly leaned toward more rate hikes in 2027, and US stocks fell.",
+   "topic": "finance",
+   "index": 0,
+   "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+  },
+  {
+   "zh": "《纽约时报》报道马斯克秘密利用Anthropic模型训练Grok。",
+   "en": "The New York Times reported that Musk secretly used Anthropic's AI model to train Grok.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261230-spacex%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%A7%98%E5%AF%86%E5%88%A9%E7%94%A8anthropic%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83grok"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "马斯克被曝复制Anthropic模型训练Grok",
+     "title_en": "Musk accused of copying Anthropic AI for Grok",
+     "summary_zh": "《纽约时报》报道马斯克秘密利用Anthropic模型训练Grok；另有报道称谷歌两款Gemini 4代码被盗。",
+     "summary_en": "The New York Times reports Musk secretly used Anthropic's AI to train Grok; separately, Google Gemini 4 code was reportedly stolen.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261230-spacex%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%A7%98%E5%AF%86%E5%88%A9%E7%94%A8anthropic%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83grok",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.chosun.com/english/industry-en/2026/12/31/XAJPIVKHQJFB5DDQSBM65YFCME/",
+       "label_zh": "조선일보",
+       "label_en": "조선일보",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "Anthropic道歉后又曝设备指纹采集",
+     "title_en": "Anthropic faces new device fingerprinting claims",
+     "summary_zh": "Anthropic刚为Claude Desktop秘密采集设备信息道歉并移除代码，又被曝藏有两套设备指纹采集系统。",
+     "summary_en": "After apologizing for secretly collecting device data via Claude Desktop, Anthropic was again accused of hiding two device fingerprinting systems.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121624287287173614",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=Anthropic%E7%A0%94%E7%A9%B6%E5%91%98%E4%B8%BA%E4%BD%95%E6%83%B9%E4%BC%97%E6%80%92",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Meta首席AI官录音贬低人类并道歉",
+     "title_en": "Meta AI chief apologizes for slur",
+     "summary_zh": "《纽约时报》曝光Meta首席AI官闭门录音称人类太蠢、AI能取代创业者，他随后为用词道歉。",
+     "summary_en": "The New York Times exposed a closed-door recording in which Meta's AI chief called humans stupid and said AI could replace entrepreneurs; he apologized for the slur.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/gf07dzJzhss",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2121516307178861154",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "科技巨头承认扫描纸质书训练AI",
+     "title_en": "Tech giant admits scanning books for AI",
+     "summary_zh": "微博热搜称科技巨头承认以破坏性扫描纸质书的方式训练AI。",
+     "summary_en": "A Weibo trending topic says a tech giant admitted destructively scanning paper books to train AI.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23&t=31&band_rank=5&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "甲骨文与博通达成157亿美元融资安排",
+     "title_en": "Oracle, Broadcom reach $15.7B financing deal",
+     "summary_zh": "甲骨文与博通达成最高157亿美元融资安排，用于采购OpenAI定制AI芯片。",
+     "summary_en": "Oracle and Broadcom reached a financing arrangement of up to $15.7 billion to buy custom AI chips for OpenAI.",
+     "links": [
+      {
+       "url": "https://www.huxiu.com/article/4918558.html",
+       "label_zh": "虎嗅网",
+       "label_en": "虎嗅网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美联储会议纪要显示倾向进一步加息",
+     "title_en": "Fed minutes show lean toward more rate hikes",
+     "summary_zh": "12月会议纪要显示所有官员支持加息，并强烈倾向2027年进一步加息；摩根士丹利预计明年三次加息，美股下跌。",
+     "summary_en": "December minutes show all officials backed the hike and leaned strongly toward more in 2027; Morgan Stanley forecasts three hikes, and stocks fell.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/economy/policy/articles/morgan-stanley-forecasts-three-federal-142400527.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      },
+      {
+       "url": "https://beinsure.com/news/us-stock-market-dow-jones-sp500-declined-as-fed-signals-more-rate-hikes/",
+       "label_zh": "Beinsure",
+       "label_en": "Beinsure",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "金价700多专柜卖1000多的原因",
+     "title_en": "Why gold sells above 1,000 at counters",
+     "summary_zh": "微博热议金价700多元而专柜售价1000多元的原因。",
+     "summary_en": "Weibo users are discussing why gold trades above 700 yuan while retail counters sell it above 1,000.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=13&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "8家A股公司宣布增持最高30亿元",
+     "title_en": "Eight A-share firms announce buybacks",
+     "summary_zh": "今夜8家A股公司宣布增持，最高金额达30亿元。",
+     "summary_en": "Eight A-share companies announced share purchases tonight, totaling up to 3 billion yuan.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261230/herald/1a0adb9a9dc812d2e32680f159587058.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "科技巨头2027年AI资本开支或达1.2万亿",
+     "title_en": "Big Tech AI capex may hit $1.2 trillion",
+     "summary_zh": "报道称科技巨头2027年资本开支可能达到1.2万亿美元，AI基础设施支出逼近1万亿美元。",
+     "summary_en": "Reports say Big Tech capital spending could reach $1.2 trillion in 2027, with AI infrastructure spending nearing $1 trillion.",
+     "links": [
+      {
+       "url": "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/",
+       "label_zh": "PYMNTS.com",
+       "label_en": "PYMNTS.com",
+       "side": "us"
+      },
+      {
+       "url": "https://techaeris.com/2026/12/30/big-tech-ai-infrastructure-spending-2027/",
+       "label_zh": "Techaeris",
+       "label_en": "Techaeris",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "美国空袭古巴引发国际反应",
+     "title_en": "US strike on Cuba draws international reaction",
+     "summary_zh": "美国对古巴发动空袭，哈瓦那港造船厂受损，古巴宣布断交并在联合国谴责；白宫称因中俄伊朗在古巴活动，六成美国民众反对升级。",
+     "summary_en": "The US struck Cuba, damaging a Havana shipyard; Cuba cut ties and condemned it at the UN. The White House cited Chinese, Russian and Iranian activity, while 60% of Americans oppose escalation.",
+     "links": [
+      {
+       "url": "https://cn.chinadaily.com.cn/a/202612/30/WS6b350827e4b0e14252fd4390.html",
+       "label_zh": "中国日报网",
+       "label_en": "中国日报网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.voanews.com/a/white-house-says-china-uses-sites-in-cuba-to-monitor-us-military-20261230/8241862.html",
+       "label_zh": "VOA - Voice of America English News",
+       "label_en": "VOA - Voice of America English News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/simp",
+       "label_zh": "BBC",
+       "label_en": "BBC",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称与普京通话讨论俄乌战事",
+     "title_en": "Trump says he spoke with Putin on Ukraine",
+     "summary_zh": "特朗普称其与俄罗斯总统普京通话，讨论俄乌战事。",
+     "summary_en": "Trump said he held a call with Russian President Putin to discuss the Russia-Ukraine war.",
+     "links": [
+      {
+       "url": "https://news.cnr.cn/sq/20261231/t20261231_527920975.shtml",
+       "label_zh": "央广网",
+       "label_en": "央广网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://xinwen.bjd.com.cn/content/s6b351079e4b0e42f8f04d0a7.html",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "俄乌停火前互袭并交换700名战俘",
+     "title_en": "Russia, Ukraine swap 700 prisoners amid strikes",
+     "summary_zh": "俄罗斯在48小时停火前对乌克兰发动致命打击，双方同时交换700名战俘。",
+     "summary_en": "Russia launched deadly strikes on Ukraine ahead of a 48-hour ceasefire, while the two sides swapped 700 prisoners.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/wR8JiwJD4Pw",
+       "label_zh": "YouTube · NBC News",
+       "label_en": "YouTube · NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=biJ2mmAwZNM",
+       "label_zh": "YouTube · DW News",
+       "label_en": "YouTube · DW News",
+       "side": "us"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=2027%E4%BF%84%E4%B9%8C%E6%88%98%E4%BA%89%E5%B0%86%E8%B5%B0%E5%90%91%E4%BD%95%E6%96%B9",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "五角大楼报告称中国推进攻台选项",
+     "title_en": "Pentagon says China advances Taiwan options",
+     "summary_zh": "五角大楼报告称中国已推进对台军事选项；特朗普接连称“中国台湾”，引发对台独冲击的讨论。",
+     "summary_en": "A Pentagon report says China has advanced military options for Taiwan; Trump's repeated references to Taiwan as part of China sparked debate.",
+     "links": [
+      {
+       "url": "https://news.sina.com.cn/zx/2026-12-30/doc-inkfxrrw9261342.shtml",
+       "label_zh": "新浪新闻_手机新浪网",
+       "label_en": "新浪新闻_手机新浪网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.politico.com/news/2026/12/30/pentagon-warns-china-is-gearing-up-for-taiwan-01230603",
+       "label_zh": "Politico",
+       "label_en": "Politico",
+       "side": "us"
+      },
+      {
+       "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+       "label_zh": "The Japan Times",
+       "label_en": "The Japan Times",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国芯片出口管制法元旦生效",
+     "title_en": "US chip export control law takes effect",
+     "summary_zh": "美国芯片出口管制法将于元旦生效，分析关注其对中国和全球的影响及报复风险。",
+     "summary_en": "A US chip export control law takes effect on New Year's Day, with analysts weighing its impact on China and global retaliation risks.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world-20261230/8241848.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "http://www.mtairynews.com/ap/business/how-new-us-chip-export-curbs-could-impact-china-and-the-world/article_b2b8d7a6-f511-572e-956d-602ff93477f4.html",
+       "label_zh": "mtairynews.com",
+       "label_en": "mtairynews.com",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cnbc.com/video/2026/12/30/us-china-chip-curbs-risk-retaliation-not-just-rare-earths-asia-society-policy-institutes-cutler.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "2027年“国补”继续，手机退出",
+     "title_en": "China extends subsidies, phones dropped",
+     "summary_zh": "2027年消费品以旧换新“国补”继续，但手机等品类退出；深圳另对超6000元手机补贴500元。",
+     "summary_en": "China's 2027 trade-in subsidies continue, but phones are dropped; Shenzhen separately offers 500 yuan for phones over 6,000 yuan.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121572756496181193",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2846889",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91%23&t=31&band_rank=3&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中方在安理会驳斥美方抹黑",
+     "title_en": "China rebuts US at UN Security Council",
+     "summary_zh": "中方在联合国安理会讨论美国打击古巴时驳斥美方造谣抹黑，并敦促美方正视国际社会呼声。",
+     "summary_en": "China rebutted US accusations at the UN Security Council debate on the Cuba strike and urged Washington to heed international calls.",
+     "links": [
+      {
+       "url": "https://www.news.cn/world/20261230/a7b57ec0b9484470a93e00ac3a7f2f01/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://app.xinhuanet.com/news/article.html?articleId=20261230524af1166c4a47c690c15b16898fa9ad",
+       "label_zh": "新华网客户端",
+       "label_en": "新华网客户端",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261230_12088687.shtml",
+       "label_zh": "中华人民共和国外交部",
+       "label_en": "中华人民共和国外交部",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "南京警方回应南大碎尸案仍在盯办",
+     "title_en": "Nanjing police: 1996 case still pursued",
+     "summary_zh": "南京警方回应“南大碎尸案”仍在持续盯办，此前网传该案疑似告破。",
+     "summary_en": "Nanjing police said the 1996 Nanjing University dismemberment case remains under active pursuit after online rumors of a breakthrough.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121323967889928382",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "打假网红“铁头”二审获刑八年",
+     "title_en": "Influencer 'Tietou' gets 8 years on appeal",
+     "summary_zh": "打假网红“铁头”敲诈勒索案二审维持原判，获刑八年。",
+     "summary_en": "An appeals court upheld the eight-year sentence for anti-fraud influencer 'Tietou' in an extortion case.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2120921583426590427",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美团外卖、淘宝闪购被罚200万",
+     "title_en": "Meituan, Taobao Instant fined 2M yuan",
+     "summary_zh": "北京、上海市场监管部门查处美团外卖、淘宝闪购擅自修改商家价格、上架活动，各罚200万元。",
+     "summary_en": "Beijing and Shanghai regulators fined Meituan Waimai and Taobao Shangou 2 million yuan each for altering merchant prices and promotions.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121666964028520024",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "白宫就古巴行动向国会发战争权力通知",
+     "title_en": "White House sends Cuba war powers notice",
+     "summary_zh": "白宫就古巴军事行动向国会发出正式战争权力通知，众议院民主党人计划1月5日就战争权力决议投票。",
+     "summary_en": "The White House sent Congress a formal war powers notification on Cuba; House Democrats plan a January 5 vote on a war powers resolution.",
+     "links": [
+      {
+       "url": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
+       "label_zh": "PBS",
+       "label_en": "PBS",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=kDeR1FwzmLs",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=nB3d0sjxjdA",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "马里兰州因网络攻击宣布紧急状态",
+     "title_en": "Maryland declares emergency over cyberattacks",
+     "summary_zh": "马里兰州因网络攻击宣布进入紧急状态，州长摩尔就此接受采访。",
+     "summary_en": "Maryland declared a state of emergency over cyberattacks, with Governor Wes Moore discussing the response.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/4gf6Yg_nJu8",
+       "label_zh": "YouTube · CNBC Television",
+       "label_en": "YouTube · CNBC Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "科技巨头CEO将于2月就AI到国会作证",
+     "title_en": "Big Tech CEOs to testify on AI in February",
+     "summary_zh": "桑德斯邀请科技巨头CEO于2月到众议院就人工智能问题作证。",
+     "summary_en": "Sanders invited Big Tech CEOs to testify before the House in February on artificial intelligence concerns.",
+     "links": [
+      {
+       "url": "https://www.willmarradio.com/business/business_news/big-tech-ceos-will-testify-before-house-in-february-on-artificial-intelligence/collection_e1eb2c74-2e20-5368-8956-a6df26dc7cd5.html",
+       "label_zh": "Willmar Radio",
+       "label_en": "Willmar Radio",
+       "side": "us"
+      },
+      {
+       "url": "https://www.yoursourceone.com/business/big-tech-ceos-will-testify-before-house-in-february-on-artificial-intelligence/article_f97b1c19-4089-5924-bf59-809a01dfbe57.html",
+       "label_zh": "Source ONE News",
+       "label_en": "Source ONE News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cheddar.com/big-techs-a-i-leaders-called-to-testify-before-congress/",
+       "label_zh": "cheddar.com",
+       "label_en": "cheddar.com",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "纽约跨年夜加强安保，洛杉矶迎风暴",
+     "title_en": "NYC tightens New Year security; LA storm",
+     "summary_zh": "纽约警方称时代广场跨年夜无可信威胁，将部署数千警力；洛杉矶官员就强风暴发布更新。",
+     "summary_en": "NYPD sees no credible Times Square threat and will deploy thousands of officers; Los Angeles officials gave updates as a powerful storm rolled in.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=4VjJFjyo9sw",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=1KkZwOw2DOc",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "克兰西案重审：法官驳回隔离陪审团请求",
+     "title_en": "Clancy retrial: judge rejects jury sequestration",
+     "summary_zh": "马萨诸塞州法官驳回隔离陪审员及禁止粉色服装的请求，克兰西案重审将于3月进行。",
+     "summary_en": "A Massachusetts judge rejected requests to sequester jurors and ban pink clothing ahead of Lindsay Clancy's March retrial.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=DQjBwpN9ftU",
+       "label_zh": "YouTube · Reuters",
+       "label_en": "YouTube · Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=aAeIP_NJeZ0",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "2027年“国补”继续，手机退出补贴",
+    "en": "2027 subsidies continue, phones dropped",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2846889",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜",
+    "platforms_en": "Douyin, Weibo, Zhihu"
+   },
+   {
+    "zh": "中方在安理会驳斥美方造谣抹黑",
+    "en": "China rebuts US at UN Security Council",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2844604",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   },
+   {
+    "zh": "科技巨头承认扫描纸质书训练AI",
+    "en": "Tech giant admits scanning books for AI",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23&t=31&band_rank=5&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "南京警方回应南大碎尸案仍在盯办",
+    "en": "Nanjing police: 1996 case still pursued",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2121323967889928382",
+    "platforms_zh": "知乎热榜",
+    "platforms_en": "Zhihu"
+   },
+   {
+    "zh": "金价700多专柜1000多的原因",
+    "en": "Why gold sells above 1,000 at counters",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=13&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "新年快乐",
+    "en": "Happy New Year",
+    "note_zh": "跨年祝福",
+    "note_en": "New Year greetings",
+    "url": "https://x.com/search?q=Happy%20New%20Year",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "曼联",
+    "en": "#MUFC",
+    "note_zh": "曼联足球俱乐部话题",
+    "note_en": "Manchester United hashtag",
+    "url": "https://x.com/search?q=%23MUFC",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "维拉对利物浦",
+    "en": "#AVLLIV",
+    "note_zh": "阿斯顿维拉对利物浦比赛",
+    "note_en": "Aston Villa vs Liverpool match",
+    "url": "https://x.com/search?q=%23AVLLIV",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "曼联对桑德兰",
+    "en": "#MUNSUN",
+    "note_zh": "曼联对桑德兰比赛",
+    "note_en": "Man United vs Sunderland match",
+    "url": "https://x.com/search?q=%23MUNSUN",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "富勒姆对阿森纳",
+    "en": "#FULARS",
+    "note_zh": "富勒姆对阿森纳比赛",
+    "note_en": "Fulham vs Arsenal match",
+    "url": "https://x.com/search?q=%23FULARS",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "cursor/plugins",
+    "repo": "",
+    "url": "https://github.com/cursor/plugins",
+    "lang": "TypeScript",
+    "desc_zh": "Cursor插件规范与官方插件",
+    "desc_en": "Cursor plugin spec and official plugins",
+    "metric_zh": "今天 +2,631 星",
+    "metric_en": "+2,631 stars today"
+   },
+   {
+    "name": "0x0funky/agent-sprite-forge",
+    "repo": "",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "lang": "Python",
+    "desc_zh": "把需求变成2D游戏美术的智能体技能",
+    "desc_en": "Agent skills that turn requests into 2D game art",
+    "metric_zh": "今天 +2,252 星",
+    "metric_en": "+2,252 stars today"
+   },
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "来自作者.agents目录的工程师技能集",
+    "desc_en": "Engineering skills straight from the author's .agents directory",
+    "metric_zh": "今天 +1,703 星",
+    "metric_en": "+1,703 stars today"
+   },
+   {
+    "name": "OpenBMB/VoxCPM",
+    "repo": "",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "lang": "Python",
+    "desc_zh": "无分词器的多语言语音合成与克隆",
+    "desc_en": "Tokenizer-free TTS for multilingual speech and voice cloning",
+    "metric_zh": "今天 +487 星",
+    "metric_en": "+487 stars today"
+   },
+   {
+    "name": "pbakaus/impeccable",
+    "repo": "",
+    "url": "https://github.com/pbakaus/impeccable",
+    "lang": "Rust",
+    "desc_zh": "给编码智能体的设计词汇与审查工具",
+    "desc_en": "Design vocabulary and review tools for coding agents",
+    "metric_zh": "今天 +1,077 星",
+    "metric_en": "+1,077 stars today"
+   },
+   {
+    "name": "BitterSecurity/Decepticon",
+    "repo": "",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "lang": "Python",
+    "desc_zh": "面向红队的自主黑客智能体",
+    "desc_en": "Autonomous hacking agent for red teams",
+    "metric_zh": "今天 +2,028 星",
+    "metric_en": "+2,028 stars today"
+   },
+   {
+    "name": "infiniflow/ragflow",
+    "repo": "",
+    "url": "https://github.com/infiniflow/ragflow",
+    "lang": "Go",
+    "desc_zh": "检索增强生成引擎与上下文基础设施",
+    "desc_en": "Retrieval-augmented generation engine and context infrastructure",
+    "metric_zh": "今天 +626 星",
+    "metric_en": "+626 stars today"
+   },
+   {
+    "name": "thisnick/agent-wechat",
+    "repo": "",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "lang": "HTML",
+    "desc_zh": "Paused. Updates: thisnick.me/updates",
+    "desc_en": "Paused. Updates: thisnick.me/updates",
+    "metric_zh": "今天 +978 星",
+    "metric_en": "+978 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "fursonek/smooth",
+    "repo": "",
+    "url": "https://github.com/fursonek/smooth",
+    "lang": "Rust",
+    "desc_zh": "Rust写的Windows 11任务栏与开始菜单",
+    "desc_en": "Rust-made taskbar, Start menu and window switcher for Windows 11",
+    "metric_zh": "13,129 星",
+    "metric_en": "13,129 stars"
+   },
+   {
+    "name": "yetone/alma",
+    "repo": "",
+    "url": "https://github.com/yetone/alma",
+    "lang": "Go",
+    "desc_zh": "AI智能体运行框架与跨平台图形客户端",
+    "desc_en": "AI agent harness with GUI client for desktop and mobile",
+    "metric_zh": "8,262 星",
+    "metric_en": "8,262 stars"
+   },
+   {
+    "name": "anomalyco/bloodshot",
+    "repo": "",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "lang": "C",
+    "desc_zh": "用Blood语言写的代码优先电影工作室",
+    "desc_en": "Code-first film studio written in Blood",
+    "metric_zh": "7,661 星",
+    "metric_en": "7,661 stars"
+   },
+   {
+    "name": "context-dot-dev/blood-browser",
+    "repo": "",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "lang": "JavaScript",
+    "desc_zh": "用Blood从零写的无头浏览器",
+    "desc_en": "Headless browser written from scratch in Blood",
+    "metric_zh": "5,485 星",
+    "metric_en": "5,485 stars"
+   },
+   {
+    "name": "zhinea/tinydroid",
+    "repo": "",
+    "url": "https://github.com/zhinea/tinydroid",
+    "lang": "Rust",
+    "desc_zh": "50MB内存运行安卓11的模拟器",
+    "desc_en": "Android emulator running Android 11 apps in 50 MB RAM",
+    "metric_zh": "3,589 星",
+    "metric_en": "3,589 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现并安装智能体技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 5,000,000 次安装",
+    "metric_en": "5,000,000 installs this week"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频频道风格",
+    "desc_en": "Recreate viral YouTube 3D and animation channel styles in code",
+    "metric_zh": "7,985 星",
+    "metric_en": "7,985 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI智能体使用的浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents",
+    "metric_zh": "本周 2,300,000 次安装",
+    "metric_en": "2,300,000 installs this week"
+   },
+   {
+    "name": "Misakago/langcore-live2d-studio",
+    "repo": "",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc_zh": "WebGL2动画与本地动作捕捉工作台",
+    "desc_en": "WebGL2 animation and local motion capture workbench",
+    "metric_zh": "4,290 星",
+    "metric_en": "4,290 stars"
+   },
+   {
+    "name": "fournarin/claymation",
+    "repo": "",
+    "url": "https://github.com/fournarin/claymation",
+    "lang": "JavaScript",
+    "desc_zh": "用three.js做黏土定格动画的工具",
+    "desc_en": "Stop-motion clay kit for three.js with an agent skill",
+    "metric_zh": "2,096 星",
+    "metric_en": "2,096 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 291,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 46,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
