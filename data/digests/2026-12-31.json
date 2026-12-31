@@ -1,0 +1,879 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T10:28:24-05:00",
+ "must_know": [
+  {
+   "zh": "特朗普签署法律，禁止中国汽车进入美国市场至少15年，中国外交部表示强烈不满和坚决反对。",
+   "en": "Trump signed a law banning Chinese cars from the US market for at least 15 years, drawing strong opposition from China's Foreign Ministry.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://news.ifeng.com/c/8zIyn4ilL6I"
+  },
+  {
+   "zh": "习近平发表2027年新年贺词，提到“六张网”并称努力建设世界一流军队。",
+   "en": "Xi delivered his 2027 New Year address, citing the 'six networks' and pledging to build a world-class military.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160"
+  },
+  {
+   "zh": "美媒称特朗普考虑对伊朗发动新一轮大规模打击，伊朗警告已准备好重返战争。",
+   "en": "US media reported Trump is weighing new major strikes on Iran, which warned it is ready to return to war.",
+   "topic": "us_china_world",
+   "index": 1,
+   "url": "https://www.al-monitor.com/zh-hans/originals/2026/12-66"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "谷歌AI模型代码遭黑客窃取",
+     "title_en": "Google AI model code stolen in cyberattack",
+     "summary_zh": "谷歌称圣诞期间遭网络攻击，黑客窃取两款尖端AI模型代码副本；另有旧版iPhone零点击攻击的讨论。",
+     "summary_en": "Google said hackers stole code for two advanced AI models during a Christmas-period cyberattack; a separate item discusses zero-click attacks on older iPhones.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=ln01kD6hRn4",
+       "label_zh": "YouTube · BBC News 中文",
+       "label_en": "YouTube · BBC News 中文",
+       "side": "cn"
+      },
+      {
+       "url": "https://s.weibo.com/weibo?q=%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB&t=31&band_rank=20&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美科技巨头CEO将出席AI听证",
+     "title_en": "Big Tech CEOs to testify on AI",
+     "summary_zh": "美国众议院将于2月就人工智能举行听证，多家大型科技公司负责人将出席作证。",
+     "summary_en": "The US House will hold a February hearing on artificial intelligence, with several Big Tech CEOs set to testify.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Business/big-tech-ceos-testify-house-february-artificial-intelligence/story?id=139258227",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://www.theolympian.com/news/nation-world/national/article318798821.html",
+       "label_zh": "The Olympian",
+       "label_en": "The Olympian",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cheddar.com/big-techs-a-i-leaders-called-to-testify-before-congress/",
+       "label_zh": "cheddar.com",
+       "label_en": "cheddar.com",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "马斯克被指复制Anthropic的AI",
+     "title_en": "Musk accused of copying Anthropic's AI",
+     "summary_zh": "《纽约时报》报道称马斯克复制了Anthropic的人工智能技术并被发现；另有视频讨论Anthropic的相关动作。",
+     "summary_en": "The New York Times reported that Elon Musk copied Anthropic's AI technology and was caught; a separate video discusses an Anthropic move.",
+     "links": [
+      {
+       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+       "label_zh": "YouTube · Two Minute Papers",
+       "label_en": "YouTube · Two Minute Papers",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称AI领袖签署自律“宪法”",
+     "title_en": "Trump says AI leaders signed 'constitution'",
+     "summary_zh": "特朗普表示，人工智能行业领袖签署了一份用于自我监管的“宪法”。",
+     "summary_en": "Trump said AI industry leaders signed a 'constitution' to police themselves.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Politics/top-ai-leaders-meet-trump-white-house-amid/story?id=136832988",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "华为公开DUV光刻专利",
+     "title_en": "Huawei unveils DUV lithography patent",
+     "summary_zh": "华为公开一项基于深紫外光刻的六重图案化专利，讨论其挑战1.4纳米级芯片密度的可行性。",
+     "summary_en": "Huawei disclosed a DUV-based six-patterning patent, with discussion of its feasibility for 1.4nm-class chip density.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121200347935004557",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美国对进口精炼铜加征15%关税",
+     "title_en": "US imposes 15% tariff on refined copper",
+     "summary_zh": "白宫称特朗普签署公告，自2027年1月1日起对精炼铜征收15%关税；分析关注对中国的影响及全球供应格局。",
+     "summary_en": "The White House said Trump signed a proclamation imposing a 15% tariff on refined copper from January 1, 2027; analysis focuses on China's exposure and global supply.",
+     "links": [
+      {
+       "url": "https://m.10jqka.com.cn/20261231/c683462394.shtml",
+       "label_zh": "同花顺财经",
+       "label_en": "同花顺财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.scmp.com/economy/china-economy/article/3379977/why-us-new-copper-tariffs-are-causing-immediate-squeeze-china",
+       "label_zh": "South China Morning Post",
+       "label_en": "South China Morning Post",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cqrb.cn/news/87/2026-12-31/2858270.html",
+       "label_zh": "重庆日报",
+       "label_en": "重庆日报",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "A股2026年收官日超4700股上涨",
+     "title_en": "A-shares end 2026 with over 4,700 gainers",
+     "summary_zh": "A股2026年红盘收官，收官日超4700股上涨；全年先扬后抑，40只股翻倍，AI板块哑火，煤炭、银行与石油石化表现居前。",
+     "summary_en": "A-shares closed 2026 higher, with over 4,700 stocks rising on the final day; the year saw a strong start and sharp swings, 40 stocks doubling, AI cooling and coal, banks and oil among leaders.",
+     "links": [
+      {
+       "url": "https://finance.caixin.com/2026-12-31/102521251.html",
+       "label_zh": "财新",
+       "label_en": "财新",
+       "side": "cn"
+      },
+      {
+       "url": "https://wap.eastmoney.com/a/202612313969222119.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "http://www.eeo.com.cn/2026/1231/1148216.shtml",
+       "label_zh": "经济观察网",
+       "label_en": "经济观察网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美股下跌，AI不确定性升温",
+     "title_en": "US stocks fall as AI uncertainty mounts",
+     "summary_zh": "美股连续第三日下跌，AI不确定性升温；上周初请失业金人数升至18.8万，仍低于预期。",
+     "summary_en": "US stocks fell for a third straight session as AI uncertainty mounted; initial jobless claims rose to 188,000 but stayed below estimates.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.afp.com/en/stocks-wobble-investors-eye-us-rates",
+       "label_zh": "AFP.com",
+       "label_en": "AFP.com",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-010219634.html",
+       "label_zh": "Yahoo Finance",
+       "label_en": "Yahoo Finance",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "新动能对中国经济增长贡献超40%",
+     "title_en": "New drivers contribute over 40% to China growth",
+     "summary_zh": "年终报道称新动能对经济增长贡献率超40%；习近平称完成2026年经济社会发展目标，内需疲弱仍受关注。",
+     "summary_en": "Year-end reports said new growth drivers contribute over 40% to China's economy; Xi said 2026 targets were met, while weak domestic demand remains a concern.",
+     "links": [
+      {
+       "url": "https://m.21jingji.com/article/20261231/herald/fcb2c2e9e7deeb9c380802b25b76941d.html",
+       "label_zh": "21财经",
+       "label_en": "21财经",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.news.cn/20261231/011ddf6d92014b34ab16c527d79a4e79/c.html",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261231-%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%A7%B0%E5%AE%8C%E6%88%90%E4%BB%8A%E5%B9%B4%E7%BB%8F%E6%B5%8E%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%9B%AE%E6%A0%87-%E5%86%85%E9%9C%80%E7%96%B2%E5%BC%B1%E4%BB%8D%E5%8F%97%E5%85%B3%E6%B3%A8",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "特朗普签署法案禁止中国汽车进入美国",
+     "title_en": "Trump signs law banning Chinese cars",
+     "summary_zh": "特朗普签署法律，禁止中国汽车进入美国市场至少15年（至2042年）；中国外交部表示强烈不满、坚决反对。",
+     "summary_en": "Trump signed legislation banning Chinese cars from the US market for at least 15 years, through 2042; China's Foreign Ministry expressed strong dissatisfaction and firm opposition.",
+     "links": [
+      {
+       "url": "https://news.ifeng.com/c/8zIyn4ilL6I",
+       "label_zh": "凤凰网",
+       "label_en": "凤凰网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://sichuan.scol.com.cn/spsc/202612/83384736.html",
+       "label_zh": "四川新闻",
+       "label_en": "四川新闻",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普考虑对伊朗发动新一轮打击",
+     "title_en": "Trump weighs new strikes on Iran",
+     "summary_zh": "美媒称特朗普考虑对伊朗发动新一轮大规模打击，伊朗警告已准备好重返战争；以色列也在准备加入可能的行动。",
+     "summary_en": "US media reported Trump is weighing a new round of major strikes on Iran; Iran warned it is ready to return to war, and Israel is preparing to join possible action.",
+     "links": [
+      {
+       "url": "https://www.al-monitor.com/zh-hans/originals/2026/12-66",
+       "label_zh": "Al-Monitor",
+       "label_en": "Al-Monitor",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+       "label_zh": "The New York Times",
+       "label_en": "The New York Times",
+       "side": "us"
+      },
+      {
+       "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国对加拿大加征50%关税生效",
+     "title_en": "US 50% tariffs on Canada take effect",
+     "summary_zh": "美国对加拿大汽车和钢铁的新关税于元旦生效，加拿大总理卡尼誓言报复。",
+     "summary_en": "New US tariffs on Canadian autos and steel took effect on New Year's Day, with Prime Minister Carney vowing to retaliate.",
+     "links": [
+      {
+       "url": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/",
+       "label_zh": "The Hill",
+       "label_en": "The Hill",
+       "side": "us"
+      },
+      {
+       "url": "https://abcnews.com/Business/trumps-proposed-tariffs-canada-hurtle-deadline-amid-trade/story?id=135833861",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普将访华会晤习近平与普京",
+     "title_en": "Trump to meet Xi and Putin in China",
+     "summary_zh": "美国官员称特朗普下周将在中国与普京和习近平会晤；同期特朗普签署《豪猪法案》加快对台军售，五角大楼报告称中国演练台海冲突。",
+     "summary_en": "US officials said Trump will meet Putin and Xi in China next week; meanwhile he signed the Porcupine Act to speed arms sales to Taiwan, and the Pentagon said China rehearsed a Taiwan conflict.",
+     "links": [
+      {
+       "url": "https://www.voachinese.com/a/trump-signs-porcupine-act-into-law-20261230/8242010.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      },
+      {
+       "url": "https://abcnews.com/Politics/trump-meet-putin-xi-china-week-us-officials/story?id=138128914",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      },
+      {
+       "url": "https://xinwen.bjd.com.cn/content/s6b364526e4b0e42f8f04db02.html",
+       "label_zh": "京报网",
+       "label_en": "京报网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "白宫就对古巴打击正式通知国会",
+     "title_en": "White House notifies Congress on Cuba strikes",
+     "summary_zh": "白宫向国会发出正式通知，涉及周一对古巴的打击；报道称美方要求古巴交出港口等核心国有资产遭拒后发起打击。",
+     "summary_en": "The White House sent formal notice to Congress for Monday strikes against Cuba; reports said the US struck after Cuba refused to hand over core state assets including ports.",
+     "links": [
+      {
+       "url": "https://finance.eastmoney.com/a/202612313968764872.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.weareiowa.com/video/news/nation-world/white-house-sends-formal-notice-to-congress-for-monday-strikes-against-cuba/524-167bad62-59aa-45cb-b2b1-f36696b97273",
+       "label_zh": "weareiowa.com",
+       "label_en": "weareiowa.com",
+       "side": "us"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VNWRKNEU4emxiZ1A5VGhMZ3VBbTZJQjh1R1J6dFAtRzRZZEF3clB4bEV0SUdaZk51d3NFQk1UbjZ6aXF5ODlielNwdW9Hc1N1Q1RQYm5SWGgwYURaOVB3eDFOYV9xaGI5V2ExVFNYTzZJNHF2RDRyVHNBblNEVk0?oc=5",
+       "label_zh": "新华网",
+       "label_en": "新华网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "习近平发表2027年新年贺词",
+     "title_en": "Xi delivers 2027 New Year address",
+     "summary_zh": "习近平发表二〇二七年新年贺词，提到“六张网”，并称努力建设世界一流军队；《华尔街日报》称贺词展现韧性与创新形象。",
+     "summary_en": "Xi delivered his 2027 New Year address, mentioning the 'six networks' and pledging to build a world-class military; the WSJ said the speech projected resilience and innovation.",
+     "links": [
+      {
+       "url": "https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160",
+       "label_zh": "WSJ",
+       "label_en": "WSJ",
+       "side": "us"
+      },
+      {
+       "url": "https://www.zhihu.com/question/2122045653853409331",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.douyin.com/hot/2849668",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "2027年“两新”政策公布",
+     "title_en": "China unveils 2027 'two new' policy",
+     "summary_zh": "国家发展改革委、财政部印发2027年实施大规模设备更新和消费品以旧换新政策，手机、电脑等数码补贴退出。",
+     "summary_en": "The NDRC and Finance Ministry issued the 2027 policy on large-scale equipment renewal and consumer trade-ins, ending digital-device subsidies for phones and computers.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121362846495930335",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "住建工作会议提出稳住房地产市场",
+     "title_en": "Housing meeting vows to stabilize property market",
+     "summary_zh": "全国住房城乡建设工作会议提出2027年重点抓好四方面工作，努力稳住房地产市场。",
+     "summary_en": "The national housing and urban-rural construction work conference set four priorities for 2027, pledging efforts to stabilize the real estate market.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2119447663619995129",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "华为Mate 90系列降价最高千元",
+     "title_en": "Huawei cuts Mate 90 prices by up to 1,000 yuan",
+     "summary_zh": "华为官网更新Mate 90系列价格，限时优惠最高减1000元；讨论聚焦手机国补取消后厂商自行降价。",
+     "summary_en": "Huawei's website updated Mate 90 series prices with a limited-time discount of up to 1,000 yuan, amid discussion of manufacturers cutting prices after device subsidies ended.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121914420951638864",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "深圳跑山赛冠军因充电线被取消成绩",
+     "title_en": "Shenzhen trail race winner disqualified over cable",
+     "summary_zh": "深圳100跑山赛女子组第一名陈霖因携带的充电宝未配备充电线被取消成绩，引发广泛关注。",
+     "summary_en": "Chen Lin, women's winner of the Shenzhen 100 trail race, was disqualified because her power bank lacked a charging cable, sparking wide debate.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2121213885915198966",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "Snapchat就成瘾指控达成5亿美元和解",
+     "title_en": "Snapchat settles addiction claims for $500 million",
+     "summary_zh": "Snapchat母公司同意支付最高5亿美元，和解有关其产品对儿童具有成瘾性的指控。",
+     "summary_en": "Snapchat's parent company agreed to pay up to $500 million to settle claims that its product is addictive to children.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=AMv24ILVSNo",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "纽约警方加强跨年安保",
+     "title_en": "NYPD boosts New Year's Eve security",
+     "summary_zh": "纽约警方在时代广场周边设置路障并实施封路，加强跨年庆祝活动安保。",
+     "summary_en": "The NYPD set up barricades and street closures around Times Square to tighten security for New Year's celebrations.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/v1cVx2GHNgI",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普签署命令禁止向索马里汇款",
+     "title_en": "Trump bans money transfers to Somalia",
+     "summary_zh": "特朗普签署行政命令，禁止从美国向索马里汇款，报道称此举威胁当地重要生命线。",
+     "summary_en": "Trump signed an order banning money transfers from the US to Somalia, which reports said threatens a vital lifeline.",
+     "links": [
+      {
+       "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://www.mprnews.org/story/2026/12/31/trump-bans-money-transfers-us-to-somalia",
+       "label_zh": "MPR News",
+       "label_en": "MPR News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "联邦规划委员会表决特朗普华盛顿建设项目",
+     "title_en": "Federal commission votes on Trump's DC projects",
+     "summary_zh": "联邦规划委员会就特朗普在华盛顿备受争议的建设项目的进行表决；另有报道以视觉方式呈现其对首都的改造。",
+     "summary_en": "A federal planning commission voted on Trump's contested Washington construction projects; a separate report visually documents his changes to the capital.",
+     "links": [
+      {
+       "url": "https://english.elpais.com/usa/2026-12-31/trumps-washington-a-visual-look-at-the-presidents-changes-to-the-us-capital.html",
+       "label_zh": "EL PAÍS English",
+       "label_en": "EL PAÍS English",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=PZBnnMFtrXI",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "新一届国会即将就职",
+     "title_en": "New Congress set to be sworn in",
+     "summary_zh": "第120届国会三天后开始，新一批议员将赴国会山；民主党人希望在国会兑现承诺。",
+     "summary_en": "The 120th Congress begins in three days as new lawmakers head to Capitol Hill; Democrats look to fulfill promises in Congress.",
+     "links": [
+      {
+       "url": "https://thehill.com/newsletters/on-the-ballot/6308698-democrats-gop-2028-presidential-race/",
+       "label_zh": "The Hill",
+       "label_en": "The Hill",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/rbJvxZUSXPU",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=WewMPR1UXMA",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "2027新年贺词",
+    "en": "2027 New Year address",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2849668",
+    "platforms_zh": "抖音热榜、微博热搜、知乎热榜、B站热搜",
+    "platforms_en": "Douyin, Weibo, Zhihu, Bilibili"
+   },
+   {
+    "zh": "带着热爱和期许奔赴2027",
+    "en": "Heading into 2027 with hope",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2849937",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "2026年最后一天",
+    "en": "Last day of 2026",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2847170",
+    "platforms_zh": "抖音热榜、知乎热榜",
+    "platforms_en": "Douyin, Zhihu"
+   },
+   {
+    "zh": "湖南卫视跨年演唱会",
+    "en": "Hunan TV New Year concert",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A&t=31&band_rank=4&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "新年贺词金句与全文",
+    "en": "New Year address quotes and full text",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2849820",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   }
+  ],
+  "us": [
+   {
+    "zh": "新年快乐",
+    "en": "Happy New Year",
+    "note_zh": "迎接2027年的祝福",
+    "note_en": "Greetings welcoming 2027",
+    "url": "https://x.com/search?q=Happy%20New%20Year",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "跨年夜快乐",
+    "en": "Happy NYE",
+    "note_zh": "跨年夜祝福",
+    "note_en": "New Year's Eve greetings",
+    "url": "https://x.com/search?q=Happy%20NYE",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "2027快乐",
+    "en": "Happy 2027",
+    "note_zh": "迎接2027年",
+    "note_en": "Welcoming the year 2027",
+    "url": "https://x.com/search?q=Happy%202027",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "告别2026",
+    "en": "Goodbye 2026",
+    "note_zh": "告别2026年",
+    "note_en": "Saying farewell to 2026",
+    "url": "https://x.com/search?q=Goodbye%202026",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "时代广场",
+    "en": "Times Square",
+    "note_zh": "纽约跨年庆祝地点",
+    "note_en": "New York's New Year's Eve celebration site",
+    "url": "https://x.com/search?q=Times%20Square",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "0x0funky/agent-sprite-forge",
+    "repo": "",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "lang": "Python",
+    "desc_zh": "把需求变成2D游戏美术的智能体技能",
+    "desc_en": "Agent skills that turn requests into 2D game art",
+    "metric_zh": "今天 +1,251 星",
+    "metric_en": "+1,251 stars today"
+   },
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "面向工程师的智能体技能集合",
+    "desc_en": "Agent skills for real engineers, from a .agents directory",
+    "metric_zh": "今天 +1,482 星",
+    "metric_en": "+1,482 stars today"
+   },
+   {
+    "name": "KeygraphHQ/shannon",
+    "repo": "",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "lang": "TypeScript",
+    "desc_zh": "AI渗透测试工具，分析代码并验证漏洞",
+    "desc_en": "AI pentester that analyzes source code and executes real exploits",
+    "metric_zh": "今天 +178 星",
+    "metric_en": "+178 stars today"
+   },
+   {
+    "name": "opendatalab/MinerU",
+    "repo": "",
+    "url": "https://github.com/opendatalab/MinerU",
+    "lang": "Python",
+    "desc_zh": "把PDF和Office文档转成LLM可用格式",
+    "desc_en": "Converts PDFs and Office docs into LLM-ready markdown or JSON",
+    "metric_zh": "今天 +971 星",
+    "metric_en": "+971 stars today"
+   },
+   {
+    "name": "soxoj/maigret",
+    "repo": "",
+    "url": "https://github.com/soxoj/maigret",
+    "lang": "Python",
+    "desc_zh": "按用户名在3万个网站搜集个人信息",
+    "desc_en": "Collects a person's dossier by username across 30K websites",
+    "metric_zh": "今天 +134 星",
+    "metric_en": "+134 stars today"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "repo": "",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "lang": "TypeScript",
+    "desc_zh": "让智能体联网获取网页知识的平台",
+    "desc_en": "Knowledge infrastructure connecting agents to the web and a content library",
+    "metric_zh": "今天 +1,192 星",
+    "metric_en": "+1,192 stars today"
+   },
+   {
+    "name": "shinyobjectz/raea",
+    "repo": "",
+    "url": "https://github.com/shinyobjectz/raea",
+    "lang": "TypeScript",
+    "desc_zh": "用代码渲染视频、3D和游戏的引擎",
+    "desc_en": "Render engine for videos, motion graphics, 3D and games in TypeScript",
+    "metric_zh": "今天 +430 星",
+    "metric_en": "+430 stars today"
+   },
+   {
+    "name": "hatchet-dev/hatchet",
+    "repo": "",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "lang": "Go",
+    "desc_zh": "后台任务与AI智能体编排引擎",
+    "desc_en": "Orchestration engine for background tasks, AI agents and durable workflows",
+    "metric_zh": "今天 +22 星",
+    "metric_en": "+22 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "anomalyco/bloodshot",
+    "repo": "",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "lang": "C",
+    "desc_zh": "用Blood语言写的代码优先电影工作室",
+    "desc_en": "A code-first film studio written in Blood",
+    "metric_zh": "8,199 星",
+    "metric_en": "8,199 stars"
+   },
+   {
+    "name": "context-dot-dev/blood-browser",
+    "repo": "",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "lang": "JavaScript",
+    "desc_zh": "用Blood从零写的无头浏览器",
+    "desc_en": "Headless browser written from scratch in Blood, with automation and MCP",
+    "metric_zh": "5,783 星",
+    "metric_en": "5,783 stars"
+   },
+   {
+    "name": "zhinea/tinydroid",
+    "repo": "",
+    "url": "https://github.com/zhinea/tinydroid",
+    "lang": "Rust",
+    "desc_zh": "50MB内存运行安卓11的模拟器",
+    "desc_en": "Android emulator running Android 11 apps in 50 MB of RAM",
+    "metric_zh": "4,201 星",
+    "metric_en": "4,201 stars"
+   },
+   {
+    "name": "everettjf/PocketNT",
+    "repo": "",
+    "url": "https://github.com/everettjf/PocketNT",
+    "lang": "C++",
+    "desc_zh": "在安卓上无虚拟机运行Windows程序",
+    "desc_en": "Runs Windows programs on Android without a virtual machine",
+    "metric_zh": "4,026 星",
+    "metric_en": "4,026 stars"
+   },
+   {
+    "name": "DeadInternetStudios/wet-pixels",
+    "repo": "",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "lang": "Python",
+    "desc_zh": "带动态光照的像素画AI技能与工具包",
+    "desc_en": "AI agent skill and Python toolkit for pixel art with dynamic lighting",
+    "metric_zh": "3,494 星",
+    "metric_en": "3,494 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现和安装智能体技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 5,000,000 次安装",
+    "metric_en": "5,000,000 installs this week"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频频道风格",
+    "desc_en": "Recreates viral YouTube animation channel styles in Three.js and Canvas",
+    "metric_zh": "8,189 星",
+    "metric_en": "8,189 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI智能体使用的浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents to interact with websites",
+    "metric_zh": "本周 2,300,000 次安装",
+    "metric_en": "2,300,000 installs this week"
+   },
+   {
+    "name": "Misakago/langcore-live2d-studio",
+    "repo": "",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc_zh": "开源WebGL2动画与面捕工作台",
+    "desc_en": "Open-source WebGL2 animation and face-capture workbench",
+    "metric_zh": "4,306 星",
+    "metric_en": "4,306 stars"
+   },
+   {
+    "name": "fournarin/claymation",
+    "repo": "",
+    "url": "https://github.com/fournarin/claymation",
+    "lang": "JavaScript",
+    "desc_zh": "让绘画变成黏土定格动画的three.js工具",
+    "desc_en": "Stop-motion clay kit for three.js with a coding agent skill",
+    "metric_zh": "2,171 星",
+    "metric_en": "2,171 stars"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 292,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 46,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
