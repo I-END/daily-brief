@@ -1,0 +1,863 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T15:02:13-05:00",
+ "must_know": [
+  {
+   "zh": "美国将加拿大汽车及零部件关税提高到35%，加剧贸易战。",
+   "en": "The US raised tariffs on Canadian autos and parts to 35%, escalating the trade war.",
+   "topic": "us_china_world",
+   "index": 0,
+   "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914829.shtml"
+  },
+  {
+   "zh": "中国发布人工智能法草案，强调AI安全与人类控制。",
+   "en": "China unveiled a draft AI law stressing AI safety and human control.",
+   "topic": "ai_tech",
+   "index": 0,
+   "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20270101-%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%B8%83-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95-%E8%8D%89%E6%A1%88-%E5%9F%9F%E5%A4%96%E7%AE%A1%E8%BE%96%E4%B8%8Eai%E5%AE%89%E5%85%A8%E6%88%90%E7%84%A6%E7%82%B9"
+  },
+  {
+   "zh": "习近平发表二〇二七年新年贺词。",
+   "en": "Xi Jinping delivered his 2027 New Year address.",
+   "topic": "china",
+   "index": 0,
+   "url": "https://www.zhihu.com/question/2122045653853409331"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ai_tech",
+   "zh": "AI与科技",
+   "en": "AI & Tech",
+   "stories": [
+    {
+     "title_zh": "中国发布人工智能法草案",
+     "title_en": "China unveils draft AI law",
+     "summary_zh": "草案提出域外管辖与AI安全要求，强调确保AI始终处于人类控制之下，并呼吁严格管控极端风险。",
+     "summary_en": "The draft law introduces extraterritorial jurisdiction and AI safety rules, stressing that AI must remain under human control and calling for strict controls on extreme risks.",
+     "links": [
+      {
+       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20270101-%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%B8%83-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95-%E8%8D%89%E6%A1%88-%E5%9F%9F%E5%A4%96%E7%AE%A1%E8%BE%96%E4%B8%8Eai%E5%AE%89%E5%85%A8%E6%88%90%E7%84%A6%E7%82%B9",
+       "label_zh": "RFI",
+       "label_en": "RFI",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5",
+       "label_zh": "Los Angeles Times",
+       "label_en": "Los Angeles Times",
+       "side": "us"
+      },
+      {
+       "url": "https://china.caixin.com/2027-01-01/102521315.html",
+       "label_zh": "Caixin Global",
+       "label_en": "Caixin Global",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "美国芯片出口管制新法生效",
+     "title_en": "US chip export curbs take effect",
+     "summary_zh": "美国对华芯片出口管制新法生效，中国芯片产业对国外设备的依赖暴露，北京誓言反制。",
+     "summary_en": "New US chip export curbs on China take effect, exposing Chinese reliance on foreign equipment; Beijing vows to retaliate.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOYXBkRFptaWE0RHlwUWh1RUFRM09JSzFwVVVvd1ZfVTFoQlloU3lrOVVFWlh2UVlCeDlhcTVkVFZLZXVHYnhXdHFzbVBOd3VZSGFMNG92WnViODdkMkE4dk1Lak5tcWVJcGoyZmpFbFVFdldxMzY5TjlzUlJpYjFVT2pDVjBGWENWMVEtZ2pjaHdfMVhPVWg5SjRIQnJhQTVyUWptUjBtRk8wSE04NjcySEdpR0t3RFlDWU9GMzJ3aV9pbnZfTG5EeVFiVlYwQnhhMzlndTFuUkZVdmgwNTdZSVFWMjQxMVlZd2psUEU2Y2RPNmRoMlAxRVh2dTlfeUw0ZVRnalh2M0FpcEIwcHZlU1dqdTNYalNOdWxOQTNESEjSAaACQVVfeXFMT0RSQ3Y2SjR0UmtoZlFSWFdIQ1hTRm1XZU9Nc200SllOYVZjUm9LRkdvajJJb2Rjc3RBc3dySWNVbWVfcEl2eTFiS0tRUGstTDZ3bm8xeXQyaEFGT0Q2emtvR2xRVmdLbjB2ck9ROEtKYWdjbHhGRXNGSWZKMUxvRW5NTWJOaGw5TXQ2RUtPbUFEYTVJbjFMWnc3V3YtOTZza3o4TVgxYkhpQWNhQXFlLVhXVG5EamtDRHFneUMtOWdWNkhpaTFuUjA5amd2TjVmcGpNUmFkdzYxX05ad3pRQzJuQ0hldzNzODBNd2ZLZUVHS1dUeGZYSWhLY0hTeUtyeWQ0UW5vTUJ5VlRRZmdSenBWMHd0M1VlVDZvVTY0NHlW?oc=5",
+       "label_zh": "DW.com",
+       "label_en": "DW.com",
+       "side": "cn"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lVFlIREdMMjFEdUJpM3lOZnJ1YVVJWEswVnY4NUxNZ0VwVDF4Tks2R0JyMVVHY284aXlESjRrVk5ZZHZxQnlDUXNtbw?oc=5",
+       "label_zh": "AFP.com",
+       "label_en": "AFP.com",
+       "side": "us"
+      },
+      {
+       "url": "https://finance.eastmoney.com/a/202612313969139477.html",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Meta首席AI官汪滔道歉",
+     "title_en": "Meta AI chief apologizes",
+     "summary_zh": "Meta首席人工智能官汪滔就其此前贬低人类的言论道歉。",
+     "summary_en": "Meta's chief AI officer Wang Tao apologized for earlier remarks disparaging humans compared with AI.",
+     "links": [
+      {
+       "url": "https://k.sina.com.cn/article_5137261048_1323461f801901cur1.html?from=tech",
+       "label_zh": "新浪网",
+       "label_en": "新浪网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "OpenAI宣称证伪宇宙监督猜想",
+     "title_en": "OpenAI claims to disprove cosmic censorship",
+     "summary_zh": "OpenAI在GitHub发布系列数学论文，提出针对彭罗斯宇宙监督猜想的证伪。",
+     "summary_en": "OpenAI published a series of math papers on GitHub claiming to disprove Penrose's cosmic censorship conjecture.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2122245020744996650",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=AI%E5%85%AC%E5%8F%B8%E6%95%B0%E5%AD%A6%E6%88%98%E4%BA%89%E8%B0%81%E6%98%AF%E8%B5%A2%E5%AE%B6",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "中国首个藏语大模型升级",
+     "title_en": "China's first Tibetan LLM upgraded",
+     "summary_zh": "中国首个藏语大模型DeepZang完成升级。",
+     "summary_en": "DeepZang, China's first Tibetan-language large model, has completed an upgrade.",
+     "links": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758633.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "zh": "财经与市场",
+   "en": "Finance & Markets",
+   "stories": [
+    {
+     "title_zh": "美国对精炼铜征收15%关税",
+     "title_en": "US imposes 15% tariff on refined copper",
+     "summary_zh": "特朗普政府宣布对进口精炼铜征收15%关税，铜概念股异动拉升。",
+     "summary_en": "The Trump administration announced a 15% tariff on refined copper imports, lifting copper-related stocks.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYUGtxWWl2NzlZWjRjeTFCQmlqdXRoN3QwU1hVZTJsUGNZbHRsR08xMzI1NldNX2NjNldhbzNYTFdzMVpJVHhPZ3pPdnFZSTl4T3BhdTJEVWN3OFQzMUN3T0czTQ?oc=5",
+       "label_zh": "东方财富",
+       "label_en": "东方财富",
+       "side": "cn"
+      },
+      {
+       "url": "https://wap.stockstar.com/detail/IG2027010100010226",
+       "label_zh": "证券之星",
+       "label_en": "证券之星",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=sHh9t2X_7rU",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "韩国芯片出口创历史新高",
+     "title_en": "South Korea chip exports hit record",
+     "summary_zh": "韩国芯片出口暴增258.5%，创历史新高。",
+     "summary_en": "South Korea's chip exports surged 258.5% to a record high.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GSm9OMFlRbngyOFRtUXM3Q2hzazZuUjNwRDhLT1VSb0czUUpuUVVraGV4T3JRby1xYjZXUF9obDRINm9kY0pFRkVzeVBzWWZObVZUZXRjdGtzVTctbzFrZA?oc=5",
+       "label_zh": "ThePaper.cn",
+       "label_en": "ThePaper.cn",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "小米三季度营收1072亿元",
+     "title_en": "Xiaomi Q3 revenue 107.2 billion yuan",
+     "summary_zh": "小米三季度营收1072亿元，卖出3070万台手机，汽车交付突破10万辆。",
+     "summary_en": "Xiaomi reported Q3 revenue of 107.2 billion yuan, selling 30.7 million phones and delivering over 100,000 cars.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oRG1IYnJrZElWbW1UNGFfc0JvRktNWk5WRDJ5NDh1NHNCZ19HMzJHVlhBdy0ySzZROVNDczc4dTQtb1NoNXVUNDA2ckRBQzdEeXl3?oc=5",
+       "label_zh": "搜狐网",
+       "label_en": "搜狐网",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "《中国人民银行法》完成修订",
+     "title_en": "PBOC Law revision completed",
+     "summary_zh": "历时六年，《中国人民银行法》完成修订。",
+     "summary_en": "After six years, the revision of the Law on the People's Bank of China has been completed.",
+     "links": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tR1FVZmRRYXVRX1hMazNWVU5GNmtZeXpwT3pvb3cwWkY5ckJIV3NGS0tkZkdqZzdPY3ZPbmt0d0VYWUV2b0EzRWZQUlJndTk5WHl1OG1qeW1LT1RWWjZLLUpR?oc=5",
+       "label_zh": "Caixin Global",
+       "label_en": "Caixin Global",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "Alphabet财报引发AI支出担忧",
+     "title_en": "Alphabet earnings reignite AI spending worries",
+     "summary_zh": "Alphabet财报弱于预期，重新引发市场对AI支出的担忧，美股期货走低。",
+     "summary_en": "Weaker-than-expected Alphabet earnings reignited worries over AI spending, pushing US futures lower.",
+     "links": [
+      {
+       "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-weaker-than-expected-alphabet-earnings-reignite-ai-spending-worries-googl-msft-orcl-nvda-mrvl-in-focus/cZUQ2gwR9Gq",
+       "label_zh": "Stocktwits",
+       "label_en": "Stocktwits",
+       "side": "us"
+      },
+      {
+       "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/",
+       "label_zh": "24/7 Wall St.",
+       "label_en": "24/7 Wall St.",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us_china_world",
+   "zh": "中美关系与国际",
+   "en": "US-China & World",
+   "stories": [
+    {
+     "title_zh": "美国将加拿大汽车关税提至35%",
+     "title_en": "US raises Canada auto tariffs to 35%",
+     "summary_zh": "特朗普将加拿大汽车及零部件关税提高到35%，加总理称将损害整个北美汽车业。",
+     "summary_en": "Trump raised tariffs on Canadian autos and parts to 35%; Canada's PM says it will harm the entire North American auto industry.",
+     "links": [
+      {
+       "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914829.shtml",
+       "label_zh": "观察者网",
+       "label_en": "观察者网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+       "label_zh": "Reuters",
+       "label_en": "Reuters",
+       "side": "us"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普签署网联汽车安全法案",
+     "title_en": "Trump signs connected-vehicle security law",
+     "summary_zh": "特朗普签署《2026年网联汽车安全法案》，禁止与中国有关联的车辆进入美国市场。",
+     "summary_en": "Trump signed the 2026 Connected Vehicle Security Act, barring China-linked vehicles from the US market.",
+     "links": [
+      {
+       "url": "https://companies.caixin.com/2027-01-01/102521367.html",
+       "label_zh": "Caixin Global",
+       "label_en": "Caixin Global",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.voanews.com/a/trump-signs-law-barring-china-linked-vehicles-from-us-market-20270101/8242756.html",
+       "label_zh": "VOA - Voice of America English News",
+       "label_en": "VOA - Voice of America English News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.caam.org.cn/article/2027/01/5237505.html?from=home",
+       "label_zh": "中国汽车工业协会",
+       "label_en": "中国汽车工业协会",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普将赴中国会晤普京与习近平",
+     "title_en": "Trump to meet Putin, Xi in China",
+     "summary_zh": "美国官员称，特朗普下周将在中国与普京和习近平会面。",
+     "summary_en": "US officials say Trump will meet with Putin and Xi in China next week.",
+     "links": [
+      {
+       "url": "https://abcnews.com/Politics/trump-meet-putin-xi-china-week-us-officials/story?id=138128914",
+       "label_zh": "ABC News - Breaking News, Latest News and Videos",
+       "label_en": "ABC News - Breaking News, Latest News and Videos",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "美情报称中国助古巴发展无人机",
+     "title_en": "US intel: China helping Cuba with drones",
+     "summary_zh": "美国情报评估称古巴依赖中国发展无人机系统，可能还有俄罗斯参与。",
+     "summary_en": "A US intelligence assessment says Cuba relies on China, and possibly Russia, to develop drone systems.",
+     "links": [
+      {
+       "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+       "label_zh": "NBC News",
+       "label_en": "NBC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report",
+       "label_zh": "Al Jazeera",
+       "label_en": "Al Jazeera",
+       "side": "us"
+      },
+      {
+       "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+       "label_zh": "CNBC",
+       "label_en": "CNBC",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "赖清德与习近平新年谈两岸",
+     "title_en": "Lai, Xi address cross-strait ties",
+     "summary_zh": "台湾总统赖清德呼吁两岸和平，习近平则敦促统一。",
+     "summary_en": "Taiwan's President Lai called for peace with China while Xi urged reunification.",
+     "links": [
+      {
+       "url": "https://apnews.com/article/taiwan-president-new-year-speech-china-fa20009cd3acf4046fdb10996effae67",
+       "label_zh": "AP News",
+       "label_en": "AP News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/zbsyLtgPTUA",
+       "label_zh": "YouTube · DW 中文",
+       "label_en": "YouTube · DW 中文",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "zh": "中国要闻",
+   "en": "China",
+   "stories": [
+    {
+     "title_zh": "习近平发表二〇二七年新年贺词",
+     "title_en": "Xi delivers 2027 New Year address",
+     "summary_zh": "国家主席习近平发表二〇二七年新年贺词，引发广泛讨论。",
+     "summary_en": "President Xi Jinping delivered his 2027 New Year address, sparking wide discussion.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2122045653853409331",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      },
+      {
+       "url": "https://search.bilibili.com/all?keyword=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
+       "label_zh": "B站热搜",
+       "label_en": "Bilibili",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "军人家属证正式启用",
+     "title_en": "Military family certificates launched",
+     "summary_zh": "军人家属证正式启用。",
+     "summary_en": "Military family member certificates have officially been launched.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2851272",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "法院裁定恒大地产集团破产",
+     "title_en": "Court rules Evergrande Real Estate bankrupt",
+     "summary_zh": "法院裁定恒大地产集团破产。",
+     "summary_en": "A court has ruled Evergrande Real Estate Group bankrupt.",
+     "links": [
+      {
+       "url": "https://www.douyin.com/hot/2850647",
+       "label_zh": "抖音热榜",
+       "label_en": "Douyin",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "129万抗癌针纳入医保",
+     "title_en": "1.29M yuan cancer therapy in insurance",
+     "summary_zh": "129万元抗癌针纳入医保后，患者自付约10万元。",
+     "summary_en": "After a 1.29 million yuan cancer therapy was added to medical insurance, patients pay about 100,000 yuan themselves.",
+     "links": [
+      {
+       "url": "https://s.weibo.com/weibo?q=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87%23&t=31&band_rank=2&Refer=top",
+       "label_zh": "微博热搜",
+       "label_en": "Weibo",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "胖东来羽绒服薄利定价引热议",
+     "title_en": "Pang Dong Lai thin-margin pricing debated",
+     "summary_zh": "进价381元的羽绒服胖东来仅售399元，薄利定价模式引发讨论。",
+     "summary_en": "Pang Dong Lai sells a down jacket bought for 381 yuan at just 399 yuan, sparking debate over thin-margin pricing.",
+     "links": [
+      {
+       "url": "https://www.zhihu.com/question/2120554339207073927",
+       "label_zh": "知乎热榜",
+       "label_en": "Zhihu",
+       "side": "cn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "zh": "美国要闻",
+   "en": "United States",
+   "stories": [
+    {
+     "title_zh": "特朗普称无立即打击伊朗计划",
+     "title_en": "Trump: no imminent Iran strike plans",
+     "summary_zh": "特朗普表示没有立即打击伊朗的计划，但称伊朗“行为不端”，并考虑新的打击。",
+     "summary_en": "Trump said there are no imminent plans to strike Iran but that it is 'misbehaving', while weighing new strikes.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/lu30M-RG148",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=eaXsW1nxPT4",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=K8WxtYc5fwg",
+       "label_zh": "YouTube · Bloomberg Television",
+       "label_en": "YouTube · Bloomberg Television",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "加州暴雨引发洪水与龙卷风",
+     "title_en": "California storm brings floods, tornadoes",
+     "summary_zh": "加州遭遇强降雨和暴雪，引发洪水与龙卷风，一名80岁老人从洪水中获救。",
+     "summary_en": "Heavy rain and snow in California caused flooding and tornadoes; an 80-year-old man was rescued from floodwaters.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/K4udL4_5xIo",
+       "label_zh": "YouTube · CNN",
+       "label_en": "YouTube · CNN",
+       "side": "us"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=poB33zsOClQ",
+       "label_zh": "YouTube · PBS NewsHour",
+       "label_en": "YouTube · PBS NewsHour",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "特朗普称对古巴不排除任何选项",
+     "title_en": "Trump: all options open on Cuba",
+     "summary_zh": "特朗普称在古巴问题上不排除任何选项，包括派遣地面部队。",
+     "summary_en": "Trump said no options are off the table on Cuba, including sending ground troops.",
+     "links": [
+      {
+       "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914929.shtml",
+       "label_zh": "观察者网",
+       "label_en": "观察者网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
+       "label_zh": "中国新闻网",
+       "label_en": "中国新闻网",
+       "side": "cn"
+      },
+      {
+       "url": "https://www.voachinese.com/a/president-trump-says-all-options-are-open-on-cuba-20270101/8242688.html",
+       "label_zh": "美国之音",
+       "label_en": "美国之音",
+       "side": "cn"
+      }
+     ]
+    },
+    {
+     "title_zh": "沃尔兹出任白宫新闻秘书",
+     "title_en": "Waltz named White House press secretary",
+     "summary_zh": "迈克·沃尔兹出任白宫新闻秘书，泽尔丁转任联合国。",
+     "summary_en": "Mike Waltz became White House press secretary, with Zeldin moving to the UN.",
+     "links": [
+      {
+       "url": "https://www.clickorlando.com/news/politics/2027/01/01/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/",
+       "label_zh": "WKMG",
+       "label_en": "WKMG",
+       "side": "us"
+      },
+      {
+       "url": "https://www.ottumwacourier.com/news/national_news/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/article_6cb254c2-024b-5ca9-984d-ef1270128608.html",
+       "label_zh": "Ottumwa Courier",
+       "label_en": "Ottumwa Courier",
+       "side": "us"
+      },
+      {
+       "url": "https://lavocedinewyork.com/en/politics-en/2027/01/01/trumps-musical-chairs-waltz-returns-to-white-house-zeldin-takes-un/",
+       "label_zh": "La Voce di New York",
+       "label_en": "La Voce di New York",
+       "side": "us"
+      }
+     ]
+    },
+    {
+     "title_zh": "达拉斯两名青少年被捕",
+     "title_en": "Two teens arrested in Dallas",
+     "summary_zh": "达拉斯一名警官遭“伏击”后，两名青少年被捕。",
+     "summary_en": "Two teens were arrested after a Dallas police officer was 'ambushed'.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/shorts/ZOD8_py_jIk",
+       "label_zh": "YouTube · ABC News",
+       "label_en": "YouTube · ABC News",
+       "side": "us"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hot": {
+  "cn": [
+   {
+    "zh": "习近平二〇二七年新年贺词",
+    "en": "Xi's 2027 New Year address",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.zhihu.com/question/2122045653853409331",
+    "platforms_zh": "知乎热榜、B站热搜",
+    "platforms_en": "Zhihu, Bilibili"
+   },
+   {
+    "zh": "足迹2026",
+    "en": "Footprints 2026",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2852609",
+    "platforms_zh": "抖音热榜、微博热搜",
+    "platforms_en": "Douyin, Weibo"
+   },
+   {
+    "zh": "3.5亿台iPhone或面临威胁",
+    "en": "350M iPhones may face threats",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23&t=31&band_rank=1&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "129万抗癌针纳入医保",
+    "en": "1.29M yuan cancer therapy in insurance",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://s.weibo.com/weibo?q=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87%23&t=31&band_rank=2&Refer=top",
+    "platforms_zh": "微博热搜",
+    "platforms_en": "Weibo"
+   },
+   {
+    "zh": "法院裁定恒大地产集团破产",
+    "en": "Court rules Evergrande Real Estate bankrupt",
+    "note_zh": "",
+    "note_en": "",
+    "url": "https://www.douyin.com/hot/2850647",
+    "platforms_zh": "抖音热榜",
+    "platforms_en": "Douyin"
+   }
+  ],
+  "us": [
+   {
+    "zh": "新年快乐",
+    "en": "Happy New Year",
+    "note_zh": "跨年祝福",
+    "note_en": "New Year greetings",
+    "url": "https://x.com/search?q=Happy%20New%20Year",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "玫瑰碗",
+    "en": "Rose Bowl",
+    "note_zh": "大学橄榄球碗赛",
+    "note_en": "College football bowl game",
+    "url": "https://x.com/search?q=Rose%20Bowl",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "棉花碗",
+    "en": "Cotton Bowl",
+    "note_zh": "大学橄榄球碗赛",
+    "note_en": "College football bowl game",
+    "url": "https://x.com/search?q=%23CottonBowl",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "艾奥瓦",
+    "en": "Iowa",
+    "note_zh": "艾奥瓦大学橄榄球队",
+    "note_en": "Iowa Hawkeyes football",
+    "url": "https://x.com/search?q=Iowa",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   },
+   {
+    "zh": "Grok 5",
+    "en": "Grok 5",
+    "note_zh": "xAI下一代模型",
+    "note_en": "xAI's next model",
+    "url": "https://x.com/search?q=Grok%205",
+    "platforms_zh": "X 趋势",
+    "platforms_en": "X Trends"
+   }
+  ]
+ },
+ "github": {
+  "trending": [
+   {
+    "name": "physicsdolphin/nv-uefi-unlocker",
+    "repo": "",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "lang": "Rust",
+    "desc_zh": "UEFI驱动前解锁NVIDIA显卡",
+    "desc_en": "UEFI pre-driver NVIDIA GPU unlocker for Windows, Linux, and Hackintosh",
+    "metric_zh": "今天 +1,568 星",
+    "metric_en": "+1,568 stars today"
+   },
+   {
+    "name": "mattpocock/skills",
+    "repo": "",
+    "url": "https://github.com/mattpocock/skills",
+    "lang": "Shell",
+    "desc_zh": "面向工程师的AI代理技能集",
+    "desc_en": "Agent skills for engineers, from the author's .agents directory",
+    "metric_zh": "今天 +1,052 星",
+    "metric_en": "+1,052 stars today"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "repo": "",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "lang": "TypeScript",
+    "desc_zh": "为AI代理提供网页数据的基础设施",
+    "desc_en": "Web data infrastructure connecting AI agents to the web and a content library",
+    "metric_zh": "今天 +912 星",
+    "metric_en": "+912 stars today"
+   },
+   {
+    "name": "t8y2/motty",
+    "repo": "",
+    "url": "https://github.com/t8y2/motty",
+    "lang": "Go",
+    "desc_zh": "集成SSH、远程桌面与AI的桌面应用",
+    "desc_en": "Desktop app combining SSH, SFTP, port forwarding, VNC/RDP, and an AI assistant",
+    "metric_zh": "今天 +160 星",
+    "metric_en": "+160 stars today"
+   },
+   {
+    "name": "AlexsJones/llmfit",
+    "repo": "",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "lang": "Rust",
+    "desc_zh": "一条命令找出本机可运行的模型",
+    "desc_en": "One command to find which LLM models run on your hardware",
+    "metric_zh": "今天 +37 星",
+    "metric_en": "+37 stars today"
+   },
+   {
+    "name": "OpenBMB/MiniCPM-o",
+    "repo": "",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "lang": "Python",
+    "desc_zh": "能看、听、说并思考行动的多模态模型",
+    "desc_en": "Multimodal model that sees, listens, speaks, thinks, and acts",
+    "metric_zh": "今天 +365 星",
+    "metric_en": "+365 stars today"
+   },
+   {
+    "name": "KeygraphHQ/shannon",
+    "repo": "",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "lang": "TypeScript",
+    "desc_zh": "AI渗透测试工具，分析代码并验证漏洞",
+    "desc_en": "AI pentester that analyzes source code and runs real exploits",
+    "metric_zh": "今天 +450 星",
+    "metric_en": "+450 stars today"
+   },
+   {
+    "name": "soxoj/maigret",
+    "repo": "",
+    "url": "https://github.com/soxoj/maigret",
+    "lang": "Python",
+    "desc_zh": "按用户名在3万个网站收集个人资料",
+    "desc_en": "Collects a dossier on a person by username across 30K websites",
+    "metric_zh": "今天 +683 星",
+    "metric_en": "+683 stars today"
+   }
+  ],
+  "new": [
+   {
+    "name": "zhinea/tinydroid",
+    "repo": "",
+    "url": "https://github.com/zhinea/tinydroid",
+    "lang": "Rust",
+    "desc_zh": "50MB内存运行安卓11的模拟器",
+    "desc_en": "Android 11 emulator running apps in one process without a VM",
+    "metric_zh": "5,226 星",
+    "metric_en": "5,226 stars"
+   },
+   {
+    "name": "everettjf/PocketNT",
+    "repo": "",
+    "url": "https://github.com/everettjf/PocketNT",
+    "lang": "C++",
+    "desc_zh": "在安卓上无虚拟机运行Windows程序",
+    "desc_en": "Runs Windows programs on Android without a VM via a user-mode NT kernel",
+    "metric_zh": "5,127 星",
+    "metric_en": "5,127 stars"
+   },
+   {
+    "name": "DeadInternetStudios/wet-pixels",
+    "repo": "",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "lang": "Python",
+    "desc_zh": "带动态光照的像素画AI技能与工具包",
+    "desc_en": "AI agent skill and Python toolkit for pixel art with dynamic lighting",
+    "metric_zh": "5,079 星",
+    "metric_en": "5,079 stars"
+   },
+   {
+    "name": "NarYuki/Droidmony",
+    "repo": "",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "lang": "Kotlin",
+    "desc_zh": "在安卓手机上以普通应用运行鸿蒙",
+    "desc_en": "Runs HarmonyOS as an ordinary app on arm64 Android phones",
+    "metric_zh": "3,607 星",
+    "metric_en": "3,607 stars"
+   },
+   {
+    "name": "constantterm/gln",
+    "repo": "",
+    "url": "https://github.com/constantterm/gln",
+    "lang": "Lean",
+    "desc_zh": "",
+    "desc_en": "",
+    "metric_zh": "3,122 星",
+    "metric_en": "3,122 stars"
+   }
+  ],
+  "skills": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "lang": "",
+    "desc_zh": "帮助发现并安装AI代理技能",
+    "desc_en": "Helps users discover and install agent skills",
+    "metric_zh": "本周 5,000,000 次安装",
+    "metric_en": "5,000,000 installs this week"
+   },
+   {
+    "name": "doorlessai/explainer-video",
+    "repo": "",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "lang": "HTML",
+    "desc_zh": "用Three.js复刻热门视频视觉风格",
+    "desc_en": "Recreates viral YouTube 3D and animation styles in Three.js and Canvas",
+    "metric_zh": "8,532 星",
+    "metric_en": "8,532 stars"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "lang": "",
+    "desc_zh": "供AI代理使用的浏览器自动化命令行",
+    "desc_en": "Browser automation CLI for AI agents to interact with websites",
+    "metric_zh": "本周 2,300,000 次安装",
+    "metric_en": "2,300,000 installs this week"
+   },
+   {
+    "name": "fournarin/claymation",
+    "repo": "",
+    "url": "https://github.com/fournarin/claymation",
+    "lang": "JavaScript",
+    "desc_zh": "three.js黏土定格动画工具包",
+    "desc_en": "Stop-motion clay kit for three.js with a coding agent skill",
+    "metric_zh": "2,278 星",
+    "metric_en": "2,278 stars"
+   },
+   {
+    "name": "hyperframes-cli",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+    "lang": "",
+    "desc_zh": "HyperFrames命令行：搭建、预览与渲染",
+    "desc_en": "CLI to scaffold, preview, render, and share HyperFrames projects",
+    "metric_zh": "本周 2,100,000 次安装",
+    "metric_en": "2,100,000 installs this week"
+   }
+  ]
+ },
+ "stats": {
+  "model": "deepseek-flash",
+  "item_count": 286,
+  "sources": {
+   "douyin": 30,
+   "weibo": 30,
+   "zhihu": 20,
+   "bilibili": 20,
+   "x_trends": 30,
+   "youtube": 44,
+   "news:ai_tech:zh": 12,
+   "news:ai_tech:en": 12,
+   "news:finance:zh": 12,
+   "news:finance:en": 12,
+   "news:us_china_world:zh": 12,
+   "news:us_china_world:en": 12,
+   "news:china:zh": 12,
+   "news:china:en": 12,
+   "news:us:zh": 12,
+   "news:us:en": 12,
+   "github:trending": 8,
+   "github:new": 5,
+   "github:skills": 5
+  },
+  "failed_zh": [],
+  "failed_en": []
+ }
+}
